@@ -10,29 +10,13 @@ credentials, internal diagnostics, or private planning material.
 
 ## Product Scope
 
-DayCalc is being rebuilt for iOS 17 and later with:
-
-- a calendar overview based on user-authorized Apple Calendar access;
-- Apple Reminders integration for viewing and editing reminders and lists;
-- a Today overview combining upcoming events and reminders;
-- distance, addition, and weekday/date calculations;
-- appearance and language preferences;
-- first-class light and dark mode support.
-
-This describes the version under development, not an announcement of App Store
-availability. New tasks use Apple Reminders; legacy DayCalc Deadlines have a
-separate migration/archive journey. Calendar and Reminder alerts are delivered
-by the corresponding system apps.
-
-Calendar information is projected when needed rather than copied wholesale
-into DayCalc persistence. DayCalc does not require an account, advertising
-identifier, tracking profile, or DayCalc cloud service.
+DayCalc is an iPhone calendar and date-calculation utility. The public development preview covers the Today overview, viewing authorized calendars and reminder lists, date calculations, language preferences, and light and dark appearance. For the storage, alerts and migration options available in your installed version, use its in-app Help. The [October 2026 development preview](https://github.com/erikmartens/DayCalc-Public/blob/47a5d5f17bc693eca48f0a6576a333cf5a0b2416/README.md#product-scope) records the earlier public description of planned Calendar and Reminders support. The published [privacy policy](PRIVACYPOLICY.md) describes data handling.
 
 ## Support And Feedback
 
-- [Report a bug](../../issues/new?template=bug_report.yml)
-- [Request a feature](../../issues/new?template=feature_request.yml)
-- [Browse existing issues](../../issues)
+- [Report a bug](https://github.com/erikmartens/DayCalc-Public/issues/new?template=bug_report.yml)
+- [Request a feature](https://github.com/erikmartens/DayCalc-Public/issues/new?template=feature_request.yml)
+- [Browse existing issues](https://github.com/erikmartens/DayCalc-Public/issues)
 - [Read the support guidance](SUPPORT.md)
 
 Please search existing issues before opening a new one. Do not post personal

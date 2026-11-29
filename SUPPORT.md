@@ -1,6 +1,6 @@
 # DayCalc Support
 
-Use the [public issue tracker](../../issues) for reproducible bugs and feature
+Use the [public issue tracker](https://github.com/erikmartens/DayCalc-Public/issues) for reproducible bugs and feature
 requests. GitHub issues are public, so remove personal event titles, locations,
 attendee details, email addresses, diagnostics, and screenshots containing
 sensitive information.
