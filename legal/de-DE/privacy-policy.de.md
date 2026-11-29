@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.5
-Last updated: 2026-10-29
+Version: 1.6
+Last updated: 2026-11-12
 -->
 
 # Datenschutzerklärung
@@ -17,9 +17,9 @@ Last updated: 2026-10-29
 
 
 
-**Version:** 1.5
+**Version:** 1.6
 
-**Zuletzt aktualisiert:** 2026-10-29
+**Zuletzt aktualisiert:** 2026-11-12
 
 ## 1. Überblick
 
@@ -33,31 +33,38 @@ DayCalc erfordert kein Benutzerkonto. Die App verkauft keine personenbezogenen D
 
 DayCalc kann folgende Daten lokal auf Ihrem Gerät speichern:
 
-- in früheren DayCalc-Versionen erstellte Deadlines, die Sie noch nicht in Apple Erinnerungen übernommen oder exportiert haben, einschließlich Titel, Fälligkeit, Kategorie, Abschlussstatus und ausgewählter Benachrichtigungszeiten
-- inhaltsfreie Belege, mit denen DayCalc prüft, dass eine Deadline in Apple Erinnerungen übernommen wurde; ein Beleg enthält Kennungen und einen verschlüsselten Fingerabdruck, niemals Titel, Notizen oder Daten der Erinnerung
+- lokale Kalender, Erinnerungslisten, Ereignisse und Erinnerungen einschließlich Namen, Farben, Titeln, Notizen, Datumsangaben, Zeitzonen, URLs, Orten, Wiederholungen, Hinweisen, Erledigungsverlauf und konkurrierenden Versionen
+- unterstützte Deadline-Archive aus Version 2.3.6 bis zur geprüften automatischen Übernahme in lokale Erinnerungen sowie Abschluss- und Wiederherstellungsbelege
+- Übertragungsfortschritt und Prüfnachweise einschließlich Quell- und Zielkennungen, Revisionen und schlüsselgebundener Inhaltsfingerabdrücke
 - zuletzt verwendete Berechnungsergebnisse
 - Kalender-Sichtbarkeits-, Darstellungs-, Sprach- und andere App-Einstellungen
 - technische Zustände, die für die App-Installation und die einmalige Migration vorhandener DayCalc-Daten benötigt werden
 
 Wenn der Zugriff auf einen Kalender oder eine Erinnerungsliste während der Bearbeitung nicht mehr verfügbar ist, können Sie einen Wiederherstellungsentwurf auf Ihrem Gerät speichern. Dieser kann Ihre Eingaben und die zum Erkennen widersprüchlicher Änderungen benötigten ursprünglichen Werte enthalten, etwa Titel, Notizen, Datumsangaben, Listen- oder Kalenderkennungen, URLs und Orte. Das Öffnen eines Entwurfs speichert ihn nicht automatisch in Kalender oder Erinnerungen. Sie können einen Entwurf löschen. Nach einer bestätigten erfolgreichen Speicherung versucht DayCalc, ihn zu entfernen; schlägt das Entfernen fehl, kann er bis zur späteren Bereinigung erhalten bleiben. Entwürfe mit einem ungeklärten Speicherergebnis bleiben auf dem Gerät, ohne die Speicherung automatisch zu wiederholen. Diese Entwürfe sind keine Kopie Ihrer Kalender- oder Erinnerungsdatenbank und werden nicht auf einen DayCalc-Server hochgeladen.
 
-Diese App-Daten werden nicht für den Betrieb von DayCalc auf einen DayCalc-Server hochgeladen.
+Die App und ihre Widgets teilen sich auf diesem Gerät die lokalen Organizer-Daten. Mitteilungswarteschlangen, Übertragungswiederherstellung, App-Einstellungen und Synchronisierungszustimmung bleiben gerätelokal. Diese App-Daten werden nicht für den Betrieb von DayCalc auf einen DayCalc-Server hochgeladen. Die optionale iCloud-Synchronisierung wird unten beschrieben.
 
 ## 4. Zugriff auf Kalender und Erinnerungen
 
-Wenn Sie Kalenderzugriff erlauben, liest DayCalc die für die ausgewählten Funktionen benötigten Kalender-, Ereignis- und Kalender-Metadaten über Apples EventKit-Schnittstelle und schreibt die von Ihnen bestätigten Änderungen. Kalenderdaten verbleiben im von iOS verwalteten Kalenderbestand; DayCalc kopiert nicht den gesamten Kalenderbestand in eine eigene dauerhafte Datenbank.
+Wenn Sie Kalenderzugriff erlauben, liest DayCalc die für die ausgewählten Funktionen benötigten Kalender-, Ereignis- und Kalender-Metadaten über Apples EventKit-Schnittstelle und schreibt die von Ihnen bestätigten Änderungen. Daten verbundener Kalender verbleiben im von iOS verwalteten Kalenderbestand; DayCalc kopiert nicht den gesamten Kalenderbestand in eine eigene dauerhafte Datenbank.
 
-Wenn Sie den Zugriff auf Erinnerungen erlauben, liest und schreibt DayCalc Ihre Erinnerungen über EventKit: Liste, Titel, Notizen, URL, Ort, Beginn und Fälligkeit, Priorität, Abschlussstatus, Alarme und Wiederholungsregeln der Erinnerungen, die Sie in DayCalc ansehen oder bearbeiten. iOS gewährt den Zugriff auf Erinnerungen nur als vollen Zugriff. DayCalc verwendet ihn ausschließlich, um Erinnerungen anzuzeigen, zu erstellen, abzuschließen, zu bearbeiten und zu löschen, wenn Sie dies in der App tun. Erinnerungen verbleiben im von iOS verwalteten Erinnerungsbestand; DayCalc kopiert den Erinnerungsbestand nicht in eine eigene dauerhafte Datenbank. Die oben beschriebenen Wiederherstellungsentwürfe können einzelne bearbeitete Werte und ihre ursprünglichen Fassungen lokal enthalten.
+Wenn Sie den Zugriff auf Erinnerungen erlauben, liest und schreibt DayCalc Ihre Erinnerungen über EventKit: Liste, Titel, Notizen, URL, Ort, Beginn und Fälligkeit, Priorität, Abschlussstatus, Alarme und Wiederholungsregeln der Erinnerungen, die Sie in DayCalc ansehen oder bearbeiten. iOS gewährt den Zugriff auf Erinnerungen nur als vollen Zugriff. DayCalc verwendet ihn ausschließlich, um Erinnerungen anzuzeigen, zu erstellen, abzuschließen, zu bearbeiten und zu löschen, wenn Sie dies in der App tun. Verbundene Erinnerungen verbleiben im von iOS verwalteten Erinnerungsbestand; DayCalc kopiert den Erinnerungsbestand nicht in eine eigene dauerhafte Datenbank. Die oben beschriebenen Wiederherstellungsentwürfe können einzelne bearbeitete Werte und ihre ursprünglichen Fassungen lokal enthalten.
 
 Wenn Sie in DayCalc einen Ort für ein Kalenderereignis oder eine Erinnerung suchen, sendet DayCalc den von Ihnen eingegebenen Suchtext über MapKit an Apples Kartendienst, um passende Orte und Adressen abzurufen. DayCalc fordert für diese Suche nicht den aktuellen Standort Ihres Geräts an. Beim Speichern kann der ausgewählte Ort über EventKit in das Ereignis oder die Erinnerung übernommen werden, bei Erinnerungen einschließlich einer von Ihnen gewählten Ankunfts- oder Verlassen-Bedingung. Apple verarbeitet die Suchanfrage nach seinen Datenschutzbestimmungen.
 
 DayCalc wertet Kalender- oder Erinnerungsinhalte nicht für Analysen, Diagnosen, Produktentscheidungen oder Support aus und übermittelt bestehende Kalender- oder Erinnerungsinhalte nicht zu diesen Zwecken. Die oben beschriebene, von Ihnen gestartete Adresssuche sendet Ihren Suchtext an Apple Karten. Kartenvorschauen für Ereignis- und Erinnerungsorte verwenden ebenfalls Apple Karten, um das betreffende Gebiet anzuzeigen; sie fordern nicht den aktuellen Standort Ihres Geräts an.
 
-Wenn Sie ausdrücklich ein Ereignis in Ihren Kalender exportieren oder eine Deadline in Apple Erinnerungen übernehmen, übergibt DayCalc die von Ihnen bestätigten Werte an EventKit. Kalender- und Erinnerungskonten sowie deren synchronisierte Dienste werden von Apple oder dem jeweiligen Kontenanbieter verwaltet und unterliegen deren Datenschutzbestimmungen. Die Berechtigungen für Kalender und Erinnerungen können jederzeit in den iOS-Einstellungen geändert werden.
+Lokale Kalender und Erinnerungen funktionieren ohne diese EventKit-Berechtigungen. Wenn Sie ein Ereignis oder eine Erinnerung ausdrücklich zwischen einem verbundenen und dem lokalen Account kopieren oder verschieben, überträgt DayCalc die geprüften unterstützten Werte zwischen diesen Accounts. Eine in den lokalen Account importierte Kopie wird zu app-eigenem Inhalt und kann an der optionalen iCloud-Synchronisierung teilnehmen. Übertragungen mit geprüften Kopien behalten die Originale bis zu einer gesonderten Löschbestätigung. Ein CSV-Export erstellt eine temporäre Datei mit den ausgewählten oder allen lesbaren Inhalten für das von Ihnen im Systemdialog gewählte Ziel. Abbrechen ändert keine Quelle; DayCalc entfernt anschließend seine temporäre Datei. Kalender- und Erinnerungskonten sowie deren synchronisierte Dienste werden von Apple oder dem jeweiligen Kontenanbieter verwaltet und unterliegen deren Datenschutzbestimmungen. Die Berechtigungen für Kalender und Erinnerungen können jederzeit in den iOS-Einstellungen geändert werden.
 
 ## 5. Lokale Benachrichtigungen
 
-Wenn Sie in einer früheren DayCalc-Version Benachrichtigungszeiten für Deadlines ausgewählt haben, kann DayCalc für diese Deadlines lokale Benachrichtigungen planen, bis Sie sie übernehmen oder exportieren. Die Benachrichtigungsanfragen und deren Inhalt werden auf dem Gerät durch iOS verwaltet. DayCalc verwendet für diese Funktion keine Remote-Push-Benachrichtigungen. Alarme von Apple Erinnerungen werden von iOS Erinnerungen zugestellt, nicht von DayCalc. Die Benachrichtigungsberechtigung kann jederzeit in den iOS-Einstellungen geändert werden.
+DayCalc plant lokale Benachrichtigungen für unterstützte Hinweise lokaler Ereignisse und Erinnerungen sowie für Timer im Mitteilungsmodus. Die Anfragen können Eintragstitel und Zeitangaben enthalten und werden auf dem Gerät von iOS verwaltet. DayCalc verwendet keine Remote-Push-Benachrichtigungen zur Zustellung dieser lokalen Hinweise. Die gespeicherte Warteschlange teilt sich bis zu 64 eingeplante Anfragen und wird bei App-Ausführung nachgefüllt; Nachfüllen im Hintergrund und Zustellung sind nicht garantiert. Jedes synchronisierte Gerät verwaltet seine Hinweise selbst; ein Gerät ohne Verbindung kann noch einen älteren eingeplanten Hinweis anzeigen. Verbundene Kalender- und Erinnerungsaccounts nutzen die jeweiligen systemeigenen Mitteilungsdienste. Sie können die Mitteilungsberechtigung in den iOS-Einstellungen ändern.
+
+## 5a. Optionale iCloud-Synchronisierung
+
+Die Synchronisierung ist auf jedem Gerät zunächst ausgeschaltet. Wenn Sie unter Einstellungen → Präferenzen die iCloud Synchronisierung einschalten, überträgt DayCalc seine lokalen Kalender- und Erinnerungsdaten, Erledigungsverläufe, konkurrierenden Versionen sowie die für Änderungen und Löschungen erforderlichen Metadaten über Apple CloudKit in Ihre private iCloud-Datenbank. Dazu gehören unterstützte Inhalte, die Sie bewusst in den lokalen Account kopiert haben. Apple stellt diesen Speicher unter seinen iCloud-Bedingungen bereit. DayCalc synchronisiert darüber weder Ihren gesamten EventKit-Bestand noch andere App-Einstellungen, Wiederherstellungsentwürfe, Übertragungsjournale oder gerätespezifische Mitteilungsbelege. CloudKit kann stille Änderungsmitteilungen zum Aktualisieren synchronisierter Inhalte verwenden; diese sind von den lokalen Hinweisen oben getrennt.
+
+Das Ausschalten behält lokale und Cloud-Daten; andere aktivierte Geräte können weiter synchronisieren. Abmelden, Wechseln des iCloud-Accounts oder erkanntes Entfernen von DayCalcs Cloud-Daten schaltet die Synchronisierung aus und erfordert eine neue ausdrückliche Zustimmung. Lokale Einträge bleiben verfügbar. Eindeutige Änderungen werden automatisch zusammengeführt; ungeklärte Versionen bleiben zur Prüfung erhalten. Lokales Speichern garantiert keine sofortige Cloud-Zustellung.
 
 ## 6. Diagnose- und Fehlerberichte
 
@@ -83,7 +90,9 @@ DayCalc kann die Suche von Apple Maps verwenden oder Websites, E-Mail-Programme,
 
 ## 8. Aufbewahrung und Löschung
 
-Sie können Wiederherstellungsentwürfe, verbliebene Deadlines, Berechnungsverläufe und Einstellungen über verfügbare App-Funktionen entfernen. Durch das Löschen der App werden die lokal von DayCalc gespeicherten App-Daten entfernt, vorbehaltlich des normalen Verhaltens von iOS-Backups. In Apple Kalender exportierte Ereignisse werden dadurch nicht automatisch gelöscht und müssen im Kalender verwaltet werden. Erinnerungen, die Sie in DayCalc erstellen oder aus Deadlines übernehmen, liegen in Apple Erinnerungen; DayCalc löscht sie nur, wenn Sie sie in der App löschen, und sie bleiben ansonsten in Erinnerungen verwaltbar.
+Sie können lokale Organizer-Einträge, Wiederherstellungsentwürfe, Berechnungsverläufe und Einstellungen über die verfügbaren App-Funktionen entfernen. Die Synchronisierung behält Änderungs- und Löschbelege sowie ungeklärte Versionen für einen sicheren Abgleich. Das Löschen eines sichtbaren Eintrags entfernt nicht sofort jede historische Version. Das Löschen der App entfernt die lokal von DayCalc gespeicherten Daten vorbehaltlich des normalen iOS-Backup-Verhaltens, löscht aber keine vorhandenen DayCalc-iCloud-Inhalte. Nach einer Neuinstallation ist die Synchronisierung ausgeschaltet; ausdrückliches Einschalten kann erhaltene Cloud-Inhalte abrufen. Verwalten Sie das Entfernen von DayCalcs Cloud-Daten gesondert in den iCloud-Einstellungen von iOS. Nach Erkennen der Entfernung bleiben lokale Inhalte erhalten und benötigen vor dem erneuten Hochladen eine neue Zustimmung.
+
+In Apple Kalender exportierte Ereignisse werden beim Entfernen von DayCalc nicht automatisch gelöscht. Verbundene Erinnerungen und geprüfte Kopien bleiben ebenfalls in ihrem Account, bis sie dort oder über eine autorisierte DayCalc-Aktion ausdrücklich gelöscht werden. Außerhalb von DayCalc gespeicherte oder geteilte Dateien unterliegen der Kontrolle des jeweiligen Ziels.
 
 ## 9. Sicherheit
 

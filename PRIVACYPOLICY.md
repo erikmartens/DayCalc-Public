@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.5
-Last updated: 2026-10-29
+Version: 1.6
+Last updated: 2026-11-12
 -->
 
 # Privacy Policy
@@ -17,9 +17,9 @@ Last updated: 2026-10-29
 
 
 
-**Version:** 1.5
+**Version:** 1.6
 
-**Last updated:** 2026-10-29
+**Last updated:** 2026-11-12
 
 ## 1. Overview
 
@@ -33,31 +33,38 @@ DayCalc does not require a user account. The App does not sell personal data, us
 
 DayCalc may store the following information locally on your device:
 
-- deadlines created in earlier DayCalc versions that you have not yet moved to Apple Reminders or exported, including their title, due date, category, completion state, and selected notification times
-- content-free receipts that let DayCalc verify that a deadline was moved to Apple Reminders; a receipt holds identifiers and a keyed fingerprint, never the reminder's title, notes, or dates
+- local calendars, reminder lists, events and reminders, including names, colors, titles, notes, dates, time zones, URLs, locations, recurrence, alert choices, completion history and competing versions
+- supported Deadline archives from version 2.3.6 until their automatic conversion to local reminders is verified, plus migration completion and recovery records
+- transfer progress and verification evidence, including source/destination identities, revisions and keyed content fingerprints
 - recent date-calculation results
 - calendar visibility, appearance, language, and other app preferences
 - technical state needed for the app installation and the one-time migration of existing DayCalc data
 
 If access to a calendar or reminder list becomes unavailable while you are editing, you can choose to save a recovery draft on your device. The draft may contain the values you entered and the original values needed to check for conflicting edits, such as titles, notes, dates, list or calendar identifiers, URLs and locations. Opening a draft does not automatically save it to Calendar or Reminders. You can delete a draft; after a confirmed successful submission, DayCalc attempts to remove it and may retain it for cleanup if removal fails. Drafts with an unresolved save outcome remain on the device without automatically repeating the save. These drafts are not a copy of your Calendar or Reminders database and are not uploaded to a DayCalc server.
 
-This app data is not uploaded to a DayCalc server for the App to operate.
+The App and its widgets share local organizer data on this device. Notification queues, transfer recovery, app preferences and synchronization consent remain device-local. This app data is not uploaded to a DayCalc server for the App to operate. Optional iCloud synchronization is described below.
 
 ## 4. Calendar and Reminders Access
 
-If you grant calendar access, DayCalc reads the calendar, event, and calendar-metadata values needed by the selected features and writes the changes you confirm through Apple's EventKit framework. Calendar data remains in the iOS-managed calendar store; DayCalc does not copy the entire calendar store into its own persistent database.
+If you grant calendar access, DayCalc reads the calendar, event, and calendar-metadata values needed by the selected features and writes the changes you confirm through Apple's EventKit framework. Connected calendar data remains in the iOS-managed calendar store; DayCalc does not copy the entire calendar store into its own persistent database.
 
-If you grant Reminders access, DayCalc reads and writes your reminders through EventKit: the list, title, notes, URL, location, start and due dates, priority, completion state, alarms, and repeat rules of the reminders you view or edit in DayCalc. iOS grants Reminders access only as full access. DayCalc uses it solely to show, create, complete, edit, and delete reminders when you do so in the App. Reminders remain in the iOS-managed Reminders store; DayCalc does not copy the Reminders store into its own persistent database. The recovery drafts described above may retain individual edited values and their original baselines locally.
+If you grant Reminders access, DayCalc reads and writes your reminders through EventKit: the list, title, notes, URL, location, start and due dates, priority, completion state, alarms, and repeat rules of the reminders you view or edit in DayCalc. iOS grants Reminders access only as full access. DayCalc uses it solely to show, create, complete, edit, and delete reminders when you do so in the App. Connected reminders remain in the iOS-managed Reminders store; DayCalc does not copy the Reminders store into its own persistent database. The recovery drafts described above may retain individual edited values and their original baselines locally.
 
 When you search for a calendar event or reminder location in DayCalc, DayCalc sends the search text you enter to Apple's Maps service through MapKit to retrieve matching places and addresses. DayCalc does not request your device's current location for this search. When you save, the selected place can be written to the event or reminder through EventKit, including an arriving or leaving condition for a reminder if you choose one. Apple processes the search request under its privacy terms.
 
 DayCalc does not inspect Calendar or Reminders content for analytics, diagnostics, product decisions, or support, and does not transmit existing Calendar or Reminders content for those purposes. The user-initiated address search described above sends the search text you enter to Apple Maps. Map previews for event and reminder locations also use Apple Maps to display the relevant area; they do not request your device's current location.
 
-When you expressly export an event to your calendar or move a deadline to Apple Reminders, DayCalc gives the values you confirm to EventKit. Calendar and Reminders accounts and their synchronized services are managed by Apple or the relevant account provider and are subject to their privacy terms. You can change calendar and Reminders permission at any time in iOS Settings.
+Local calendars and reminders work without either EventKit permission. When you expressly copy or move an event or reminder between a connected account and the local account, DayCalc transfers the reviewed supported values between those accounts. A copy imported into the local account becomes app-owned content and can participate in optional iCloud synchronization. Transfers that require verified copies retain the originals until a separate deletion confirmation. CSV export creates a temporary file containing the selected or all-readable content for the destination you choose in the system share sheet; cancellation does not change the source items, and DayCalc removes its temporary file afterwards. Calendar and Reminders accounts and their synchronized services are managed by Apple or the relevant account provider and are subject to their privacy terms. You can change calendar and Reminders permission at any time in iOS Settings.
 
 ## 5. Local Notifications
 
-If you selected notification times for deadlines in an earlier DayCalc version, DayCalc may schedule local notifications for those deadlines until you move or export them. Notification requests and their content are managed on the device by iOS. DayCalc does not use remote push notifications for this feature. Alarms of Apple Reminders are delivered by iOS Reminders, not by DayCalc. You can change notification permission at any time in iOS Settings.
+DayCalc schedules local notifications for supported alerts on local events and reminders and for timers using Notification mode. Notification requests can contain item titles and timing information and are managed on the device by iOS. DayCalc does not use remote push notifications to deliver these local alerts. The saved queue shares up to 64 scheduled requests and refills when the App runs; background refill and delivery are not guaranteed. Each synchronized device manages its own alerts, and an offline device may still show an older scheduled alert. Connected Calendar and Reminders accounts use their system notification owners. You can change notification permission in iOS Settings.
+
+## 5a. Optional iCloud Synchronization
+
+Synchronization is off by default on each device. If you enable iCloud Synchronization in Settings → Preferences, DayCalc sends its local calendar and reminder records, completion history, conflicting versions and the metadata needed to synchronize changes and deletions to your private iCloud database through Apple CloudKit. This includes supported content you deliberately copied into the local account. Apple provides this storage under its iCloud terms. DayCalc does not synchronize your whole EventKit store, unrelated app preferences, recovery drafts, transfer journals or device notification receipts through this feature. CloudKit can use silent change notifications to refresh synchronized content; these are separate from the local alerts above.
+
+Turning synchronization off retains local and cloud data; other enabled devices may continue syncing. Signing out, switching iCloud accounts or detected removal of DayCalc cloud data turns synchronization off and requires fresh opt-in. Local records remain available. Safe changes merge automatically; unresolved versions remain available for review. Local saving does not guarantee immediate cloud delivery.
 
 ## 6. Diagnostics and Error Reporting
 
@@ -83,7 +90,9 @@ DayCalc may use Apple Maps search or open websites, email applications, GitHub, 
 
 ## 8. Retention and Deletion
 
-You can remove recovery drafts, remaining deadlines, calculation history, and preferences through available App controls. Deleting the App removes app data stored locally by DayCalc, subject to normal iOS backup behavior. Events exported to Apple Calendar are not automatically deleted and must be managed in Calendar. Reminders you create in DayCalc or move from deadlines live in Apple Reminders; DayCalc deletes them only when you delete them in the App, and they otherwise remain manageable in Reminders.
+You can remove local organizer items, recovery drafts, calculation history and preferences through available App controls. Synchronization retains change/deletion evidence and unresolved versions needed for safe reconciliation; deleting a visible item does not immediately erase every historical version. Deleting the App removes app data stored locally by DayCalc, subject to normal iOS backup behavior, but does not delete existing DayCalc iCloud content. Reinstallation starts with synchronization off; explicit opt-in can retrieve retained cloud content. Manage DayCalc cloud-data removal separately in iOS iCloud settings. When removal is detected, local content remains and fresh consent is required before upload resumes.
+
+Events exported to Apple Calendar are not automatically deleted when DayCalc is removed. Connected reminders and verified copies also remain in their account until explicitly deleted there or through an authorized DayCalc action. Files saved or shared outside DayCalc remain under the destination's control.
 
 ## 9. Security
 
