@@ -5,7 +5,7 @@
 🌍 **Dieses Dokument ist in anderen Sprachen verfügbar:**  
 [🇺🇸 English](../README.md) | 🇩🇪 Deutsch
 
-[Datenschutzerklärung](../legal/de-DE/privacy-policy.de.md) | [Nutzungsbedingungen](../legal/de-DE/terms-of-use.de.md) | [Neu in Version 3.0.0](../whats-new/README.de.md)
+[Datenschutzerklärung](../legal/de-DE/privacy-policy.de.md) | [Nutzungsbedingungen](../legal/de-DE/terms-of-use.de.md) | [Benutzerhandbuch](../help/user-manual/de.md) | [Häufige Fragen](../help/faq/de.md) | [Neu in Version 3.0.0](../whats-new/README.de.md)
 
 ---
 
