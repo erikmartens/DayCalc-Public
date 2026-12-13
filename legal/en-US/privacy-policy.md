@@ -105,3 +105,7 @@ DayCalc is not directed specifically to children and does not knowingly collect 
 ## 11. Changes
 
 This Privacy Policy may be updated when features or data handling change. The current version will be made available in the App and in the public legal documents.
+
+## Contact
+
+For questions, contact: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

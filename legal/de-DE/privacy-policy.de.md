@@ -105,3 +105,7 @@ DayCalc richtet sich nicht gezielt an Kinder und sammelt wissentlich keine perso
 ## 11. Änderungen
 
 Diese Datenschutzerklärung kann aktualisiert werden, wenn sich Funktionen oder Datenverarbeitung ändern. Die aktuelle Fassung wird in der App und in den öffentlichen rechtlichen Dokumenten bereitgestellt.
+
+## Kontakt
+
+Bei Fragen kontaktieren Sie: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
