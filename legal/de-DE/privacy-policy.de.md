@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.6
-Last updated: 2026-11-12
+Version: 1.8
+Last updated: 2026-12-17
 -->
 
 # Datenschutzerklärung
@@ -17,17 +17,25 @@ Last updated: 2026-11-12
 
 
 
-**Version:** 1.6
+**Version:** 1.8
 
-**Zuletzt aktualisiert:** 2026-11-12
+**Zuletzt aktualisiert:** 2026-12-17
 
 ## 1. Überblick
 
-DayCalc respektiert Ihre Privatsphäre. Die App stellt Kalender-, Erinnerungs- und Datumsberechnungsfunktionen bereit und verarbeitet Ihre app-spezifischen Daten grundsätzlich auf Ihrem Gerät.
+DayCalc respektiert Ihre Privatsphäre. Die App stellt Funktionen für Kalender, Erinnerungen, Datumsberechnungen, Standort und Weltuhr bereit und verarbeitet Ihre app-spezifischen Daten grundsätzlich auf Ihrem Gerät.
 
 ## 2. Konten, Tracking und Werbung
 
 DayCalc erfordert kein Benutzerkonto. Die App verkauft keine personenbezogenen Daten, verwendet keine Werbe-IDs und erstellt keine Werbe- oder Trackingprofile.
+
+## 2a. Käufe von DayCalc Pro
+
+DayCalc Pro ist optional. Für Käufe verwenden Sie Ihren Apple Account. Wenn Sie die Kaufansicht öffnen, fragt DayCalc die verfügbaren Angebote und Preise beim App Store ab. Apple wickelt die Zahlung ab. DayCalc erhält weder Ihre Kartendaten noch das Passwort Ihres Apple Accounts. Wie Apple Konto-, Kauf- und Zahlungsdaten verarbeitet, erfahren Sie unter [App Store & Datenschutz](https://www.apple.com/legal/privacy/data/de/app-store/).
+
+DayCalc prüft mit StoreKit von Apple, welche Käufe Ihnen Zugang zu Pro geben. Dazu wertet die App auf Ihrem Gerät verifizierte Transaktionsdaten aus, etwa das Produkt, den Abostatus und einen möglichen Widerruf des Zugangs. Die App prüft den Zugang beim Start, bei der Rückkehr in die App, bei Änderungen durch Apple und nach einem Kauf. Wenn Sie „Käufe wiederherstellen“ wählen, fordert DayCalc bei Apple einen Abgleich Ihrer Käufe an und prüft den Zugang erneut. Apple kann Sie dabei zur Anmeldung auffordern.
+
+DayCalc hält den aktuellen Zugangsstatus während der Laufzeit der App im Arbeitsspeicher. Die App führt keine eigene Kaufhistorie und sendet keine Transaktionsdaten an einen DayCalc-Server. Die optionale iCloud-Synchronisierung von DayCalc schließt Käufe aus. Wenn Sie die App löschen, bleiben Ihre Käufe im App Store und laufende Abos bestehen.
 
 ## 3. Lokale Datenspeicherung
 
@@ -55,6 +63,24 @@ Wenn Sie in DayCalc einen Ort für ein Kalenderereignis oder eine Erinnerung suc
 DayCalc wertet Kalender- oder Erinnerungsinhalte nicht für Analysen, Diagnosen, Produktentscheidungen oder Support aus und übermittelt bestehende Kalender- oder Erinnerungsinhalte nicht zu diesen Zwecken. Die oben beschriebene, von Ihnen gestartete Adresssuche sendet Ihren Suchtext an Apple Karten. Kartenvorschauen für Ereignis- und Erinnerungsorte verwenden ebenfalls Apple Karten, um das betreffende Gebiet anzuzeigen; sie fordern nicht den aktuellen Standort Ihres Geräts an.
 
 Lokale Kalender und Erinnerungen funktionieren ohne diese EventKit-Berechtigungen. Wenn Sie ein Ereignis oder eine Erinnerung ausdrücklich zwischen einem verbundenen und dem lokalen Account kopieren oder verschieben, überträgt DayCalc die geprüften unterstützten Werte zwischen diesen Accounts. Eine in den lokalen Account importierte Kopie wird zu app-eigenem Inhalt und kann an der optionalen iCloud-Synchronisierung teilnehmen. Übertragungen mit geprüften Kopien behalten die Originale bis zu einer gesonderten Löschbestätigung. Ein CSV-Export erstellt eine temporäre Datei mit den ausgewählten oder allen lesbaren Inhalten für das von Ihnen im Systemdialog gewählte Ziel. Abbrechen ändert keine Quelle; DayCalc entfernt anschließend seine temporäre Datei. Kalender- und Erinnerungskonten sowie deren synchronisierte Dienste werden von Apple oder dem jeweiligen Kontenanbieter verwaltet und unterliegen deren Datenschutzbestimmungen. Die Berechtigungen für Kalender und Erinnerungen können jederzeit in den iOS-Einstellungen geändert werden.
+
+## 4a. Mein Standort und Apple Karten
+
+Unter „Mein Standort“ legen Sie den Ort für das lokale Wetter fest. Sie können das Geräte-GPS verwenden, eine feste Adresse oder eine Kartenmarkierung wählen oder auf einen Standort verzichten. In dieser Version ruft DayCalc für den hier gewählten Standort keine Wetterdaten ab.
+
+DayCalc fragt erst nach dem Standortzugriff, wenn Sie in der Ansicht „Heute“ auf „Standort aktivieren“ tippen oder in der Standortauswahl das Geräte-GPS aktivieren. Sie können den Hinweis unter „Heute“ schließen und später in den Einstellungen entscheiden.
+
+Mit Ihrer Erlaubnis ermittelt DayCalc im Vordergrund die Position Ihres Geräts und zeigt sie auf der Karte an. iOS bestimmt, mit welcher Genauigkeit die App Ihre Position erhält. DayCalc bittet um Zugriff „Beim Verwenden der App“. Sie können den [Standortzugriff in den iOS-Einstellungen ändern](https://support.apple.com/de-de/102647).
+
+DayCalc speichert Ihre Auswahl und den Berechtigungsstatus auf Ihrem Gerät. Auch Koordinaten, eine ungefähre Position und die zugehörige Adresse können dort gespeichert werden. Wenn Sie einen festen Standort wählen oder auf einen Standort verzichten, beendet DayCalc die automatischen GPS-Aktualisierungen. Eine frühere GPS-Position kann auf dem Gerät gespeichert bleiben. Die Einstellung für den Standortzugriff in iOS bleibt dabei unverändert.
+
+Einen festen Standort können Sie auch ohne GPS-Zugriff auswählen. Wenn Sie [Apple Karten](https://www.apple.com/legal/privacy/data/de/apple-maps/) verwenden oder eine Adresse suchen, kann Apple den angezeigten Kartenausschnitt, Ihren Suchtext und Koordinaten verarbeiten, um die Karte anzuzeigen, einen Ort zu finden oder einer Markierung eine Adresse zuzuordnen.
+
+## 4b. Wetter in der Weltuhr
+
+Das Wetter in der Weltuhr ist unabhängig von „Mein Standort“. Um die Koordinaten für eine gespeicherte Zeitzone zu ermitteln, übermittelt DayCalc den Namen der Stadt und des Landes an Apple. Die App und das Weltuhr-Widget mit Detailansicht übermitteln die Koordinaten der Stadt an [Apple WeatherKit](https://developer.apple.com/weatherkit/), um aktuelle Wetterdaten und Vorhersagen abzurufen. Dies funktioniert auch, wenn Sie den GPS-Zugriff verweigern oder keinen Standort wählen.
+
+DayCalc speichert die ausgewählten Zeitzonen lokal. App und Widget speichern Wetterdaten, Ortskoordinaten und Beobachtungszeiten in einem gemeinsamen Zwischenspeicher auf Ihrem Gerät. Das Widget mit Detailansicht kann die Daten für seine Stadt auch bei geschlossener App aktualisieren. Wenn Sie eine Uhr entfernen, können Wetterdaten bis zur nächsten Bereinigung auf dem Gerät verbleiben.
 
 ## 5. Lokale Benachrichtigungen
 

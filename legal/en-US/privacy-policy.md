@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.6
-Last updated: 2026-11-12
+Version: 1.8
+Last updated: 2026-12-17
 -->
 
 # Privacy Policy
@@ -17,17 +17,25 @@ Last updated: 2026-11-12
 
 
 
-**Version:** 1.6
+**Version:** 1.8
 
-**Last updated:** 2026-11-12
+**Last updated:** 2026-12-17
 
 ## 1. Overview
 
-DayCalc respects your privacy. The App provides calendar, reminder, and date-calculation features and processes your app-specific data primarily on your device.
+DayCalc respects your privacy. The App provides calendar, reminder, date calculation, location and World Clock features and processes your app-specific data primarily on your device.
 
 ## 2. Accounts, Tracking, and Advertising
 
 DayCalc does not require a user account. The App does not sell personal data, use advertising identifiers, or create advertising or tracking profiles.
+
+## 2a. DayCalc Pro purchases
+
+DayCalc Pro is optional. You use your Apple Account for purchases. When you open the purchase screen, DayCalc asks the App Store for available offers and prices. Apple handles billing. DayCalc does not receive your payment card details or Apple Account password. Apple describes how it processes account, purchase and payment information in [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/app-store/).
+
+DayCalc uses Apple’s StoreKit to check which purchases give you access to Pro. On your device, the App checks verified transaction information such as the product, subscription status and any revocation. It checks again when you open or return to the App, when Apple reports a change and when you buy or restore purchases. Restoring purchases asks Apple to sync your purchase information and may require you to sign in.
+
+DayCalc keeps the current access status in memory while the App runs. DayCalc does not maintain its own purchase history or send transaction records to a DayCalc server. DayCalc’s optional iCloud sync excludes purchases. Deleting the App leaves your App Store purchase history and any active subscription in place.
 
 ## 3. Local Data Storage
 
@@ -55,6 +63,24 @@ When you search for a calendar event or reminder location in DayCalc, DayCalc se
 DayCalc does not inspect Calendar or Reminders content for analytics, diagnostics, product decisions, or support, and does not transmit existing Calendar or Reminders content for those purposes. The user-initiated address search described above sends the search text you enter to Apple Maps. Map previews for event and reminder locations also use Apple Maps to display the relevant area; they do not request your device's current location.
 
 Local calendars and reminders work without either EventKit permission. When you expressly copy or move an event or reminder between a connected account and the local account, DayCalc transfers the reviewed supported values between those accounts. A copy imported into the local account becomes app-owned content and can participate in optional iCloud synchronization. Transfers that require verified copies retain the originals until a separate deletion confirmation. CSV export creates a temporary file containing the selected or all-readable content for the destination you choose in the system share sheet; cancellation does not change the source items, and DayCalc removes its temporary file afterwards. Calendar and Reminders accounts and their synchronized services are managed by Apple or the relevant account provider and are subject to their privacy terms. You can change calendar and Reminders permission at any time in iOS Settings.
+
+## 4a. My Location and Apple Maps
+
+My Location lets you set a place for local weather. You can use Device GPS, choose a fixed address or map pin, or select None. This version of DayCalc does not request weather data for the location you choose here.
+
+DayCalc asks for location access only when you tap the activation button on Today or choose to use GPS in the location picker. You can dismiss the Today prompt and decide later in Settings.
+
+With your permission, DayCalc uses the device’s position while the App is in the foreground to update your location and show it on the map. iOS controls the accuracy of the position it provides. DayCalc requests “While Using the App” access. You can [change location access in iOS Settings](https://support.apple.com/en-us/102647) at any time.
+
+DayCalc stores your choice and permission status on your device. It can also store coordinates, an approximate position and the corresponding address. Choosing a fixed location or None stops automatic GPS updates. A previous GPS position can remain stored locally. Changing the source does not change your iOS permission.
+
+You can choose a fixed location without granting GPS access. When you use [Apple Maps](https://www.apple.com/legal/privacy/data/en/apple-maps/) or look up an address, Apple may process the area displayed, your search text and coordinates to show the map, find a place or match a pin to an address.
+
+## 4b. World Clock weather
+
+World Clock weather is independent of My Location. DayCalc sends the city and country associated with a saved time zone to Apple to look up its coordinates. The App and its detailed World Clock widget request current conditions and forecasts for those city coordinates through [Apple WeatherKit](https://developer.apple.com/weatherkit/). Denying GPS access or selecting None does not disable weather for saved cities.
+
+DayCalc stores saved time zones locally. The App and widget share a local cache of weather data, city coordinates and observation times. The detailed widget can refresh its city while the App is closed. Removing a clock can leave cached weather on the device until a later cleanup.
 
 ## 5. Local Notifications
 
