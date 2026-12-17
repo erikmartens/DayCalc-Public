@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.2
-Last updated: 2026-10-28
+Version: 1.4
+Last updated: 2026-12-17
 -->
 
 # Terms of Use
@@ -17,25 +17,41 @@ Last updated: 2026-10-28
 
 
 
-**Version:** 1.2
+**Version:** 1.4
 
-**Last updated:** 2026-10-28
+**Last updated:** 2026-12-17
 
 ## 1. Overview
 
-These Terms of Use govern your use of DayCalc ("the App"). The App provides a mobile interface for calendar events, Apple Reminders, deadlines from earlier DayCalc versions, countdowns, and date calculations.
+These Terms of Use govern your use of DayCalc ("the App"). The App provides a mobile interface for calendar events, Apple Reminders, deadlines from earlier DayCalc versions, countdowns, date calculations, location preferences and World Clock weather.
 
 ## 2. Privacy
 
-Your use of the App is also subject to the DayCalc Privacy Policy, which describes how the App handles local data, calendar and Reminders access, notifications, support communication, and external services.
+Your use of the App is also subject to the DayCalc Privacy Policy, which describes how the App handles local data, calendar and Reminders access, notifications, purchases, location and weather data, support communication, and external services.
 
 Technical diagnostics help investigate faults; they do not guarantee detection, recovery, or a support response. Local log retention is limited, and system crash-report delivery can be delayed or unavailable. You control automatic reporting in the App and choose whether to attach logs to a support email. Review attachments before sending; their processing, retention and Firebase identifiers are described in the Privacy Policy.
+
+## 2a. DayCalc Pro and App Store billing
+
+Where available, you can choose a monthly or yearly subscription to DayCalc Pro or buy lifetime access for a one-time payment. The App Store shows the applicable price, billing period and purchase terms before you confirm. Apple charges your selected payment method through your Apple Account.
+
+A subscription renews automatically for the selected period until you cancel. To manage or cancel it on your iPhone or iPad, go to **Settings → your name → Subscriptions** and select DayCalc. Check the renewal or expiration date shown by Apple. [Apple explains how to cancel a subscription](https://support.apple.com/en-us/118428).
+
+**Buying lifetime access does not cancel an existing subscription.** To avoid further subscription charges, cancel it separately through Apple before it renews. Deleting DayCalc alone does not stop renewal.
+
+To [restore eligible purchases](https://support.apple.com/en-us/108096), sign in with the same Apple Account you used to buy them and select Restore Purchases on the Pro screen if access is missing. DayCalc checks access with the App Store. Pro access ends when the subscription expires or Apple revokes the purchase, unless you have another valid purchase. Your statutory rights remain unaffected.
 
 ## 3. Calendar and Reminders Data and Permissions
 
 Some features require calendar, Reminders, or notification permission. You can manage these permissions in iOS Settings. If a permission, account, or system service is unavailable, related features may be limited or unavailable.
 
 Calendar and Reminders data and their synchronized services are managed by Apple or the relevant account provider. DayCalc does not guarantee the availability, synchronization, or accuracy of external calendar or reminder data.
+
+## 3a. Optional location access and World Clock weather
+
+You can use My Location with Device GPS, a fixed address or a map pin, or choose None. Only the GPS option requires permission to use your device’s location. You can change that permission in iOS Settings. Maps, address lookup and weather updates depend on the availability of Apple services and may require an internet connection.
+
+World Clock and its detailed widget use Apple WeatherKit for the selected city. They work independently of your device’s GPS. Conditions may differ from those at your exact position. Map results, observations and forecasts can be inaccurate, delayed or unavailable. Check the selected place before saving it. Use weather information for general guidance and consult official weather warnings for safety decisions.
 
 ## 4. User Responsibility
 

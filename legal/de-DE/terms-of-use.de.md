@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.2
-Last updated: 2026-10-28
+Version: 1.4
+Last updated: 2026-12-17
 -->
 
 # Nutzungsbedingungen
@@ -17,25 +17,41 @@ Last updated: 2026-10-28
 
 
 
-**Version:** 1.2
+**Version:** 1.4
 
-**Zuletzt aktualisiert:** 2026-10-28
+**Zuletzt aktualisiert:** 2026-12-17
 
 ## 1. Überblick
 
-Diese Nutzungsbedingungen regeln Ihre Nutzung von DayCalc ("die App"). Die App stellt eine mobile Oberfläche für Kalenderereignisse, Apple Erinnerungen, Deadlines aus früheren DayCalc-Versionen, Countdowns und Datumsberechnungen bereit.
+Diese Nutzungsbedingungen regeln Ihre Nutzung von DayCalc ("die App"). Die App stellt eine mobile Oberfläche für Kalenderereignisse, Apple Erinnerungen, Deadlines aus früheren DayCalc-Versionen, Countdowns, Datumsberechnungen, Standorteinstellungen und Wetterdaten der Weltuhr bereit.
 
 ## 2. Datenschutz
 
-Ihre Nutzung der App unterliegt ebenfalls der DayCalc-Datenschutzerklärung. Sie beschreibt, wie die App lokale Daten, den Zugriff auf Kalender und Erinnerungen, Benachrichtigungen, Support-Kommunikation und externe Dienste behandelt.
+Ihre Nutzung der App unterliegt ebenfalls der DayCalc-Datenschutzerklärung. Sie beschreibt, wie die App lokale Daten, den Zugriff auf Kalender und Erinnerungen, Benachrichtigungen, Käufe, Standort- und Wetterdaten, Support-Kommunikation und externe Dienste behandelt.
 
 Technische Diagnosen helfen bei der Untersuchung von Fehlern; sie garantieren weder deren Erkennung oder Behebung noch eine Support-Antwort. Lokale Protokolle werden nur begrenzt aufbewahrt; systemseitige Absturzberichte können verspätet oder gar nicht verfügbar sein. Sie steuern die automatische Berichterstattung in der App und entscheiden, ob Sie Protokolle an eine Support-E-Mail anhängen. Prüfen Sie Anhänge vor dem Senden; Verarbeitung, Aufbewahrung und Firebase-Kennungen sind in der Datenschutzerklärung beschrieben.
+
+## 2a. DayCalc Pro und Abrechnung über den App Store
+
+Je nach Verfügbarkeit können Sie für DayCalc Pro ein Monats- oder Jahresabo abschließen oder den lebenslangen Zugang einmalig kaufen. Vor der Bestätigung zeigt der App Store den geltenden Preis, den Abrechnungszeitraum und die Kaufbedingungen an. Apple belastet die für Ihren Apple Account gewählte Zahlungsmethode.
+
+Ihr Abo verlängert sich automatisch um den gewählten Zeitraum, bis Sie es kündigen. Auf dem iPhone oder iPad können Sie es unter **Einstellungen → Ihr Name → Abonnements** verwalten oder kündigen. Wählen Sie dort DayCalc aus und beachten Sie das von Apple angezeigte Verlängerungs- oder Ablaufdatum. [Apple erklärt, wie Sie ein Abo kündigen](https://support.apple.com/de-de/118428).
+
+**Der Kauf des lebenslangen Zugangs kündigt kein bestehendes Abo.** Um weitere Abbuchungen zu vermeiden, kündigen Sie das Abo vor der nächsten Verlängerung separat bei Apple. Das Löschen der App allein beendet die Verlängerung ebenfalls nicht.
+
+Falls Ihnen der Zugang fehlt, melden Sie sich mit demselben Apple Account an, den Sie für den Kauf verwendet haben. Wählen Sie in der Pro-Ansicht „Käufe wiederherstellen“. [Apple erklärt die Wiederherstellung](https://support.apple.com/de-de/108096). DayCalc prüft den Zugang über den App Store. Läuft das Abo ab oder widerruft Apple den Kauf, endet der Pro-Zugang, sofern Sie keinen weiteren gültigen Kauf haben. Ihre gesetzlichen Rechte bleiben unberührt.
 
 ## 3. Kalender- und Erinnerungsdaten und Berechtigungen
 
 Einige Funktionen benötigen Kalender-, Erinnerungs- oder Benachrichtigungsberechtigungen. Sie können diese Berechtigungen in den iOS-Einstellungen verwalten. Wenn eine Berechtigung, ein Konto oder ein Systemdienst nicht verfügbar ist, können zugehörige Funktionen eingeschränkt oder nicht verfügbar sein.
 
 Kalender- und Erinnerungsdaten sowie deren synchronisierte Dienste werden von Apple oder dem jeweiligen Kontenanbieter verwaltet. DayCalc garantiert nicht die Verfügbarkeit, Synchronisierung oder Richtigkeit externer Kalender- oder Erinnerungsdaten.
+
+## 3a. Freiwilliger Standortzugriff und Wetter in der Weltuhr
+
+Unter „Mein Standort“ können Sie das Geräte-GPS, eine feste Adresse oder eine Kartenmarkierung wählen oder auf einen Standort verzichten. Nur für die GPS-Option muss DayCalc auf den Standort Ihres Geräts zugreifen dürfen. Sie können diese Berechtigung in den iOS-Einstellungen ändern. Karten, Adresssuche und Wetteraktualisierungen hängen von der Verfügbarkeit der Apple-Dienste ab und können eine Internetverbindung erfordern.
+
+Die Weltuhr und das Widget mit Detailansicht verwenden Apple WeatherKit für die ausgewählte Stadt. Beide funktionieren unabhängig vom GPS Ihres Geräts. Das Wetter an Ihrem genauen Standort kann abweichen. Kartenergebnisse, Messwerte und Vorhersagen können ungenau, verspätet oder nicht verfügbar sein. Prüfen Sie den ausgewählten Ort vor dem Speichern. Wetterdaten dienen der allgemeinen Orientierung. Beachten Sie bei sicherheitsrelevanten Entscheidungen amtliche Wetterwarnungen.
 
 ## 4. Verantwortung des Nutzers
 
