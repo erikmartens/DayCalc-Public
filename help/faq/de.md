@@ -7,7 +7,7 @@
 
 ---
 
-Deutscher Entwurf • 28. November 2026
+26. Dezember 2026
 
 ## Wie lösche ich ein Ereignis?
 

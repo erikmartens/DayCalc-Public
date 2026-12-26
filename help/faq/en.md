@@ -7,7 +7,7 @@
 
 ---
 
-English draft • 28 November 2026
+26 December 2026
 
 ## How do I delete an event?
 
