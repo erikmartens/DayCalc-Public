@@ -35,7 +35,7 @@ Rulează în paralel temporizatoare unice, repetitive sau Pomodoro, cu widgeturi
 
 ### Ceas mondial cu informații meteo
 
-Verifică dintr-o privire ora și vremea în întreaga lume, în aplicație sau cu ajutorul widgeturilor de pe ecranul principal.
+Vezi ora și vremea în aplicație și în widgeturi. Sincronizează orașele și ordinea lor prin iCloud. Fiecare dispozitiv încarcă separat datele meteo.
 
 ### Module noi pentru calculul datelor
 

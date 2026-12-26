@@ -35,7 +35,7 @@ Fes servir en paral·lel temporitzadors d’un sol ús, recurrents o Pomodoro, a
 
 ### Rellotge mundial amb el temps
 
-Consulta d’un cop d’ull l’hora i el temps arreu del món des de l’app o amb els ginys de la pantalla d’inici.
+Consulta l’hora i el temps a l’app i als ginys. Sincronitza les ciutats i l’ordre amb l’iCloud. Cada dispositiu carrega les seves dades meteorològiques.
 
 ### Nous mòduls de càlcul de dates
 

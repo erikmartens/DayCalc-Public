@@ -35,7 +35,7 @@ Jalankan pemasa sekali sahaja, berulang atau Pomodoro secara serentak dengan wid
 
 ### Jam dunia dengan cuaca
 
-Lihat waktu dan cuaca di seluruh dunia sepintas lalu dalam app atau melalui widget pada Skrin Utama.
+Lihat waktu dan cuaca dalam app dan widget. Segerakkan bandar dan susunannya melalui iCloud. Setiap peranti memuatkan data cuaca secara berasingan.
 
 ### Modul pengiraan tarikh baharu
 

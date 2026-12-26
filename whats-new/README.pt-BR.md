@@ -35,7 +35,7 @@ Use timers avulsos, recorrentes ou Pomodoro ao mesmo tempo, com widgets, Ativida
 
 ### Relógio mundial com previsão do tempo
 
-Confira rapidamente as horas e o tempo ao redor do mundo no app ou nos widgets da Tela de Início.
+Veja a hora e o tempo no app e nos widgets. Sincronize as cidades e a ordem delas com o iCloud. Cada dispositivo carrega seus próprios dados do tempo.
 
 ### Novos módulos de cálculo de datas
 

@@ -35,7 +35,7 @@ Jalankan timer sekali pakai, berulang, atau Pomodoro secara bersamaan dengan wid
 
 ### Jam dunia dengan cuaca
 
-Lihat waktu dan cuaca di berbagai belahan dunia sekilas melalui aplikasi atau widget di Layar Utama.
+Lihat waktu dan cuaca di app dan widget. Sinkronkan kota dan urutannya melalui iCloud. Setiap perangkat memuat data cuaca secara terpisah.
 
 ### Modul penghitungan tanggal baru
 

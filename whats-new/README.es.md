@@ -35,7 +35,7 @@ Usa en paralelo temporizadores de un solo uso, repetitivos o Pomodoro, con widge
 
 ### Reloj mundial con el tiempo
 
-Consulta de un vistazo la hora y el tiempo en todo el mundo desde la app o con los widgets de la pantalla de inicio.
+Consulta la hora y el tiempo en la app y los widgets. Sincroniza las ciudades y su orden con iCloud. Cada dispositivo obtiene sus propios datos del tiempo.
 
 ### Nuevos módulos de cálculo de fechas
 

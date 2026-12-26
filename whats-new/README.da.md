@@ -35,7 +35,7 @@ Kør engangstimere, gentagne timere eller Pomodoro-timere sideløbende med widge
 
 ### Verdensur med vejr
 
-Se hurtigt, hvad klokken er, og hvordan vejret er rundt om i verden, i appen eller med widgets på hjemmeskærmen.
+Se tid og vejr i appen og i widgets. Synkroniser byer og deres rækkefølge med iCloud. Hver enhed henter selv vejrudsigten.
 
 ### Nye moduler til datoberegning
 

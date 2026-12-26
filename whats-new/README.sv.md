@@ -35,7 +35,7 @@ Kör enstaka, återkommande eller Pomodoro-timers parallellt med widgetar, livea
 
 ### Världsklocka med väder
 
-Se snabbt vad klockan är och hur vädret är världen över, i appen eller med widgetar på hemskärmen.
+Se tid och väder i appen och i widgetar. Synkronisera städerna och deras ordning via iCloud. Varje enhet hämtar väderdata separat.
 
 ### Nya moduler för datumberäkning
 

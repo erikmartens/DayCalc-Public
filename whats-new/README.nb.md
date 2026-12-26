@@ -35,7 +35,7 @@ Kjør enkeltstående, gjentakende eller Pomodoro-nedtellinger samtidig, med widg
 
 ### Verdensklokke med vær
 
-Se klokkeslett og vær rundt om i verden med et raskt blikk i appen eller på widgetene på Hjem-skjermen.
+Se klokkeslett og vær i appen og i widgeter. Synkroniser byene og rekkefølgen deres med iCloud. Hver enhet henter værdata selv.
 
 ### Nye moduler for datoberegning
 

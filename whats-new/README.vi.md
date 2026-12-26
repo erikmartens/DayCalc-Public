@@ -35,7 +35,7 @@ Chạy đồng thời các bộ hẹn giờ một lần, lặp lại hoặc Pomo
 
 ### Đồng hồ thế giới kèm thời tiết
 
-Xem nhanh giờ và thời tiết trên khắp thế giới trong ứng dụng hoặc qua tiện ích trên Màn hình chính.
+Xem giờ và thời tiết trong ứng dụng và tiện ích. Đồng bộ hóa các thành phố và thứ tự hiển thị qua iCloud. Mỗi thiết bị tự tải dữ liệu thời tiết.
 
 ### Các mô-đun tính ngày mới
 

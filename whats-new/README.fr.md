@@ -35,7 +35,7 @@ Utilisez en parallèle des minuteurs ponctuels, récurrents ou Pomodoro, avec de
 
 ### Horloge mondiale et météo
 
-Consultez d’un coup d’œil l’heure et la météo dans le monde, depuis l’app ou les widgets de l’écran d’accueil.
+Consultez l’heure et la météo dans l’app et les widgets. Synchronisez vos villes et leur ordre avec iCloud. Chaque appareil charge ses propres données météo.
 
 ### Nouveaux modules de calcul de dates
 

@@ -35,7 +35,7 @@ Istodobno pokrenite jednokratne, ponavljajuće ili Pomodoro brojače vremena uz 
 
 ### Svjetski sat s vremenskom prognozom
 
-Jednim pogledom provjerite koliko je sati i kakvo je vrijeme diljem svijeta, u aplikaciji ili pomoću widgeta na početnom zaslonu.
+Provjerite vrijeme i vremenske prilike u aplikaciji i widgetima. Sinkronizirajte gradove i njihov redoslijed putem iClouda. Svaki uređaj zasebno dohvaća vremenske podatke.
 
 ### Novi moduli za izračune datuma
 

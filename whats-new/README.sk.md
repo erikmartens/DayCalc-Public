@@ -35,7 +35,7 @@ Spúšťajte súbežne jednorazové, opakované alebo Pomodoro časovače s widg
 
 ### Svetový čas s počasím
 
-Pozrite si čas a počasie na rôznych miestach sveta na prvý pohľad v aplikácii alebo vo widgetoch na ploche.
+Pozrite si čas a počasie v aplikácii aj vo widgetoch. Synchronizujte mestá a ich poradie cez iCloud. Každé zariadenie načítava počasie samostatne.
 
 ### Nové moduly na výpočty s dátumami
 

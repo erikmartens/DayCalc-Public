@@ -35,7 +35,7 @@ Usa al mismo tiempo temporizadores de una sola vez, repetitivos o Pomodoro, con 
 
 ### Reloj mundial con el clima
 
-Consulta de un vistazo la hora y el clima en todo el mundo desde la app o con los widgets de la pantalla de inicio.
+Consulta la hora y el clima en la app y los widgets. Sincroniza las ciudades y su orden con iCloud. Cada dispositivo obtiene sus propios datos del clima.
 
 ### Nuevos módulos de cálculo de fechas
 

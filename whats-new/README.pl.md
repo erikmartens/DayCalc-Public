@@ -35,7 +35,7 @@ Uruchamiaj równolegle minutniki jednorazowe, cykliczne lub Pomodoro. Korzystaj 
 
 ### Zegar światowy z pogodą
 
-Sprawdzaj czas i pogodę na całym świecie jednym spojrzeniem, w aplikacji lub za pomocą widżetów na ekranie początkowym.
+Sprawdzaj czas i pogodę w aplikacji i widżetach. Synchronizuj miasta i ich kolejność przez iCloud. Każde urządzenie osobno pobiera dane pogodowe.
 
 ### Nowe moduły kalkulatora dat
 

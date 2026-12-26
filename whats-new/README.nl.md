@@ -35,7 +35,7 @@ Laat eenmalige, herhalende of pomodorotimers tegelijk lopen, met widgets, live a
 
 ### Wereldklok met weer
 
-Bekijk in één oogopslag de tijd en het weer over de hele wereld, in de app of met widgets op het beginscherm.
+Bekijk de tijd en het weer in de app en in widgets. Synchroniseer steden en hun volgorde via iCloud. Elk apparaat haalt zelf de weergegevens op.
 
 ### Nieuwe modules voor datumberekeningen
 

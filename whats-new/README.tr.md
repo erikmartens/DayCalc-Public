@@ -35,7 +35,7 @@ Tek seferlik, tekrarlanan veya Pomodoro sayaçlarını araç takımları, Canlı
 
 ### Hava durumuyla dünya saati
 
-Dünyanın farklı yerlerindeki saati ve hava durumunu uygulamada veya Ana Ekran araç takımlarında bir bakışta görün.
+Uygulamada ve araç takımlarında saati ve hava durumunu görün. Şehirleri ve sıralarını iCloud ile eşzamanlayın. Her aygıt hava durumu verilerini ayrı ayrı alır.
 
 ### Yeni tarih hesaplama modülleri
 
