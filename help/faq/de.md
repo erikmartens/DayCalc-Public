@@ -25,7 +25,7 @@ Für Ereignisse in verbundenen Systemkalendern kommen Benachrichtigungen von der
 
 DayCalc sendet Hinweise für Ereignisse in seinem lokalen Account. Speichere einen Hinweis am Ereignis. DayCalc fragt nach der Mitteilungsberechtigung, wenn es erstmals einen zukünftigen lokalen Hinweis einplant. Du kannst Mitteilungen auch unter Einstellungen → Mitteilungen erlauben; bei verweigertem Zugriff führt die angebotene Aktion zu den Systemeinstellungen. Nach der Freigabe verschwindet dieser Zugriffsbereich. Die Berechtigung ist unabhängig vom Systemkalenderzugriff. Lokale Hinweise beachten die Mitteilungs- und Fokuseinstellungen. Durch Tippen auf einen Hinweis öffnest du das zugehörige lokale Vorkommen, sofern es noch verfügbar ist.
 
-Lokale Ereignis- und Erinnerungshinweise sowie Timer im Mitteilungsmodus teilen sich bis zu 64 eingeplante Anfragen. DayCalc plant die frühesten Hinweise zuerst und behält spätere in seiner gespeicherten Warteschlange. Öffne die App regelmäßig zum Nachfüllen; das Nachfüllen im Hintergrund und eine unbegrenzte Vorausplanung sind nicht garantiert. Mitteilungsprobleme verwerfen keine gespeicherten Ereignisse oder Erinnerungen. Ein Gerät ohne Verbindung kann einen alten Hinweis noch anzeigen, bis es die Änderung oder Löschung erhält.
+Lokale Ereignis- und Erinnerungshinweise sowie Timer im Mitteilungsmodus teilen sich bis zu 64 eingeplante Anfragen. Bis zu 20 Ortshinweise haben Vorrang. DayCalc nutzt die übrigen Plätze für die frühesten Zeithinweise und behält spätere in der Warteschlange. Öffne die App regelmäßig zum Nachfüllen; das Nachfüllen im Hintergrund und eine unbegrenzte Vorausplanung sind nicht garantiert. Mitteilungsprobleme verwerfen keine gespeicherten Ereignisse oder Erinnerungen. Ein Gerät ohne Verbindung kann einen alten Hinweis noch anzeigen, bis es die Änderung oder Löschung erhält.
 
 ## Welche App sendet Erinnerungs- und Ortshinweise?
 
@@ -33,7 +33,29 @@ Benachrichtigungen zu Erinnerungen in verbundenen Systemaccounts kommen von der 
 
 Apple beschreibt beide Zuständigkeiten unter [Setting an alarm](https://developer.apple.com/documentation/eventkit/setting-an-alarm).
 
-DayCalc sendet Zeithinweise für lokale Erinnerungen unabhängig vom Zugriff auf die systemeigene App Erinnerungen. Eine wiederholende lokale Erinnerung hat ein ausstehendes Vorkommen: Durch Erledigen wird sie fortgeschrieben und ihr Hinweis aktualisiert. DayCalc plant keine Abfolge späterer Erinnerungsvorkommen vorab. Lokale Erinnerungen unterstützen keine Ortshinweise.
+DayCalc sendet Zeithinweise für lokale Erinnerungen unabhängig vom Zugriff auf die systemeigene App Erinnerungen. Eine wiederholende lokale Erinnerung hat ein ausstehendes Vorkommen: Durch Erledigen wird sie fortgeschrieben und ihr Hinweis aktualisiert. DayCalc plant keine Abfolge späterer Erinnerungsvorkommen vorab. Erlaube DayCalc auf jedem Gerät Mitteilungen und den genauen Standort für lokale Ortshinweise. Mit „Beim Verwenden der App“ prüft iOS aktive Bereiche auch bei geschlossener App. Bei mehr als 20 Ortshinweisen hilft der nächste Abschnitt. Bei aktivierter iCloud-Synchronisierung werden Ort und Hinweis mit der Erinnerung synchronisiert.
+
+Lässt sich ein neuer Hinweis nicht sichern, prüfe beide Berechtigungen unter „Ortshinweis“. Erlaube dort den Zugriff oder öffne die Einstellungen und sichere erneut. „Abbrechen“ behält deinen Entwurf. „Ohne diese Hinweise sichern“ sichert die Erinnerung und entfernt auch den bisherigen Hinweis, den du ersetzen wolltest. Das gilt auch auf synchronisierten Geräten.
+
+Wenn du eine Berechtigung entziehst, bleiben vorhandene Hinweise gespeichert und vorgemerkt. Ohne Mitteilungen pausiert die Zustellung auf diesem Gerät. Ohne „Genauer Standort“ pausiert die Überwachung der Orte. Zeithinweise funktionieren weiterhin. Auch mit der Berechtigung „Immer“ reicht der ungefähre Standort nicht aus. Wenn iOS DayCalc anhält, kann die App die Hinweise erst aktualisieren, wenn sie wieder läuft. Erlaube den Zugriff wieder und öffne DayCalc, um ausstehende Hinweise erneut zu aktivieren. Verpasste Ortswechsel werden nicht nachgeholt. Wenn du den Zugriff erlaubst, während eine Warnung geöffnet ist, schließe die Warnung und tippe erneut auf „Sichern“, um die neuen Hinweise zu behalten.
+
+Solange eine Erinnerung offen ist, kann der Ortshinweis je nach Auswahl bei jeder Ankunft oder bei jedem Verlassen des Bereichs ertönen. Das gilt mit und ohne Fälligkeitsdatum oder Uhrzeit. Wählst du zum Beispiel „Bei Ankunft“ für dein Zuhause, musst du den Kreis verlassen und zurückkehren, damit der Hinweis erneut erscheint. Solange du im Kreis bleibst, wird er nicht erneut ausgelöst. Zeithinweise behalten ihren eigenen Zeitplan.
+
+Jeder aktive Ortshinweis belegt auch nach dem Auslösen einen Platz. Um ihn zu beenden, erledige die Erinnerung oder entferne den Ortshinweis und sichere die Änderung. Bei einer wiederkehrenden Erinnerung gilt der Hinweis danach für das nächste Vorkommen.
+
+Wenn iOS einen gespeicherten Bereich nicht mehr überwacht, aktiviert DayCalc den Hinweis bei der nächsten Aktualisierung automatisch wieder, sofern die Erinnerung offen, der Zugriff erlaubt und ein Platz frei ist.
+
+Wenn du eine Erinnerung erledigst oder löschst, entfernt DayCalc ausstehende Hinweise für dieses Vorkommen. Markierst du die Erinnerung wieder als offen, plant DayCalc künftige Zeithinweise erneut ein. Auch ein bereits ausgelöster Ortshinweis kann wieder aktiv werden. Dazu müssen die nötigen Berechtigungen und freie Plätze vorhanden sein. Bei der iCloud-Synchronisierung aktualisiert jedes Gerät seine Hinweise, sobald es die Änderung erhält. Ein Gerät ohne Verbindung kann noch einen älteren Hinweis anzeigen.
+
+## Warum fragt DayCalc nach „Immer“? Was passiert, wenn ich ablehne oder die Berechtigung später ändere?
+
+DayCalc fragt nur, wenn mehr als 20 lokale Ortshinweise ausstehen und du „Beim Verwenden der App“ erlaubt hast. Bis zu 20 können gleichzeitig aktiv sein. Mit „Immer“ kann DayCalc die Auswahl im Hintergrund aktualisieren, wenn iOS eine größere Standortänderung meldet. Für das Wetter allein ist diese Freigabe nicht erforderlich.
+
+Mit „Beim Verwenden der App“ kann iOS aktive Hinweise auch bei geschlossener App zustellen, wenn Mitteilungen und „Genauer Standort“ eingeschaltet sind. Öffne DayCalc zum Beispiel rechtzeitig vor der Ankunft in Landau, damit ein wartender Hinweis für Landau einen weiter entfernten Ort ersetzen kann. Auch mit „Immer“ können sich Aktualisierungen verzögern.
+
+Wechselst du in den Einstellungen von „Immer“ auf „Beim Verwenden der App“, während DayCalc geschlossen ist, erfährt die App möglicherweise erst beim nächsten Öffnen davon. Unterwegs kann die bisherige Auswahl aktiv bleiben. Wenn du unterwegs bist, öffne DayCalc bei einem sicheren Zwischenstopp rechtzeitig vor dem Ziel. DayCalc prüft die Berechtigungen erneut und kann zunächst den letzten bekannten Standort verwenden. Lass die App geöffnet, bis sie deinen aktuellen Standort erhält. Hat sich die Gerätezeit geändert, prüfe „Datum & Uhrzeit“. DayCalc ignoriert Standortdaten mit einem Zeitstempel in der Zukunft. Beim Überqueren der Grenze muss der Hinweis bereits aktiv sein. DayCalc holt verpasste Grenzübertritte nicht nach.
+
+Hinweise zum Verlassen deines aktuellen Bereichs haben Vorrang. Danach zählen nahe Kreisgrenzen. DayCalc sucht zunächst im Umkreis von 50 km. Für den Hinweis gilt dein gewählter Radius. Bei höchstens 20 ausstehenden Ortshinweisen endet die zusätzliche Überwachung. Unter „Einstellungen → Datenschutz & Sicherheit → Ortungsdienste → DayCalc“ kannst du „Genauer Standort“ aktivieren und, falls verfügbar, „Immer“ auswählen. Ist der Zugriff eingeschränkt, frage die Geräteverwaltung. Prüfe auch Mitteilungen und Fokus.
 
 ## Werden Erinnerungen beim Export gelöscht und welche sind enthalten?
 
@@ -69,7 +91,7 @@ Der Mini-Player funktioniert mit Kein Hinweis, Mitteilung und Wecker. Eine Live-
 
 ## Was zeigen Timer-Live-Aktivitäten?
 
-Live-Aktivitäten erfordern den Weckermodus ab iOS 26 und sind für jeden neuen Timer standardmäßig ausgeschaltet. Wähle in der Timerkonfiguration einen Wecker und aktiviere danach Live-Aktivität. AlarmKit verwaltet den abschließenden Countdown der Sitzung und entfernt die Live-Aktivität beim Beenden des letzten Weckers, auch wenn DayCalc geschlossen ist. Dazwischenliegende Intervall- oder Phasenwecker beenden die Sitzung nicht. Stoppen beendet die ganze Abfolge.
+Live-Aktivitäten erfordern den Weckermodus ab iOS 26 und sind für jeden neuen Timer standardmäßig ausgeschaltet. Wähle bei einer Gesamtdauer unter 24 Stunden in der Timerkonfiguration einen Wecker und aktiviere danach die Live-Aktivität. Ab 24 Stunden werden alle Wecker weiterhin geplant und der Schalter ist deaktiviert. Wenn du die Gesamtdauer verkürzt, kannst du ihn wieder einschalten. AlarmKit verwaltet den abschließenden Countdown der Sitzung und entfernt die Live-Aktivität beim Beenden des letzten Weckers, auch wenn DayCalc geschlossen ist. Dazwischenliegende Intervall- oder Phasenwecker beenden die Sitzung nicht. Stoppen beendet die ganze Abfolge.
 
 Einfache Timer zeigen einen Countdown. Wiederholende und Pomodoro-Timer zeigen ihre Enduhrzeit und geplante Fortschrittsbalken. Pomodoro hat einen Fokus- und einen Pausenbalken pro Set. Unbenutzte Balken bleiben grau. Neue Sitzungen passen mit bis zu 30 Intervallen oder 15 Pomodoro-Sets auf eine Seite.
 
@@ -203,7 +225,7 @@ Fertig übernimmt Änderungen der Wiederholung in das Formular; Abbrechen verwir
 
 DayCalc kann bis zu 64 lokale Mitteilungsanfragen gleichzeitig bei iOS einplanen. Hinweise für lokale Ereignisse und Erinnerungen sowie Timer im Modus Mitteilung teilen sich diese Plätze. Jeder Hinweis für jedes Vorkommen belegt einen Platz; 64 ist keine Grenze für gespeicherte Ereignisse oder Erinnerungen. Hinweise aus verbundenen Systemkalendern und Erinnerungsaccounts werden von den jeweiligen Systemapps eingeplant.
 
-DayCalc plant die zeitlich nächsten Hinweise zuerst ein. Benötigt ein früherer Hinweis Platz, kehrt ein späterer Hinweis in die gespeicherte Warteschlange zurück und kann bei freiem Platz erneut eingeplant werden. Das Ereignis, die Erinnerung oder der Timer wird nicht gelöscht. Es gibt keine feste Anzahl vorab eingeplanter Vorkommen oder Tage.
+Bis zu 20 Ortshinweise haben Vorrang. DayCalc belegt die übrigen Plätze mit den zeitlich nächsten Hinweisen. Benötigt ein früherer Hinweis Platz, kehrt ein späterer Hinweis in die gespeicherte Warteschlange zurück und kann bei freiem Platz erneut eingeplant werden. Das Ereignis, die Erinnerung oder der Timer wird nicht gelöscht. Es gibt keine feste Anzahl vorab eingeplanter Vorkommen oder Tage.
 
 Öffne DayCalc regelmäßig im Vordergrund und lass die Aktualisierung der Mitteilungen abschließen. Bei vielen zeitnahen Hinweisen decken die 64 Plätze einen kürzeren Zeitraum ab. Öffne die App dann häufiger, bevor die bereits eingeplanten Hinweise aufgebraucht sind. Bereits eingeplante Hinweise können auch bei geschlossener App erscheinen. Ihre Zustellung weckt die App jedoch nicht zuverlässig, um weitere Hinweise einzuplanen. Das Nachfüllen im Hintergrund ist nicht garantiert. Mitteilungsberechtigung, Fokus und andere Systemeinstellungen bestimmen weiterhin die Anzeige.
 

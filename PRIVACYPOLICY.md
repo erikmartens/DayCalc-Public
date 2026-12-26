@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.8
-Last updated: 2026-12-17
+Version: 1.10
+Last updated: 2026-12-25
 -->
 
 # Privacy Policy
@@ -17,9 +17,9 @@ Last updated: 2026-12-17
 
 
 
-**Version:** 1.8
+**Version:** 1.10
 
-**Last updated:** 2026-12-17
+**Last updated:** 2026-12-25
 
 ## 1. Overview
 
@@ -66,13 +66,13 @@ Local calendars and reminders work without either EventKit permission. When you 
 
 ## 4a. My Location and Apple Maps
 
-My Location lets you set a place for local weather. You can use Device GPS, choose a fixed address or map pin, or select None. This version of DayCalc does not request weather data for the location you choose here.
+My Location lets you set a place for local weather. You can use Device GPS, choose a fixed address or map pin, or select None. While the app is in the foreground, DayCalc sends the coordinates of the selected location to Apple through [WeatherKit](https://developer.apple.com/weatherkit/) to request current conditions and a forecast. The weather request does not include your address, calendar events or reminders. DayCalc keeps the most recent successful result and its coordinates in memory until a new result replaces them or the app process ends. This lets DayCalc reuse the result when you move a short distance. Choosing None stops these requests and hides local weather.
 
-DayCalc asks for location access only when you tap the activation button on Today or choose to use GPS in the location picker. You can dismiss the Today prompt and decide later in Settings.
+For weather, DayCalc asks for location access only when you tap the activation button on Today or choose to use GPS in the location picker. You can dismiss the Today prompt and decide later in Settings.
 
-With your permission, DayCalc uses the device’s position while the App is in the foreground to update your location and show it on the map. iOS controls the accuracy of the position it provides. DayCalc requests “While Using the App” access. You can [change location access in iOS Settings](https://support.apple.com/en-us/102647) at any time.
+With your permission, DayCalc uses the device’s position while the App is in the foreground to update your location and show it on the map. iOS controls the accuracy of the position it provides. For weather, DayCalc requests “While Using the App” access. You can [change location access in iOS Settings](https://support.apple.com/en-us/102647) at any time.
 
-DayCalc stores your choice and permission status on your device. It can also store coordinates, an approximate position and the corresponding address. Choosing a fixed location or None stops automatic GPS updates. A previous GPS position can remain stored locally. Changing the source does not change your iOS permission.
+DayCalc stores your choice and permission status on your device. It can also store coordinates, an approximate position and the corresponding address. Choosing a fixed location or None stops automatic GPS updates for weather. A previous GPS position can remain stored locally. Changing the source does not change your iOS permission.
 
 You can choose a fixed location without granting GPS access. When you use [Apple Maps](https://www.apple.com/legal/privacy/data/en/apple-maps/) or look up an address, Apple may process the area displayed, your search text and coordinates to show the map, find a place or match a pin to an address.
 
@@ -85,6 +85,10 @@ DayCalc stores saved time zones locally. The App and widget share a local cache 
 ## 5. Local Notifications
 
 DayCalc schedules local notifications for supported alerts on local events and reminders and for timers using Notification mode. Notification requests can contain item titles and timing information and are managed on the device by iOS. DayCalc does not use remote push notifications to deliver these local alerts. The saved queue shares up to 64 scheduled requests and refills when the App runs; background refill and delivery are not guaranteed. Each synchronized device manages its own alerts, and an offline device may still show an older scheduled alert. Connected Calendar and Reminders accounts use their system notification owners. You can change notification permission in iOS Settings.
+
+DayCalc can also ask for location access when you set up a location alert for a local reminder. iOS monitors the chosen area and can notify you while DayCalc is closed. The selected place, radius and arrival or departure setting are part of your reminder and sync with it if you enable iCloud synchronization. Access and notification permissions apply separately on each device.
+
+If you have more than 20 pending location alerts for local reminders, DayCalc may ask for “Always” access. This allows iOS to report significant changes of position in the background so DayCalc can select nearby alerts. With “While Using the App” access, DayCalc updates the selection in the foreground. DayCalc processes these positions in memory on your device. It saves the resulting order of alerts locally and does not record your movements for this feature. Extra monitoring stops when at most 20 location alerts remain. You can change access in iOS Settings.
 
 ## 5a. Optional iCloud Synchronization
 

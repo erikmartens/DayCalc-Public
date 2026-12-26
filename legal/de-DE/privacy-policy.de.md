@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.8
-Last updated: 2026-12-17
+Version: 1.10
+Last updated: 2026-12-25
 -->
 
 # Datenschutzerklärung
@@ -17,9 +17,9 @@ Last updated: 2026-12-17
 
 
 
-**Version:** 1.8
+**Version:** 1.10
 
-**Zuletzt aktualisiert:** 2026-12-17
+**Zuletzt aktualisiert:** 2026-12-25
 
 ## 1. Überblick
 
@@ -66,13 +66,13 @@ Lokale Kalender und Erinnerungen funktionieren ohne diese EventKit-Berechtigunge
 
 ## 4a. Mein Standort und Apple Karten
 
-Unter „Mein Standort“ legen Sie den Ort für das lokale Wetter fest. Sie können das Geräte-GPS verwenden, eine feste Adresse oder eine Kartenmarkierung wählen oder auf einen Standort verzichten. In dieser Version ruft DayCalc für den hier gewählten Standort keine Wetterdaten ab.
+Unter „Mein Standort“ legen Sie den Ort für das lokale Wetter fest. Sie können das Geräte-GPS verwenden, eine feste Adresse oder eine Kartenmarkierung wählen oder auf einen Standort verzichten. Solange die App im Vordergrund ist, übermittelt DayCalc die Koordinaten des gewählten Standorts über [WeatherKit](https://developer.apple.com/weatherkit/) an Apple, um das aktuelle Wetter und eine Vorhersage abzurufen. Die Wetteranfrage enthält weder Ihre Adresse noch Kalenderereignisse oder Erinnerungen. DayCalc hält das letzte erfolgreiche Ergebnis und die zugehörigen Koordinaten im Arbeitsspeicher, bis ein neues Ergebnis vorliegt oder der App-Prozess endet. So kann DayCalc das Ergebnis nach kurzen Wegen erneut verwenden. Wenn Sie keinen Standort wählen, beendet DayCalc diese Anfragen und blendet das lokale Wetter aus.
 
-DayCalc fragt erst nach dem Standortzugriff, wenn Sie in der Ansicht „Heute“ auf „Standort aktivieren“ tippen oder in der Standortauswahl das Geräte-GPS aktivieren. Sie können den Hinweis unter „Heute“ schließen und später in den Einstellungen entscheiden.
+Für das Wetter fragt DayCalc erst nach dem Standortzugriff, wenn Sie in der Ansicht „Heute“ auf „Standort aktivieren“ tippen oder in der Standortauswahl das Geräte-GPS aktivieren. Sie können den Hinweis unter „Heute“ schließen und später in den Einstellungen entscheiden.
 
-Mit Ihrer Erlaubnis ermittelt DayCalc im Vordergrund die Position Ihres Geräts und zeigt sie auf der Karte an. iOS bestimmt, mit welcher Genauigkeit die App Ihre Position erhält. DayCalc bittet um Zugriff „Beim Verwenden der App“. Sie können den [Standortzugriff in den iOS-Einstellungen ändern](https://support.apple.com/de-de/102647).
+Mit Ihrer Erlaubnis ermittelt DayCalc im Vordergrund die Position Ihres Geräts und zeigt sie auf der Karte an. iOS bestimmt, mit welcher Genauigkeit die App Ihre Position erhält. Für das Wetter bittet DayCalc um Zugriff „Beim Verwenden der App“. Sie können den [Standortzugriff in den iOS-Einstellungen ändern](https://support.apple.com/de-de/102647).
 
-DayCalc speichert Ihre Auswahl und den Berechtigungsstatus auf Ihrem Gerät. Auch Koordinaten, eine ungefähre Position und die zugehörige Adresse können dort gespeichert werden. Wenn Sie einen festen Standort wählen oder auf einen Standort verzichten, beendet DayCalc die automatischen GPS-Aktualisierungen. Eine frühere GPS-Position kann auf dem Gerät gespeichert bleiben. Die Einstellung für den Standortzugriff in iOS bleibt dabei unverändert.
+DayCalc speichert Ihre Auswahl und den Berechtigungsstatus auf Ihrem Gerät. Auch Koordinaten, eine ungefähre Position und die zugehörige Adresse können dort gespeichert werden. Wenn Sie einen festen Standort wählen oder auf einen Standort verzichten, beendet DayCalc die automatischen GPS-Aktualisierungen für das Wetter. Eine frühere GPS-Position kann auf dem Gerät gespeichert bleiben. Die Einstellung für den Standortzugriff in iOS bleibt dabei unverändert.
 
 Einen festen Standort können Sie auch ohne GPS-Zugriff auswählen. Wenn Sie [Apple Karten](https://www.apple.com/legal/privacy/data/de/apple-maps/) verwenden oder eine Adresse suchen, kann Apple den angezeigten Kartenausschnitt, Ihren Suchtext und Koordinaten verarbeiten, um die Karte anzuzeigen, einen Ort zu finden oder einer Markierung eine Adresse zuzuordnen.
 
@@ -85,6 +85,10 @@ DayCalc speichert die ausgewählten Zeitzonen lokal. App und Widget speichern We
 ## 5. Lokale Benachrichtigungen
 
 DayCalc plant lokale Benachrichtigungen für unterstützte Hinweise lokaler Ereignisse und Erinnerungen sowie für Timer im Mitteilungsmodus. Die Anfragen können Eintragstitel und Zeitangaben enthalten und werden auf dem Gerät von iOS verwaltet. DayCalc verwendet keine Remote-Push-Benachrichtigungen zur Zustellung dieser lokalen Hinweise. Die gespeicherte Warteschlange teilt sich bis zu 64 eingeplante Anfragen und wird bei App-Ausführung nachgefüllt; Nachfüllen im Hintergrund und Zustellung sind nicht garantiert. Jedes synchronisierte Gerät verwaltet seine Hinweise selbst; ein Gerät ohne Verbindung kann noch einen älteren eingeplanten Hinweis anzeigen. Verbundene Kalender- und Erinnerungsaccounts nutzen die jeweiligen systemeigenen Mitteilungsdienste. Sie können die Mitteilungsberechtigung in den iOS-Einstellungen ändern.
+
+Wenn Sie einen Ortshinweis für eine lokale Erinnerung einrichten, kann DayCalc nach dem Standortzugriff fragen. iOS überwacht den gewählten Bereich und kann Sie auch bei geschlossener App benachrichtigen. Die Angaben zu Ort, Radius und Ankunft oder Verlassen gehören zur Erinnerung und werden bei aktivierter iCloud-Synchronisierung mit ihr synchronisiert. Die Berechtigungen für Standort und Mitteilungen gelten für jedes Gerät einzeln.
+
+Wenn mehr als 20 lokale Ortshinweise ausstehen, kann DayCalc um den Zugriff „Immer“ bitten. Damit kann iOS erhebliche Standortänderungen im Hintergrund melden, damit DayCalc Hinweise in Ihrer Nähe auswählen kann. Mit der Berechtigung „Beim Verwenden der App“ aktualisiert DayCalc die Auswahl im Vordergrund. DayCalc verarbeitet diese Positionen im Arbeitsspeicher Ihres Geräts und speichert die Reihenfolge der Hinweise lokal. Die App zeichnet dafür keine Bewegungen auf. Die zusätzliche Überwachung endet, sobald höchstens 20 Ortshinweise ausstehen. Sie können den Zugriff in den iOS-Einstellungen ändern.
 
 ## 5a. Optionale iCloud-Synchronisierung
 

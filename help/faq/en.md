@@ -25,7 +25,7 @@ For events saved in connected system calendars, the system Calendar app sends no
 
 DayCalc sends alerts for events in its local account. Save an alert with the event. DayCalc requests notification permission when it first tries to schedule a future local alert. You can also allow notifications in Settings → Notifications; denied access offers a link to system settings. Once allowed, that access section disappears. This is independent of system-calendar access. Local alerts respect notification and Focus settings. Tapping an alert opens its local occurrence when still available.
 
-Local event alerts, reminder alerts and Notification-mode timers share up to 64 scheduled requests. DayCalc schedules the earliest alerts first and retains later ones in its saved queue. Open the app regularly to refill it; background refill and unlimited future coverage are not guaranteed. Notification problems do not discard saved events or reminders. An offline device may still deliver an old alert until it receives the edit or deletion.
+Local event alerts, reminder alerts and Notification-mode timers share up to 64 scheduled requests. Up to 20 location alerts take priority. DayCalc uses the remaining slots for the earliest time alerts and keeps later ones in the queue. Open the app regularly to refill it; background refill and unlimited future coverage are not guaranteed. Notification problems do not discard saved events or reminders. An offline device may still deliver an old alert until it receives the edit or deletion.
 
 ## Which app sends reminder and location alerts?
 
@@ -33,7 +33,29 @@ For reminders in connected system accounts, the system Reminders app sends notif
 
 Apple documents both notification owners in [Setting an alarm](https://developer.apple.com/documentation/eventkit/setting-an-alarm).
 
-DayCalc sends time alerts for local reminders independently of access to system Reminders. A repeating local reminder has one outstanding occurrence: completing it advances the reminder and updates its alert. DayCalc does not schedule a backlog of later reminder occurrences. Local reminders do not support location alerts.
+DayCalc sends time alerts for local reminders independently of access to system Reminders. A repeating local reminder has one outstanding occurrence: completing it advances the reminder and updates its alert. DayCalc does not schedule a backlog of later reminder occurrences. For local arrival and departure alerts, allow notifications and precise location for DayCalc on each device. With While Using the App, iOS checks active areas even while DayCalc is closed. See the next section if you have more than 20 location alerts. If you enable iCloud sync, the chosen place and alert settings sync with the reminder.
+
+If a new alert can’t be saved, check both permissions in Location Alert. Allow access there or open Settings, then save again. Cancel keeps your draft. Save Without These Alerts saves the reminder and removes any previous alert you were replacing, including on synced devices.
+
+Turning off a permission leaves existing alerts saved and queued. Without notification access, delivery pauses on that device. Without Precise Location, location monitoring pauses and time alerts still work. Approximate location is insufficient even with Always access. If iOS suspends DayCalc, the app can update its alerts only when it runs again. Restore access and reopen DayCalc to resume pending alerts. Missed crossings aren’t replayed. If you grant access while a warning is open, close the warning and tap Save again to keep your new alerts.
+
+While a reminder is open, its location alert can sound on every arrival or every departure, whichever you chose. This applies with or without a due date or time. For example, if you choose When Arriving at home, you need to leave the circle and come back for another alert. Staying inside won’t trigger another one. Time alerts keep their own schedule.
+
+Each active location alert keeps one slot after it fires. To stop it, complete the reminder or remove the location alert and save. For a recurring reminder, completing the current occurrence moves the alert to the next one.
+
+If iOS stops watching a saved area, DayCalc automatically schedules it again at the next refresh when the reminder is open, access is allowed and a slot is available.
+
+When you complete or delete a reminder, DayCalc cancels its pending alerts for that occurrence. If you mark it incomplete again, DayCalc restores future time alerts and can schedule the location alert again even if it already fired. Access and available slots still apply. With iCloud sync, each device updates its alerts after it receives the change. An offline device may still show an older alert.
+
+## Why does DayCalc ask for Always access? What if I decline or turn it off later?
+
+DayCalc asks only when more than 20 local location alerts are waiting to fire and you’ve already allowed While Using the App. It can keep up to 20 active. Always lets DayCalc refresh the selection in the background when iOS reports significant movement. Weather alone never requires this upgrade.
+
+With While Using the App, iOS can still deliver active alerts when DayCalc is closed if notifications and Precise Location are on. Open DayCalc well before you reach Landau, for example, so a waiting Landau reminder can replace one farther away. Even with Always, updates can be delayed.
+
+If you switch from Always to While Using the App in Settings while DayCalc is closed, iOS may not wake DayCalc to report the change. The previous selection can stay active as you travel. If you’re travelling, reopen DayCalc at a safe stop well before you reach the area. DayCalc checks access again. It may use a recent position first, so leave it open to get your current location. If the device clock changed, check Date & Time. DayCalc ignores readings dated in the future. An alert must be active when you cross its boundary. DayCalc can’t replay missed crossings.
+
+Departure alerts for areas you’re in come first, followed by nearby boundaries. The 50 km search area helps DayCalc find candidates. Your chosen circle controls the alert. Once 20 or fewer remain, extra monitoring stops. To change your choice later, check Settings → Privacy & Security → Location Services → DayCalc, turn on Precise Location and select Always if available. If access is restricted, check with the device administrator. Also check notification permission and Focus.
 
 ## Does exporting reminders delete them, and which reminders are included?
 
@@ -69,7 +91,7 @@ The mini-player works with No Alert, Notification and Alarm. A Live Activity is 
 
 ## What do timer Live Activities show?
 
-Live Activities require Alarm mode on iOS 26 or later and are off by default for each new timer. Choose Alarm in the timer setup, then enable Live Activity. AlarmKit owns the session's final countdown and removes its Live Activity when the final alarm is dismissed, even while DayCalc is closed. Intermediate interval or phase alarms do not end the session. Stop ends the whole chain.
+Live Activities require Alarm mode on iOS 26 or later and are off by default for each new timer. For a timer shorter than 24 hours in total, choose Alarm in setup, then enable Live Activity. At 24 hours or more, every alarm is still scheduled and the switch is disabled. If you shorten the timer, you can turn the switch on again. AlarmKit owns the session's final countdown and removes its Live Activity when the final alarm is dismissed, even while DayCalc is closed. Intermediate interval or phase alarms do not end the session. Stop ends the whole chain.
 
 Single timers show a countdown; Repeating and Pomodoro show their end clock time and scheduled progress bars. Pomodoro has a Focus and Break bar for each set. Unused bars stay grey. New sessions fit on one page, with up to 30 intervals or 15 Pomodoro sets.
 
@@ -203,7 +225,7 @@ Done returns recurrence changes to the form; Cancel discards those changes. Aler
 
 DayCalc can keep up to 64 local notification requests scheduled with iOS at once. Local event alerts, local reminder alerts and timers using Notification mode share this budget. Each alert for each occurrence takes one slot; 64 is not a limit on saved events or reminders. Alerts from connected system calendars and reminder accounts are scheduled by their own apps.
 
-DayCalc schedules the earliest alerts first. When an earlier alert needs space, a later alert returns to the saved queue and can be scheduled again when space becomes available. The event, reminder or timer is not deleted. There is no fixed number of occurrences or days scheduled ahead.
+DayCalc gives priority to up to 20 location alerts. The earliest time alerts fill the remaining slots. When an earlier alert needs space, a later alert returns to the saved queue and can be scheduled again when space becomes available. The event, reminder or timer is not deleted. There is no fixed number of occurrences or days scheduled ahead.
 
 Open DayCalc in the foreground regularly and let its notification refresh finish. With many near-term alerts, the 64 slots cover a shorter period, so you need to reopen the app more frequently, before the currently scheduled alerts run out. Already scheduled alerts can appear while DayCalc is closed, but their delivery does not reliably wake the app to schedule more. Background refill is not guaranteed. Notification permission, Focus and other system settings still control presentation.
 
