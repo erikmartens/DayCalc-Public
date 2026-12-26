@@ -240,11 +240,11 @@ Ohne ausgewählte Kalender benötigt die Suche keinen Kalenderzugriff. Eine Such
 
 ## Weltuhr
 
+In der Weltuhr fügst du Städte oder Zeitzonen hinzu und vergleichst deren Ortszeit mit deiner. Wenn verfügbar, ergänzen Wetter sowie Sonnenauf- und -untergang die Anzeige. Wetterdaten können fehlen oder als zwischengespeichert gekennzeichnet sein.
+
 Mit der iCloud Synchronisierung werden deine Städte und ihre Reihenfolge auf allen Geräten abgeglichen. Jedes Gerät lädt die Wetterdaten selbst. Wenn du die Liste offline auf zwei Geräten umsortierst, übernimmt DayCalc automatisch eine Reihenfolge. Du kannst sie jederzeit durch Ziehen ändern.
 
 Wenn du eine Stadt auf einem Gerät hinzufügst und gleichzeitig auf einem anderen entfernst, öffne die Datenhinweise in der Weltuhr. Wähle „Stadt behalten“ oder „Stadt entfernen“. Deine Entscheidung gilt für alle synchronisierten Geräte.
-
-In der Weltuhr fügst du Städte oder Zeitzonen hinzu und vergleichst deren Ortszeit mit deiner. Wenn verfügbar, ergänzen Wetter sowie Sonnenauf- und -untergang die Anzeige. Wetterdaten können fehlen oder als zwischengespeichert gekennzeichnet sein.
 
 Lass die Liste „Orte“ unter „Widget bearbeiten“ leer, um alle Städte deiner Weltuhr in der Reihenfolge der App zu sehen. Tippe auf einen Punkt, um die zugehörige Stadt anzuzeigen. Widgets, die der App-Liste folgen, zeigen dieselbe Seite. Möchtest du auf einem Widget eine andere Stadt oder eine eigene Auswahl sehen, füge dort Orte hinzu. Dieses Widget merkt sich seine Seite unabhängig. Entferne den letzten Ort, um wieder der App-Liste zu folgen.
 
