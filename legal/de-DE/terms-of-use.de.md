@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.4
-Last updated: 2026-12-17
+Version: 1.6
+Last updated: 2026-12-25
 -->
 
 # Nutzungsbedingungen
@@ -17,13 +17,13 @@ Last updated: 2026-12-17
 
 
 
-**Version:** 1.4
+**Version:** 1.6
 
-**Zuletzt aktualisiert:** 2026-12-17
+**Zuletzt aktualisiert:** 2026-12-25
 
 ## 1. Überblick
 
-Diese Nutzungsbedingungen regeln Ihre Nutzung von DayCalc ("die App"). Die App stellt eine mobile Oberfläche für Kalenderereignisse, Apple Erinnerungen, Deadlines aus früheren DayCalc-Versionen, Countdowns, Datumsberechnungen, Standorteinstellungen und Wetterdaten der Weltuhr bereit.
+Diese Nutzungsbedingungen regeln Ihre Nutzung von DayCalc ("die App"). Die App stellt eine mobile Oberfläche für Kalenderereignisse, Apple Erinnerungen, Deadlines aus früheren DayCalc-Versionen, Countdowns, Datumsberechnungen, Standorteinstellungen und Wetterdaten in „Heute“ und der Weltuhr bereit.
 
 ## 2. Datenschutz
 
@@ -47,57 +47,73 @@ Einige Funktionen benötigen Kalender-, Erinnerungs- oder Benachrichtigungsberec
 
 Kalender- und Erinnerungsdaten sowie deren synchronisierte Dienste werden von Apple oder dem jeweiligen Kontenanbieter verwaltet. DayCalc garantiert nicht die Verfügbarkeit, Synchronisierung oder Richtigkeit externer Kalender- oder Erinnerungsdaten.
 
-## 3a. Freiwilliger Standortzugriff und Wetter in der Weltuhr
+## 3a. Freiwilliger Standortzugriff und Wetter
 
-Unter „Mein Standort“ können Sie das Geräte-GPS, eine feste Adresse oder eine Kartenmarkierung wählen oder auf einen Standort verzichten. Nur für die GPS-Option muss DayCalc auf den Standort Ihres Geräts zugreifen dürfen. Sie können diese Berechtigung in den iOS-Einstellungen ändern. Karten, Adresssuche und Wetteraktualisierungen hängen von der Verfügbarkeit der Apple-Dienste ab und können eine Internetverbindung erfordern.
+Unter „Mein Standort“ können Sie das Geräte-GPS, eine feste Adresse oder eine Kartenmarkierung wählen oder auf einen Standort verzichten. Für „Mein Standort“ benötigt DayCalc nur bei der GPS-Option Zugriff auf den Standort Ihres Geräts. Sie können diese Berechtigung in den iOS-Einstellungen ändern. Karten, Adresssuche und Wetteraktualisierungen hängen von der Verfügbarkeit der Apple-Dienste ab und können eine Internetverbindung erfordern.
 
-Die Weltuhr und das Widget mit Detailansicht verwenden Apple WeatherKit für die ausgewählte Stadt. Beide funktionieren unabhängig vom GPS Ihres Geräts. Das Wetter an Ihrem genauen Standort kann abweichen. Kartenergebnisse, Messwerte und Vorhersagen können ungenau, verspätet oder nicht verfügbar sein. Prüfen Sie den ausgewählten Ort vor dem Speichern. Wetterdaten dienen der allgemeinen Orientierung. Beachten Sie bei sicherheitsrelevanten Entscheidungen amtliche Wetterwarnungen.
+„Heute“ verwendet Apple WeatherKit für den gewählten Standort. Wenn Sie unterwegs sind, können sich die angezeigten Wetterdaten auf eine frühere Position beziehen. Die Weltuhr und das Widget mit Detailansicht verwenden Apple WeatherKit für die ausgewählte Stadt. Beide funktionieren unabhängig vom GPS Ihres Geräts. Das Wetter an Ihrem genauen Standort kann abweichen. Kartenergebnisse, Messwerte und Vorhersagen können ungenau, verspätet oder nicht verfügbar sein. Prüfen Sie den ausgewählten Ort vor dem Speichern. Wetterdaten dienen der allgemeinen Orientierung. Beachten Sie bei sicherheitsrelevanten Entscheidungen amtliche Wetterwarnungen.
 
 ## 4. Verantwortung des Nutzers
+
+Bitte informieren Sie sich unter „Einstellungen → Hilfe → Benutzerhandbuch“, bevor Sie sich auf eine Funktion verlassen. Dort erfahren Sie mehr über die Grenzen der von Ihnen genutzten Funktionen und den Einfluss Ihrer Einstellungen und Nutzungsweise. Ihre gesetzlichen Rechte bestehen unabhängig davon, ob Sie das Handbuch gelesen haben.
+
+DayCalc ist nicht für Notfälle oder andere Situationen vorgesehen, in denen ein fehlendes, verspätetes oder falsches Ergebnis oder ein solcher Hinweis Leben oder Gesundheit gefährden könnte. Verwenden Sie dafür ein eigens für diesen Zweck entwickeltes System.
 
 Durch die Nutzung der App stimmen Sie zu, dass:
 
 - Sie berechtigt sind, auf die verbundenen Kalender, Erinnerungslisten und Konten zuzugreifen und diese zu verändern
 - Sie Ereignis-, Erinnerungs- und Deadline-Daten vor dem Speichern, Übernehmen oder Exportieren prüfen
-- Sie für die von Ihnen erstellten Erinnerungen, Deadlines und Kalenderänderungen verantwortlich sind
-- Sie Erinnerungen und Countdown-Angaben nicht als alleinige Grundlage für sicherheitskritische, medizinische, rechtliche, finanzielle oder andere risikoreiche Entscheidungen verwenden
+- Sie Erinnerungen und Countdown-Angaben nicht als alleinige Grundlage für rechtliche, finanzielle oder andere risikoreiche Entscheidungen verwenden
 - Sie die App nicht für rechtswidrige Zwecke verwenden
 
 ## 5. Benachrichtigungen und Zeitberechnungen
 
+DayCalc nutzt die Schnittstellen von Apple, um Mitteilungen und Standortaktualisierungen anzufordern. iOS bestimmt, wann Standortdaten verfügbar sind und wann Mitteilungen erscheinen. Weder Sie noch der Entwickler können Zeitpunkt und Zustellung vollständig steuern. Die Apple-Apps „Kalender“ und „Erinnerungen“ verwalten die Hinweise für die dort gespeicherten Einträge.
+
+DayCalc kann bis zu 64 Mitteilungen gleichzeitig einplanen, darunter bis zu 20 Ortshinweise. Lokale Ereignisse, Erinnerungen und Timer-Mitteilungen teilen sich diese Plätze. Bei mehr Hinweisen sind manche möglicherweise nicht rechtzeitig aktiv. Sie können dieses Risiko verringern, indem Sie weniger Hinweise gleichzeitig einplanen.
+
 Benachrichtigungen und Erinnerungsalarme können durch Geräteeinstellungen, Fokusmodi, Energiestatus, Systemverhalten oder Änderungen an Daten und Zeitzonen verzögert oder unterdrückt werden. Datums-, Kalenderwochen- und Countdown-Ergebnisse dienen als Hilfsmittel und sollten bei wichtigen Entscheidungen eigenständig geprüft werden.
+
+Ortshinweise für lokale Erinnerungen setzen voraus, dass Sie Mitteilungen und den Zugriff auf Ihren genauen Standort erlauben. Wenn Sie nur den Standortzugriff deaktivieren, bleiben Zeithinweise aktiv. Standortaktualisierungen können verspätet eintreffen, ungenau sein oder ausbleiben. Dadurch kann iOS eine Ankunft oder das Verlassen eines Bereichs übersehen. Wenn Sie beispielsweise mehr als 20 Ortshinweise haben und den Standortzugriff nur beim Verwenden der App erlauben, wird ein neuer Bereich unter Umständen erst überwacht, wenn Sie DayCalc wieder öffnen.
+
+Fehlt ein Ortshinweis in der Liste der geplanten Mitteilungen auf Ihrem Gerät und kann DayCalc die Zustellung nicht bestätigen, kann die App den Hinweis für eine offene Erinnerung erneut einplanen. Dadurch können Sie beim nächsten Betreten oder Verlassen des Bereichs erneut einen Hinweis erhalten. Verpasste Ortswechsel werden nicht nachgeholt. Sichern Sie wichtige Termine zusätzlich unabhängig von DayCalc ab.
 
 ## 6. Externe Dienste und Links
 
-Die App kann Funktionen von Apple Kalender und Erinnerungen, iOS-Systemoberflächen, Websites, GitHub oder E-Mail-Programme öffnen. DayCalc ist nicht für Inhalte, Verfügbarkeit, Datenschutzpraktiken oder Bedingungen externer Dienste verantwortlich.
+Die App kann Funktionen von Apple Kalender und Erinnerungen, iOS-Systemoberflächen, Websites, GitHub oder E-Mail-Programme öffnen. Externe Anbieter bestimmen ihre eigenen Inhalte, die Verfügbarkeit, Datenschutzpraktiken und Nutzungsbedingungen. Für die Einbindung dieser Dienste in die App bleibt der Entwickler verantwortlich.
 
 ## 7. Geistiges Eigentum
 
 Die App, ihr Design, ihr Code und ihre nicht von Dritten stammenden Inhalte gehören dem Entwickler oder den jeweiligen Lizenzgebern. Apple-Plattforminhalte, Bibliotheken Dritter, Marken und externe Inhalte bleiben Eigentum ihrer jeweiligen Rechteinhaber. Diese Bedingungen gewähren keine Rechte über die persönliche Nutzung der App hinaus.
 
-## 8. Keine Gewährleistung
+## 8. Technische Grenzen und Ihre Rechte
 
-Die App wird "wie besehen" und "wie verfügbar" ohne Gewährleistung jeglicher Art bereitgestellt. Es wird insbesondere nicht garantiert:
+Ihre gesetzlichen Mängelrechte bleiben unberührt. Der Entwickler übernimmt keine zusätzliche Garantie für folgende Punkte:
 
 - ununterbrochene Verfügbarkeit oder fehlerfreier Betrieb
 - Zustellung jeder Benachrichtigung oder jedes Erinnerungsalarms zu einem bestimmten Zeitpunkt
+- rechtzeitige oder genaue Standortaktualisierungen oder die zuverlässige Erkennung von Ankunft und Verlassen eines Bereichs
 - Kompatibilität mit jedem Gerät, Kalender- oder Erinnerungskonto oder jeder Systemkonfiguration
 - Vollständigkeit oder Richtigkeit externer Kalender- oder Erinnerungsdaten
 
 ## 9. Haftungsbeschränkung
 
-Soweit gesetzlich zulässig, haftet der Entwickler nicht für Schäden, die entstehen durch:
+Soweit gesetzlich zulässig, haftet der Entwickler nicht für Schäden, soweit sie auf Umständen außerhalb des zumutbaren Einflussbereichs des Entwicklers beruhen. Dazu können zählen:
 
 - verspätete, unterdrückte oder nicht zugestellte Benachrichtigungen oder Erinnerungsalarme
+- verspätete, ungenaue oder ausgebliebene Standortaktualisierungen, auch wenn dadurch das Betreten oder Verlassen eines gewählten Bereichs unerkannt bleibt
+- verspätete, ausgebliebene oder wiederholte Hinweise bei Ankunft oder Verlassen
 - unrichtige, unvollständige oder nicht synchronisierte Kalender- oder Erinnerungsdaten
 - Geräte-, Konto-, Berechtigungs-, Netzwerk- oder Konfigurationsprobleme
 - Datenverlust oder vom Nutzer bestätigte Kalender- und Erinnerungsänderungen
 - Nutzung der App in sicherheitskritischen oder anderen risikoreichen Situationen
 - externe Websites, Support-Werkzeuge oder Dienste Dritter
 
+Diese Haftungsbeschränkung gilt nicht bei Verletzung wesentlicher Vertragspflichten, bei Vorsatz oder grober Fahrlässigkeit, bei Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit oder soweit eine Haftungsbeschränkung gesetzlich ausgeschlossen ist.
+
 ## 10. Änderungen an App und Bedingungen
 
-Funktionen und Integrationen können hinzugefügt, geändert, ausgesetzt oder eingestellt werden. Diese Bedingungen können entsprechend aktualisiert werden. Die fortgesetzte Nutzung der App nach Bereitstellung aktualisierter Bedingungen gilt als Annahme der aktualisierten Bedingungen.
+Funktionen, Integrationen und diese Bedingungen können sich ändern, etwa wegen gesetzlicher Vorgaben oder Änderungen an iOS. Der Entwickler informiert Sie nach den gesetzlichen Vorgaben. Änderungen gelten nur mit Ihrem Einverständnis, soweit Ihre Zustimmung gesetzlich erforderlich ist. Ihre gesetzlichen Rechte einschließlich etwaiger Kündigungsrechte bleiben unberührt.
 
 ## Kontakt
 

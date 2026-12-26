@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.4
-Last updated: 2026-12-17
+Version: 1.6
+Last updated: 2026-12-25
 -->
 
 # Terms of Use
@@ -17,13 +17,13 @@ Last updated: 2026-12-17
 
 
 
-**Version:** 1.4
+**Version:** 1.6
 
-**Last updated:** 2026-12-17
+**Last updated:** 2026-12-25
 
 ## 1. Overview
 
-These Terms of Use govern your use of DayCalc ("the App"). The App provides a mobile interface for calendar events, Apple Reminders, deadlines from earlier DayCalc versions, countdowns, date calculations, location preferences and World Clock weather.
+These Terms of Use govern your use of DayCalc ("the App"). The App provides a mobile interface for calendar events, Apple Reminders, deadlines from earlier DayCalc versions, countdowns, date calculations, location preferences and weather in Today and World Clock.
 
 ## 2. Privacy
 
@@ -47,57 +47,73 @@ Some features require calendar, Reminders, or notification permission. You can m
 
 Calendar and Reminders data and their synchronized services are managed by Apple or the relevant account provider. DayCalc does not guarantee the availability, synchronization, or accuracy of external calendar or reminder data.
 
-## 3a. Optional location access and World Clock weather
+## 3a. Optional location access and weather
 
-You can use My Location with Device GPS, a fixed address or a map pin, or choose None. Only the GPS option requires permission to use your device’s location. You can change that permission in iOS Settings. Maps, address lookup and weather updates depend on the availability of Apple services and may require an internet connection.
+You can use My Location with Device GPS, a fixed address or a map pin, or choose None. For My Location, only the GPS option requires permission to use your device’s location. You can change that permission in iOS Settings. Maps, address lookup and weather updates depend on the availability of Apple services and may require an internet connection.
 
-World Clock and its detailed widget use Apple WeatherKit for the selected city. They work independently of your device’s GPS. Conditions may differ from those at your exact position. Map results, observations and forecasts can be inaccurate, delayed or unavailable. Check the selected place before saving it. Use weather information for general guidance and consult official weather warnings for safety decisions.
+Today uses Apple WeatherKit for the location you select. If you travel, the conditions shown can refer to an earlier position. World Clock and its detailed widget use Apple WeatherKit for the selected city. They work independently of your device’s GPS. Conditions may differ from those at your exact position. Map results, observations and forecasts can be inaccurate, delayed or unavailable. Check the selected place before saving it. Use weather information for general guidance and consult official weather warnings for safety decisions.
 
 ## 4. User Responsibility
+
+Before relying on a feature, please check Settings → Help → User Manual. It explains the limitations of the features you use and how your settings and usage can affect them. Your statutory rights do not depend on reading the manual.
+
+DayCalc is not designed for emergencies or other situations where a missed, delayed or incorrect result or alert could endanger life or health. Use a system designed for that purpose.
 
 By using the App, you agree that:
 
 - you are authorized to access and modify the connected calendars, reminder lists, and accounts
-- you will review event, reminder, and deadline values before saving, moving, or exporting them
-- you are responsible for the reminders, deadlines, and calendar changes you create
-- you will not rely on reminders or countdown values as the sole basis for safety-critical, medical, legal, financial, or other high-risk decisions
+- you will check your entries before saving, moving or exporting events, reminders and deadlines
+- you will not rely on reminders or countdown values as the sole basis for legal, financial or other high-risk decisions
 - you will not use the App for unlawful purposes
 
 ## 5. Notifications and Time Calculations
 
+DayCalc uses Apple’s APIs to request notifications and location updates. iOS determines when location updates are available and when notifications appear. Neither you nor the developer can fully control their timing or delivery. Apple’s Calendar and Reminders apps handle alerts for entries saved there.
+
+DayCalc can schedule up to 64 pending notifications at once, including up to 20 location alerts. Local events, reminders and timer notifications share these slots. If you schedule more, some alerts may not be active when needed. Keeping fewer alerts active at the same time reduces this risk.
+
 Notifications and reminder alarms may be delayed or suppressed by device settings, Focus modes, power state, system behavior, or changes to data and time zones. Date, calendar-week, and countdown results are provided as aids and should be independently verified when important decisions depend on them.
+
+Location alerts for local reminders require notification permission and access to your precise location. Turning off location access alone leaves time alerts enabled. Location updates may be late, inaccurate or missing, so iOS may miss an arrival or departure. For example, if you have more than 20 location alerts and allow location access only while using the App, a new area may remain inactive until you reopen DayCalc.
+
+If a location alert disappears from the device’s scheduled alerts and DayCalc cannot confirm delivery, DayCalc may schedule it again for an open reminder. You may then receive a repeat alert on a later crossing. A missed crossing cannot be replayed. Use an independent backup for important reminders.
 
 ## 6. External Services and Links
 
-The App may open Apple Calendar and Reminders features, iOS system interfaces, websites, GitHub, or email applications. DayCalc is not responsible for the content, availability, privacy practices, or terms of external services.
+The App may open Apple Calendar and Reminders features, iOS system interfaces, websites, GitHub, or email applications. External providers control their own content, availability, privacy practices and terms. The developer remains responsible for the App’s own integration of those services.
 
 ## 7. Intellectual Property
 
 The App, its design, its code, and its non-third-party content belong to the developer or relevant licensors. Apple platform content, third-party libraries, trademarks, and external content remain the property of their respective owners. These Terms do not grant rights beyond personal use of the App.
 
-## 8. No Warranty
+## 8. Technical Limits and Your Rights
 
-The App is provided "as is" and "as available" without warranties of any kind. We do not guarantee:
+Your statutory rights and remedies for defects remain unaffected. The developer makes no additional guarantee of:
 
 - uninterrupted availability or error-free operation
 - delivery of every notification or reminder alarm at a particular time
+- timely or accurate location updates or detection of every arrival or departure
 - compatibility with every device, calendar or Reminders account, or system configuration
 - completeness or accuracy of external calendar or reminder data
 
 ## 9. Limitation of Liability
 
-To the extent permitted by law, the developer will not be liable for damages arising from:
+To the extent permitted by law, the developer will not be liable for the portion of a loss caused by circumstances outside the developer’s reasonable control. Examples include:
 
 - delayed, suppressed, or undelivered notifications or reminder alarms
+- delayed, inaccurate or missing location updates, including missed entries into or exits from a selected area
+- late, missed or repeated arrival or departure alerts
 - inaccurate, incomplete, or unsynchronized calendar or reminder data
 - device, account, permission, network, or configuration issues
 - data loss or calendar and reminder changes confirmed by the user
 - use of the App in safety-critical or other high-risk situations
 - external websites, support tools, or third-party services
 
+This limitation does not apply to breaches of essential contractual obligations, intentional misconduct, gross negligence, death or injury to a person’s body or health, or any liability that the law does not allow us to limit.
+
 ## 10. Changes to the App and Terms
 
-Features and integrations may be added, modified, suspended, or discontinued. These Terms may be updated accordingly. Continued use of the App after updated Terms become available constitutes acceptance of the updated Terms.
+Features, integrations and these Terms may change, for example to meet legal requirements or adapt to changes in iOS. The developer will give notice as required by law. Changes apply only with your agreement where the law requires your consent. Your statutory rights, including any right to end the contract, remain unaffected.
 
 ## Contact
 
