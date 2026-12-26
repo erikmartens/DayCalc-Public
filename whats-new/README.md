@@ -35,7 +35,7 @@ Run single, repeating, or Pomodoro timers in parallel with widgets, Live Activit
 
 ### World Clock with Weather
 
-Track global times and weather at a glance in-app or with Home Screen widgets.
+See local time and weather in the app and widgets. Sync cities and their order with iCloud. Each device loads its own weather.
 
 ### New Date Calculator Modules
 

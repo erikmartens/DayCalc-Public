@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.10
-Last updated: 2026-12-25
+Version: 1.11
+Last updated: 2026-12-26
 -->
 
 # Privacy Policy
@@ -17,9 +17,9 @@ Last updated: 2026-12-25
 
 
 
-**Version:** 1.10
+**Version:** 1.11
 
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 
 ## 1. Overview
 
@@ -92,7 +92,7 @@ If you have more than 20 pending location alerts for local reminders, DayCalc ma
 
 ## 5a. Optional iCloud Synchronization
 
-Synchronization is off by default on each device. If you enable iCloud Synchronization in Settings → Preferences, DayCalc sends its local calendar and reminder records, completion history, conflicting versions and the metadata needed to synchronize changes and deletions to your private iCloud database through Apple CloudKit. This includes supported content you deliberately copied into the local account. Apple provides this storage under its iCloud terms. DayCalc does not synchronize your whole EventKit store, unrelated app preferences, recovery drafts, transfer journals or device notification receipts through this feature. CloudKit can use silent change notifications to refresh synchronized content; these are separate from the local alerts above.
+Synchronization is off by default on each device. If you enable iCloud Synchronization in Settings → Preferences, DayCalc sends its local calendar and reminder records, completion history, saved World Clock time zone identifiers and their order, conflicting versions and the metadata needed to synchronize changes and deletions to your private iCloud database through Apple CloudKit. Each device obtains World Clock weather independently. Weather data, cached forecasts and widget settings are excluded from synchronization. Calendar and reminder records include supported content you deliberately copied into the local account. Apple provides this storage under its iCloud terms. DayCalc does not synchronize your whole EventKit store, unrelated app preferences, recovery drafts, transfer journals or device notification receipts through this feature. CloudKit can use silent change notifications to refresh synchronized content; these are separate from the local alerts above.
 
 Turning synchronization off retains local and cloud data; other enabled devices may continue syncing. Signing out, switching iCloud accounts or detected removal of DayCalc cloud data turns synchronization off and requires fresh opt-in. Local records remain available. Safe changes merge automatically; unresolved versions remain available for review. Local saving does not guarantee immediate cloud delivery.
 
@@ -120,7 +120,7 @@ DayCalc may use Apple Maps search or open websites, email applications, GitHub, 
 
 ## 8. Retention and Deletion
 
-You can remove local organizer items, recovery drafts, calculation history and preferences through available App controls. Synchronization retains change/deletion evidence and unresolved versions needed for safe reconciliation; deleting a visible item does not immediately erase every historical version. Deleting the App removes app data stored locally by DayCalc, subject to normal iOS backup behavior, but does not delete existing DayCalc iCloud content. Reinstallation starts with synchronization off; explicit opt-in can retrieve retained cloud content. Manage DayCalc cloud-data removal separately in iOS iCloud settings. When removal is detected, local content remains and fresh consent is required before upload resumes.
+You can remove World Clock cities, local organizer items, recovery drafts, calculation history and preferences through available App controls. Synchronization retains change/deletion evidence and unresolved versions needed for safe reconciliation; deleting a visible item does not immediately erase every historical version. Deleting the App removes app data stored locally by DayCalc, subject to normal iOS backup behavior, but does not delete existing DayCalc iCloud content. Reinstallation starts with synchronization off; explicit opt-in can retrieve retained cloud content. Manage DayCalc cloud-data removal separately in iOS iCloud settings. When removal is detected, local content remains and fresh consent is required before upload resumes.
 
 Events exported to Apple Calendar are not automatically deleted when DayCalc is removed. Connected reminders and verified copies also remain in their account until explicitly deleted there or through an authorized DayCalc action. Files saved or shared outside DayCalc remain under the destination's control.
 

@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.10
-Last updated: 2026-12-25
+Version: 1.11
+Last updated: 2026-12-26
 -->
 
 # Datenschutzerklärung
@@ -17,9 +17,9 @@ Last updated: 2026-12-25
 
 
 
-**Version:** 1.10
+**Version:** 1.11
 
-**Zuletzt aktualisiert:** 2026-12-25
+**Zuletzt aktualisiert:** 2026-12-26
 
 ## 1. Überblick
 
@@ -92,7 +92,7 @@ Wenn mehr als 20 lokale Ortshinweise ausstehen, kann DayCalc um den Zugriff „I
 
 ## 5a. Optionale iCloud-Synchronisierung
 
-Die Synchronisierung ist auf jedem Gerät zunächst ausgeschaltet. Wenn Sie unter Einstellungen → Präferenzen die iCloud Synchronisierung einschalten, überträgt DayCalc seine lokalen Kalender- und Erinnerungsdaten, Erledigungsverläufe, konkurrierenden Versionen sowie die für Änderungen und Löschungen erforderlichen Metadaten über Apple CloudKit in Ihre private iCloud-Datenbank. Dazu gehören unterstützte Inhalte, die Sie bewusst in den lokalen Account kopiert haben. Apple stellt diesen Speicher unter seinen iCloud-Bedingungen bereit. DayCalc synchronisiert darüber weder Ihren gesamten EventKit-Bestand noch andere App-Einstellungen, Wiederherstellungsentwürfe, Übertragungsjournale oder gerätespezifische Mitteilungsbelege. CloudKit kann stille Änderungsmitteilungen zum Aktualisieren synchronisierter Inhalte verwenden; diese sind von den lokalen Hinweisen oben getrennt.
+Die Synchronisierung ist auf jedem Gerät zunächst ausgeschaltet. Wenn Sie unter Einstellungen → Präferenzen die iCloud Synchronisierung einschalten, überträgt DayCalc seine lokalen Kalender- und Erinnerungsdaten, Erledigungsverläufe, gespeicherten Zeitzonenkennungen der Weltuhr und deren Reihenfolge, konkurrierenden Versionen sowie die für Änderungen und Löschungen erforderlichen Metadaten über Apple CloudKit in Ihre private iCloud-Datenbank. Zu den Kalender- und Erinnerungsdaten gehören unterstützte Inhalte, die Sie bewusst in den lokalen Account kopiert haben. Jedes Gerät lädt die Wetterdaten der Weltuhr selbst. Wetterdaten, zwischengespeicherte Vorhersagen und Widget-Einstellungen werden nicht synchronisiert. Apple stellt diesen Speicher unter seinen iCloud-Bedingungen bereit. DayCalc synchronisiert darüber weder Ihren gesamten EventKit-Bestand noch andere App-Einstellungen, Wiederherstellungsentwürfe, Übertragungsjournale oder gerätespezifische Mitteilungsbelege. CloudKit kann stille Änderungsmitteilungen zum Aktualisieren synchronisierter Inhalte verwenden; diese sind von den lokalen Hinweisen oben getrennt.
 
 Das Ausschalten behält lokale und Cloud-Daten; andere aktivierte Geräte können weiter synchronisieren. Abmelden, Wechseln des iCloud-Accounts oder erkanntes Entfernen von DayCalcs Cloud-Daten schaltet die Synchronisierung aus und erfordert eine neue ausdrückliche Zustimmung. Lokale Einträge bleiben verfügbar. Eindeutige Änderungen werden automatisch zusammengeführt; ungeklärte Versionen bleiben zur Prüfung erhalten. Lokales Speichern garantiert keine sofortige Cloud-Zustellung.
 

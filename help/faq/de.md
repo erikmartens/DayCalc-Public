@@ -155,7 +155,9 @@ Unter Einstellungen → Kalender oder Einstellungen → Erinnerungen kannst du e
 
 Bei verbundenen Systemaccounts arbeitet DayCalc mit den Kalender- und Erinnerungsdaten auf deinem Gerät. Eine erfolgreich gespeicherte Änderung betrifft das zugrunde liegende Ereignis oder die Erinnerung und keine separate DayCalc-Kopie. Für die Synchronisierung sind das System und der Account-Anbieter zuständig. Geschwindigkeit und unterstützte Funktionen können unterschiedlich sein.
 
-DayCalcs lokale Kalender und Erinnerungen können über Einstellungen → Präferenzen → iCloud Synchronisierung zwischen Geräten synchronisiert werden. Aktiviere die Funktion auf jedem Gerät mit demselben iCloud-Account. Die Einträge erscheinen dadurch nicht in Apple Kalender oder Apple Erinnerungen. Beim Ausschalten endet die Synchronisierung auf diesem Gerät, ohne lokale Daten oder Cloud-Daten zu löschen. Andere Geräte mit aktivierter Synchronisierung können weiterhin synchronisieren.
+DayCalcs lokale Kalender, Erinnerungen und Weltuhr-Städte können über Einstellungen → Präferenzen → iCloud Synchronisierung zwischen Geräten synchronisiert werden. Aktiviere die Funktion auf jedem Gerät mit demselben iCloud-Account. Die Einträge erscheinen dadurch nicht in Apple Kalender oder Apple Erinnerungen. In der Weltuhr wird auch die Reihenfolge der Städte synchronisiert. Die Wetterdaten können voneinander abweichen, da jedes Gerät sie selbst lädt. Bei gleichzeitigen Änderungen der Reihenfolge wählt DayCalc automatisch eine aus. Wird dieselbe Stadt auf einem Gerät hinzugefügt und auf einem anderen entfernt, entscheidest du in den Datenhinweisen der Weltuhr, ob du sie behalten möchtest.
+
+Beim Ausschalten endet die Synchronisierung auf diesem Gerät, ohne lokale Daten oder Cloud-Daten zu löschen. Andere Geräte mit aktivierter Synchronisierung können weiterhin synchronisieren.
 
 ## Löscht das Einklappen oder Filtern Einträge?
 

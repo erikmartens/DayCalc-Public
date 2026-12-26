@@ -11,7 +11,7 @@
 
 _**Rebuilt from the ground up, DayCalc brings your time, tasks, timers, and global schedule together in one fast, customizable app.**_
 
-Whether you connect external accounts by enabling calendar and reminder access or keep everything strictly local within the app, DayCalc gives you full control over how you plan your day. The app has full local support for events and reminders, delivering the functionality you expect from native apps without ever requiring account permissions — plus iCloud sync for local data and the ability to freely transfer that data to and from external accounts.
+Whether you connect external accounts by enabling calendar and reminder access or keep everything strictly local within the app, DayCalc gives you full control over how you plan your day. The app has full local support for events and reminders, delivering the functionality you expect from native apps without ever requiring account permissions — with optional iCloud sync for local calendars and reminders. You can transfer events and reminders to and from external accounts.
 
 ---
 
@@ -39,7 +39,7 @@ Run single timers, repeating timers, and Pomodoro sessions in parallel. Track pr
 
 ### World Clock with Weather
 
-Check local times, time offsets, weather conditions, temperatures, and sun cycles across cities worldwide — Home Screen widgets coexist with the matching rich detail cards inside the app.
+Check local times, time offsets, weather conditions, temperatures, and sun cycles across cities worldwide — Home Screen widgets coexist with the matching rich detail cards inside the app. Sync your cities and their order with iCloud. Each device loads its own weather.
 
 ### Date Calculator Modules
 

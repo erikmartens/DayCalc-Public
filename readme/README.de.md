@@ -11,7 +11,7 @@
 
 _**Von Grund auf erneuert – DayCalc vereint Termine, Aufgaben, Timer und Weltzeiten in einer intuitiven, vielseitig anpassbaren App.**_
 
-Verbinde externe Konten mithilfe von Kalender- und Erinnerungszugriff oder arbeite komplett lokal: DayCalc bietet volle Unterstützung für Termine und Erinnerungen direkt in der App – mit dem gewohnten Funktionsumfang nativer Apps, ganz ohne Zugriffsberechtigungen für externe Konten. Lokale Daten lassen sich per iCloud synchronisieren und jederzeit frei zwischen dem lokalen Speicher und externen Accounts übertragen.
+Verbinde externe Konten mithilfe von Kalender- und Erinnerungszugriff oder arbeite komplett lokal: DayCalc bietet volle Unterstützung für Termine und Erinnerungen direkt in der App – mit dem gewohnten Funktionsumfang nativer Apps, ganz ohne Zugriffsberechtigungen für externe Konten. Lokale Kalender und Erinnerungen lassen sich über iCloud synchronisieren. Termine und Erinnerungen kannst du zwischen der App und externen Accounts übertragen.
 
 ---
 
@@ -39,7 +39,7 @@ Starte einzelne Timer, sich wiederholende Timer oder Pomodoro-Sitzungen parallel
 
 ### Weltuhr mit Wetter
 
-Behalte Weltzeiten, Zeitverschiebungen, Wetterlagen, Temperaturen und Sonnenauf- und -untergang im Blick – in der App und genauso detailreich per Widget auf dem Homescreen.
+Behalte Weltzeiten, Zeitverschiebungen, Wetterlagen, Temperaturen und Sonnenauf- und -untergang im Blick – in der App und genauso detailreich per Widget auf dem Homescreen. Synchronisiere deine Städte und ihre Reihenfolge mit iCloud. Jedes Gerät lädt die Wetterdaten selbst.
 
 ### Datumsberechnungen
 

@@ -35,7 +35,7 @@ Einfache, sich wiederholende oder Pomodoro-Timer parallel nutzen – in der App 
 
 ### Weltuhr mit Wetter
 
-Uhrzeiten und Wetter für Orte rund um die Welt live verfolgen und direkt auf dem Homescreen anpinnen.
+Sieh Uhrzeit und Wetter in der App und in Widgets. Synchronisiere Städte und Reihenfolge mit iCloud. Jedes Gerät lädt das Wetter selbst.
 
 ### Neue Datumsberechnungen
 

@@ -240,6 +240,10 @@ Ohne ausgewählte Kalender benötigt die Suche keinen Kalenderzugriff. Eine Such
 
 ## Weltuhr
 
+Mit der iCloud Synchronisierung werden deine Städte und ihre Reihenfolge auf allen Geräten abgeglichen. Jedes Gerät lädt die Wetterdaten selbst. Wenn du die Liste offline auf zwei Geräten umsortierst, übernimmt DayCalc automatisch eine Reihenfolge. Du kannst sie jederzeit durch Ziehen ändern.
+
+Wenn du eine Stadt auf einem Gerät hinzufügst und gleichzeitig auf einem anderen entfernst, öffne die Datenhinweise in der Weltuhr. Wähle „Stadt behalten“ oder „Stadt entfernen“. Deine Entscheidung gilt für alle synchronisierten Geräte.
+
 In der Weltuhr fügst du Städte oder Zeitzonen hinzu und vergleichst deren Ortszeit mit deiner. Wenn verfügbar, ergänzen Wetter sowie Sonnenauf- und -untergang die Anzeige. Wetterdaten können fehlen oder als zwischengespeichert gekennzeichnet sein.
 
 Lass die Liste „Orte“ unter „Widget bearbeiten“ leer, um alle Städte deiner Weltuhr in der Reihenfolge der App zu sehen. Tippe auf einen Punkt, um die zugehörige Stadt anzuzeigen. Widgets, die der App-Liste folgen, zeigen dieselbe Seite. Möchtest du auf einem Widget eine andere Stadt oder eine eigene Auswahl sehen, füge dort Orte hinzu. Dieses Widget merkt sich seine Seite unabhängig. Entferne den letzten Ort, um wieder der App-Liste zu folgen.
@@ -328,12 +332,12 @@ Fertig übernimmt Änderungen der Wiederholung in das Formular; Abbrechen verwir
 
 ## iCloud-Synchronisierung für lokale Daten
 
-Öffne Einstellungen → Präferenzen → iCloud Synchronisierung, um DayCalcs lokale Kalender und Erinnerungen mit deinem iCloud-Account zu synchronisieren. Die Synchronisierung beginnt erst, wenn du sie auf diesem Gerät einschaltest. Lokale Einträge werden dadurch nicht zu Einträgen in Apple Kalender oder Apple Erinnerungen. Andere DayCalc-Einstellungen werden nicht synchronisiert.
+Öffne Einstellungen → Präferenzen → iCloud Synchronisierung, um DayCalcs lokale Kalender, Erinnerungen und Weltuhr-Städte samt Reihenfolge mit deinem iCloud-Account zu synchronisieren. Die Synchronisierung beginnt erst, wenn du sie auf diesem Gerät einschaltest. Lokale Einträge werden dadurch nicht zu Einträgen in Apple Kalender oder Apple Erinnerungen. Andere DayCalc-Einstellungen werden nicht synchronisiert.
 
-Synchronisiert lokale Kalender und Erinnerungen mit iCloud. Beim Ausschalten wird die Synchronisierung auf diesem Gerät beendet, ohne Daten auf diesem Gerät oder in iCloud zu löschen. Andere Geräte mit aktivierter Synchronisierung können weiterhin mit iCloud synchronisieren. Du kannst lokal weiterarbeiten, während die Synchronisierung ausgeschaltet oder das Gerät offline ist. Beim erneuten Einschalten werden lokale Änderungen und Änderungen in iCloud abgeglichen. Änderungen erreichen andere Geräte nicht sofort; bei widersprüchlichen Versionen kann deine Entscheidung erforderlich sein.
+Jedes Gerät lädt die Wetterdaten selbst. Beim Ausschalten wird die Synchronisierung auf diesem Gerät beendet, ohne Daten auf diesem Gerät oder in iCloud zu löschen. Andere Geräte mit aktivierter Synchronisierung können weiterhin mit iCloud synchronisieren. Du kannst lokal weiterarbeiten, während die Synchronisierung ausgeschaltet oder das Gerät offline ist. Beim erneuten Einschalten werden lokale Änderungen und Änderungen in iCloud abgeglichen. Änderungen erreichen andere Geräte nicht sofort; bei widersprüchlichen Versionen kann deine Entscheidung erforderlich sein.
 
 Schlägt die Accountprüfung oder Synchronisierung fehl, zeigt Präferenzen die verfügbare Aktion zum Wiederholen. Ein vorübergehender Accountfehler behält deine bisherige Auswahl bei. Du kannst die Synchronisierung weiterhin ausschalten. Nach dem Abmelden oder Wechseln des iCloud-Accounts musst du sie für den aktuellen Account erneut einschalten.
 
-Verwalte das Löschen von DayCalcs iCloud-Daten gesondert in den iCloud-Einstellungen des Geräts. Das Entfernen der Cloud-Daten löscht DayCalcs lokale Kalender und Erinnerungen nicht. Nachdem DayCalc die Entfernung erkannt hat, ist vor dem erneuten Hochladen eine neue Zustimmung erforderlich.
+Verwalte das Löschen von DayCalcs iCloud-Daten gesondert in den iCloud-Einstellungen des Geräts. Das Entfernen der Cloud-Daten lässt DayCalcs Kalender, Erinnerungen und Weltuhr-Städte auf diesem Gerät unverändert. Nachdem DayCalc die Entfernung erkannt hat, ist vor dem erneuten Hochladen eine neue Zustimmung erforderlich.
 
 Das Löschen von DayCalc löscht nicht dessen vorhandene iCloud-Inhalte. Nach einer Neuinstallation ist die Synchronisierung zunächst ausgeschaltet; schalte sie ausdrücklich ein, um vorhandene Cloud-Daten abzugleichen.

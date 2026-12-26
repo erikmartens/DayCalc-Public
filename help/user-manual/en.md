@@ -242,6 +242,10 @@ With no calendars selected, the search needs no calendar access. Local-only sear
 
 World Clock lets you add cities or time zones and compare their local time with yours. Where available, weather and sunrise or sunset information add context; weather can be unavailable or marked as cached.
 
+With iCloud Synchronization enabled, your cities and their order sync across devices. Each device loads its own weather. If you rearrange the list on two devices while offline, DayCalc picks one order automatically. You can drag the cities into a new order at any time.
+
+If one device adds a city while another removes it, open Data Alerts in World Clock and choose Keep City or Remove City. Your choice applies to all synced devices.
+
 Leave Places empty in Edit Widget to page through all your World Clock cities in app order. Tap a dot to show its city. Widgets that follow the app list share the same page. To keep a different city or set of cities on one widget, add places in its editor. That widget remembers its own page. Remove its last place to follow the app list again.
 
 ## Timers: Single, Repeating and Pomodoro
@@ -328,12 +332,12 @@ Done returns recurrence changes to the form; Cancel discards those changes. Aler
 
 ## iCloud synchronization for local data
 
-Open Settings → Preferences → iCloud Synchronization to sync DayCalc’s local calendars and reminders with your iCloud account. Synchronization starts only when you turn it on for this device. It does not turn local entries into Apple Calendar or Apple Reminders entries, and it does not sync unrelated DayCalc preferences.
+Open Settings → Preferences → iCloud Synchronization to sync DayCalc’s local calendars, reminders and World Clock cities in your chosen order with your iCloud account. Synchronization starts only when you turn it on for this device. It does not turn local entries into Apple Calendar or Apple Reminders entries, and it does not sync unrelated DayCalc preferences.
 
-Syncs local calendars and reminders with iCloud. Turning this off stops synchronization on this device without deleting data from this device or iCloud. Other devices with synchronization enabled can continue syncing with iCloud. You can keep editing locally while synchronization is off or the device is offline. Enabling it again reconciles local and cloud changes; changes do not reach other devices immediately, and conflicting versions may require your choice.
+Each device loads its own weather. Turning this off stops synchronization on this device without deleting data from this device or iCloud. Other devices with synchronization enabled can continue syncing with iCloud. You can keep editing locally while synchronization is off or the device is offline. Enabling it again reconciles local and cloud changes; changes do not reach other devices immediately, and conflicting versions may require your choice.
 
 If account verification or synchronization fails, Preferences shows the available retry action. A temporary account failure keeps your existing choice, and you can still turn synchronization off. Signing out or switching iCloud accounts requires you to turn it on again for the current account.
 
-Manage deletion of DayCalc’s iCloud data separately in the device’s iCloud settings. Removing cloud data does not delete DayCalc’s local calendars or reminders. DayCalc requires fresh consent before uploading them again after it detects the removal.
+Manage deletion of DayCalc’s iCloud data separately in the device’s iCloud settings. Removing cloud data keeps DayCalc’s calendars, reminders and World Clock cities on this device. DayCalc requires fresh consent before uploading them again after it detects the removal.
 
 Deleting DayCalc does not delete its existing iCloud content. After reinstalling, synchronization starts off; enable it explicitly to reconcile with retained cloud data.

@@ -155,7 +155,11 @@ Review Settings → Calendar or Settings → Reminders if you want to choose a d
 
 For connected system accounts, DayCalc works with the calendar and reminder stores on your device. An accepted edit affects the underlying event or reminder, rather than a separate DayCalc copy. Account synchronization is handled by the system and the account provider; its timing and supported features can vary.
 
-DayCalc’s local calendars and reminders can sync between devices through Settings → Preferences → iCloud Synchronization. Enable it on each device using the same iCloud account. This does not make those entries appear in Apple Calendar or Apple Reminders. Turning it off stops synchronization on that device without deleting local or cloud data; other enabled devices can continue syncing.
+DayCalc’s local calendars, reminders and World Clock cities can sync between devices through Settings → Preferences → iCloud Synchronization. Enable it on each device using the same iCloud account. Local events and reminders stay in DayCalc. They do not appear in Apple Calendar or Apple Reminders.
+
+World Clock syncs the list of cities and their order. Each device loads weather separately, so readings may differ. If two devices change the order at once, DayCalc automatically chooses one order. For a city added on one device and removed on another, use Data Alerts in World Clock to choose whether to keep it.
+
+Turning it off stops synchronization on that device without deleting local or cloud data; other enabled devices can continue syncing.
 
 ## Does collapsing or filtering delete anything?
 
