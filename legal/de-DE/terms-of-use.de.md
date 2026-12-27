@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.6
-Last updated: 2026-12-25
+Version: 1.8
+Last updated: 2026-12-27
 -->
 
 # Nutzungsbedingungen
@@ -17,9 +17,9 @@ Last updated: 2026-12-25
 
 
 
-**Version:** 1.6
+**Version:** 1.8
 
-**Zuletzt aktualisiert:** 2026-12-25
+**Zuletzt aktualisiert:** 2026-12-27
 
 ## 1. Überblick
 
@@ -32,6 +32,10 @@ Ihre Nutzung der App unterliegt ebenfalls der DayCalc-Datenschutzerklärung. Sie
 Technische Diagnosen helfen bei der Untersuchung von Fehlern; sie garantieren weder deren Erkennung oder Behebung noch eine Support-Antwort. Lokale Protokolle werden nur begrenzt aufbewahrt; systemseitige Absturzberichte können verspätet oder gar nicht verfügbar sein. Sie steuern die automatische Berichterstattung in der App und entscheiden, ob Sie Protokolle an eine Support-E-Mail anhängen. Prüfen Sie Anhänge vor dem Senden; Verarbeitung, Aufbewahrung und Firebase-Kennungen sind in der Datenschutzerklärung beschrieben.
 
 ## 2a. DayCalc Pro und Abrechnung über den App Store
+
+Sie können mehrere einfache Timer gleichzeitig kostenlos nutzen. Zum Starten, Bearbeiten oder erneuten Starten von wiederholenden Timern oder Pomodoro-Timern benötigen Sie DayCalc Pro. Endet Ihr Pro-Zugang, können bereits laufende Timer zu Ende laufen. Sie können den Timerverlauf weiterhin einsehen und löschen.
+
+Der Systemstandard und das Vorhören eigener Weckertöne sind kostenlos. Zur Auswahl eines eigenen Weckertons benötigen Sie DayCalc Pro. Ohne Pro verwenden neue Wecker den Systemstandard. Bereits laufende Wecker behalten ihren Ton.
 
 Je nach Verfügbarkeit können Sie für DayCalc Pro ein Monats- oder Jahresabo abschließen oder den lebenslangen Zugang einmalig kaufen. Vor der Bestätigung zeigt der App Store den geltenden Preis, den Abrechnungszeitraum und die Kaufbedingungen an. Apple belastet die für Ihren Apple Account gewählte Zahlungsmethode.
 

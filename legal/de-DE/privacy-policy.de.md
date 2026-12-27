@@ -42,7 +42,7 @@ DayCalc hält den aktuellen Zugangsstatus während der Laufzeit der App im Arbei
 DayCalc kann folgende Daten lokal auf Ihrem Gerät speichern:
 
 - lokale Kalender, Erinnerungslisten, Ereignisse und Erinnerungen einschließlich Namen, Farben, Titeln, Notizen, Datumsangaben, Zeitzonen, URLs, Orten, Wiederholungen, Hinweisen, Erledigungsverlauf und konkurrierenden Versionen
-- unterstützte Deadline-Archive aus Version 2.3.6 bis zur geprüften automatischen Übernahme in lokale Erinnerungen sowie Abschluss- und Wiederherstellungsbelege
+- unterstützte Deadline-Archive aus Version 2.3.7 bis zur geprüften automatischen Übernahme in lokale Erinnerungen sowie Abschluss- und Wiederherstellungsbelege
 - Übertragungsfortschritt und Prüfnachweise einschließlich Quell- und Zielkennungen, Revisionen und schlüsselgebundener Inhaltsfingerabdrücke
 - zuletzt verwendete Berechnungsergebnisse
 - Kalender-Sichtbarkeits-, Darstellungs-, Sprach- und andere App-Einstellungen

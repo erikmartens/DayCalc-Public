@@ -31,7 +31,7 @@ Zarządzaj zewnętrznymi lub lokalnymi przypomnieniami z alertami zależnymi od 
 
 ### Minutniki do woli
 
-Uruchamiaj równolegle minutniki jednorazowe, cykliczne lub Pomodoro. Korzystaj z widżetów, aktywności na żywo i własnych dźwięków alarmu.
+Korzystaj bezpłatnie z wielu pojedynczych minutników naraz. DayCalc Pro dodaje minutniki cykliczne i Pomodoro oraz własne dźwięki alarmu.
 
 ### Zegar światowy z pogodą
 

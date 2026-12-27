@@ -31,7 +31,7 @@ Faça a gestão de lembretes externos ou locais com avisos baseados na hora e na
 
 ### Temporizadores à vontade
 
-Utilize em simultâneo temporizadores pontuais, recorrentes ou Pomodoro, com widgets, atividades em direto e sons de alarme personalizados.
+Use gratuitamente vários temporizadores simples em simultâneo. O DayCalc Pro acrescenta temporizadores de repetição e Pomodoro, além de sons de alarme personalizados.
 
 ### Relógio mundial com meteorologia
 

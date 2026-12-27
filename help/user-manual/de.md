@@ -7,7 +7,7 @@
 
 ---
 
-26. Dezember 2026
+27. Dezember 2026
 
 ## Einladungseingang
 
@@ -108,6 +108,10 @@ Das Ortssymbol steht für einen ortsbezogenen Hinweis. Fälligkeitsdatum und Hin
 In der Listenansicht wischst du nach links, um Details, Bearbeiten und Löschen einzublenden. Vollständiges Wischen öffnet dieselbe Löschbestätigung; beim Abbrechen bleibt die Erinnerung erhalten. Wische nach rechts, um eine Erinnerung als erledigt oder nicht erledigt zu markieren. Das Symbol zeigt die mögliche Aktion. Schreibgeschützte Erinnerungen bieten nur Details. In der Rasteransicht und während der Auswahl sind Wischaktionen ausgeblendet.
 
 Halte eine Erinnerung in einer der beiden Ansichten gedrückt, um sie als erledigt oder nicht erledigt zu markieren, ihre Details anzuzeigen, sie zu bearbeiten oder zu löschen. Mehr enthält die Auswahlaktionen für genau die gedrückte Erinnerung, ohne den Auswahlmodus zu öffnen. Bearbeiten öffnet zuerst die Details und dann den Editor; nach dem Schließen des Editors kehrst du zu den Details zurück. Während der Auswahl sind diese Menüs ausgeblendet. Schreibgeschützte Erinnerungen bieten Details anzeigen und das Kopieren ihrer lesbaren Inhalte.
+
+Halte eine Mitteilung zu einer lokalen Erinnerung gedrückt und wähle „Als erledigt markieren“. Damit enden Zeit- und Ortshinweise für dieses Vorkommen. Wenn du die Erinnerung in DayCalc wieder als nicht erledigt markierst, werden der Ortshinweis und künftige Zeithinweise erneut aktiviert. Eventuell musst du dein iPhone entsperren. Tippe auf die Mitteilung selbst, um die Erinnerung zu öffnen.
+
+Nur bei Zeithinweisen kannst du „Um 1 Stunde verschieben“ oder „Um 24 Stunden verschieben“ wählen. Die Frist beginnt zur Fälligkeit oder, falls diese schon vorbei ist, jetzt. DayCalc fügt zur neuen Fälligkeit einen Hinweis hinzu und behält die übrigen Hinweise bei. Bei wiederholten Erinnerungen verschieben sich auch die folgenden Wiederholungen. Wenn sich die Erinnerung seit der Mitteilung geändert hat, prüfe sie in DayCalc.
 
 DayCalc sendet Zeithinweise für lokale Erinnerungen unabhängig vom Zugriff auf die systemeigene App Erinnerungen. Eine wiederholende lokale Erinnerung hat ein ausstehendes Vorkommen: Durch Erledigen wird sie fortgeschrieben und ihr Hinweis aktualisiert. DayCalc plant keine Abfolge späterer Erinnerungsvorkommen vorab. Erlaube DayCalc auf jedem Gerät Mitteilungen und den genauen Standort für lokale Ortshinweise. Mit „Beim Verwenden der App“ prüft iOS aktive Bereiche auch bei geschlossener App. Bei mehr als 20 Ortshinweisen hilft der nächste Abschnitt. Bei aktivierter iCloud-Synchronisierung werden Ort und Hinweis mit der Erinnerung synchronisiert.
 
@@ -250,15 +254,17 @@ Lass die Liste „Orte“ unter „Widget bearbeiten“ leer, um alle Städte de
 
 ## Timer: Einfach, Wiederholend und Pomodoro
 
-Öffne Rechner → Timer, um deine aktiven Timer zu sehen. Tippe auf + oder Neuer Timer, um einen weiteren hinzuzufügen. Wähle Einfach für einen Countdown, Wiederholend für eine feste Anzahl gleich langer Intervalle oder Pomodoro für abwechselnde Fokus- und Pausenphasen. Lege bei Pomodoro beide Zeitspannen und die Anzahl vollständiger Sätze fest. Die Wiederholungszahl schließt den ersten Durchlauf ein.
+Öffne „Timer“, um deine aktiven Timer zu sehen. In der Standardanordnung findest du „Timer“ unter „Mehr“. Tippe auf + oder Neuer Timer, um einen weiteren hinzuzufügen. Wähle Einfach für einen Countdown, Wiederholend für eine feste Anzahl gleich langer Intervalle oder Pomodoro für abwechselnde Fokus- und Pausenphasen. Lege bei Pomodoro beide Zeitspannen und die Anzahl vollständiger Sätze fest. Die Wiederholungszahl schließt den ersten Durchlauf ein.
 
-Laufende Pomodoro-Timer zeigen sowohl in der Liste als auch in den Details Fokus oder Pause und den aktuellen Satz. Der Countdown zeigt die verbleibende Zeit dieser Phase. Einfache Timer lassen sich pausieren und fortsetzen. Wiederholende und Pomodoro-Timer können nur gestoppt werden; dadurch endet die gesamte Abfolge. Abgeschlossene und gestoppte Timer erscheinen unter Letzte Timer. Neu Starten öffnet ihre Konfiguration für einen neuen Durchlauf.
+Du kannst mehrere einfache Timer gleichzeitig kostenlos nutzen. Um wiederholende Timer oder Pomodoro-Timer zu starten, zu bearbeiten oder neu zu starten, brauchst du DayCalc Pro. Endet dein Pro-Zugang, laufen aktive Timer weiter. Du kannst deine letzten Timer weiterhin ansehen und löschen. Tippe auf einen gesperrten Modus, um zu erfahren, warum er nicht verfügbar ist. Wenn DayCalc deine Käufe noch überprüft oder nicht überprüfen konnte, versuche es später erneut. Sobald „Erfahre Mehr“ angezeigt wird, kannst du darüber die Kaufoptionen ansehen oder Käufe wiederherstellen. Beim Schließen bleiben deine Eingaben erhalten.
+
+Laufende Pomodoro-Timer zeigen sowohl in der Liste als auch in den Details Fokus oder Pause und den aktuellen Satz. Der Countdown zeigt die verbleibende Zeit dieser Phase. Einfache Timer lassen sich pausieren und fortsetzen. Wiederholende und Pomodoro-Timer können nur gestoppt werden; dadurch endet die gesamte Abfolge. Abgeschlossene und gestoppte Timer erscheinen unter Letzte Timer. Mit „Bearbeiten“ kannst du die Einstellungen vor dem Start eines neuen Timers ändern. „Neu Starten“ startet sofort einen weiteren Durchlauf mit denselben Einstellungen. Du kannst dazu auch auf einem letzten Timer nach rechts streichen und „Neu Starten“ wählen.
 
 Wähle eine Mitteilung, einen Wecker auf unterstützten Geräten ab iOS 26 oder keinen Hinweis. Im Modus Mitteilung wird jeder Durchlauf beziehungsweise jede Phase in der fortlaufenden Warteschlange gespeichert. Timer teilen sich 64 eingeplante Mitteilungsplätze mit lokalen Ereignissen und Erinnerungen. Bis zu 20 Ortshinweise haben Vorrang. Die nächsten Zeithinweise belegen die übrigen Plätze. Öffne DayCalc regelmäßig, um den Zeitplan aufzufüllen, besonders bei vielen kurz aufeinanderfolgenden Hinweisen. Bereits eingeplante Mitteilungen können auch bei geschlossener App erscheinen. Im Modus Wecker wird beim Start die gesamte endliche Folge eingeplant. Mitteilungen beachten deine Mitteilungs- und Fokuseinstellungen; Wecker können auch bei aktiviertem Fokus oder Stummmodus klingeln. Die Berechtigung wird beim ersten Start eines Timers mit der jeweiligen Hinweisart angefragt.
 
 Stoppen entfernt ausstehende Mitteilungen und Wecker dieses Timers. Das Pausieren eines einfachen Timers entfernt seinen ausstehenden Hinweis; beim Fortsetzen wird er für die neue Endzeit geplant. Wenn du einen einzelnen Wecker einer wiederholenden oder Pomodoro-Abfolge beendest, bleiben die späteren Phasen bestehen. Verwende Stoppen in DayCalc, um die ganze Abfolge zu beenden.
 
-Wähle den Ton für neu gestartete Wecker unter Einstellungen → Mitteilungen → Weckertöne. Systemstandard verwendet den Alarmton des Systems. Tippe auf Soft Chime, Double Pulse, School Bell, Airport Gong, Call Me oder Happy Trail, um den jeweiligen eigens erzeugten Ton vorzuhören. Der Systemstandard kann hier nicht vorgehört werden. Laufende Timer behalten den beim Start gespeicherten Ton. Ein Neustart verwendet deine aktuelle Auswahl.
+Unter Einstellungen → Mitteilungen → Weckertöne kannst du die sechs eigenen Töne kostenlos vorhören. Tippe dazu auf die Wiedergabetaste neben dem Ton. Mit DayCalc Pro wählst du den Ton aus, indem du auf seinen Namen tippst. Tippe nach dem Freischalten erneut auf den Namen. Der Systemstandard ist kostenlos und lässt sich hier nicht vorhören. Ohne Pro verwenden neue und neu gestartete Timer den Systemstandard. Sobald du wieder Pro hast, gilt deine gespeicherte Auswahl, sofern du nicht selbst den Systemstandard gewählt hast. Laufende Timer behalten ihren ursprünglichen Ton.
 
 ## Timer-Mini-Player und blätterbare Details
 
@@ -280,7 +286,7 @@ Füge Timer-Widgets zum Home-Bildschirm oder zu einem Smart-Stapel hinzu, um Tim
 
 ## Bisherige DayCalc-Deadlines übernehmen
 
-DayCalc übernimmt Deadlines aus der App-Store-Version 2.3.6 automatisch als Erinnerungen in die Liste „Fristen“ unter „Auf meinem iPhone“. Ein Account oder eine Berechtigung für Apple Erinnerungen ist nicht erforderlich. Anschließend kannst du sie wie andere lokale Erinnerungen bearbeiten, verschieben, erledigen oder löschen. Unterstützte Hinweise bleiben erhalten und werden von DayCalc geplant, wenn Mitteilungen erlaubt sind.
+DayCalc übernimmt Deadlines aus der App-Store-Version 2.3.7 automatisch als Erinnerungen in die Liste „Fristen“ unter „Auf meinem iPhone“. Ein Account oder eine Berechtigung für Apple Erinnerungen ist nicht erforderlich. Anschließend kannst du sie wie andere lokale Erinnerungen bearbeiten, verschieben, erledigen oder löschen. Unterstützte Hinweise bleiben erhalten und werden von DayCalc geplant, wenn Mitteilungen erlaubt sind.
 
 Das ursprüngliche Archiv wird erst nach erfolgreicher Übernahme und Prüfung entfernt. Ein gespeicherter Abschlussvermerk verhindert doppelte Importe bei späteren Starts. Wenn Einträge geprüft werden müssen, öffne die Datenmigration in den Einstellungen oder unter Erinnerungen. Du kannst lesbare Felder exportieren, rekonstruierbare Daten wiederherstellen oder das ursprüngliche Archiv löschen. Schließt du den Hinweis unter Erinnerungen, kannst du die Erklärung über das gelbe Warndreieck erneut öffnen. In den Einstellungen bleibt der Eintrag bis zum Abschluss der Migration verfügbar.
 

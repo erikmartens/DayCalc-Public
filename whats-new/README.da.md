@@ -31,7 +31,7 @@ Administrer eksterne eller lokale påmindelser med tids- og stedbaserede varsler
 
 ### Timere efter behov
 
-Kør engangstimere, gentagne timere eller Pomodoro-timere sideløbende med widgets, liveaktiviteter og egne alarmtoner.
+Kør flere enkle timere samtidig gratis. DayCalc Pro giver også adgang til gentagne timere, Pomodoro-timere og brugerdefinerede alarmlyde.
 
 ### Verdensur med vejr
 

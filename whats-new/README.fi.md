@@ -31,7 +31,7 @@ Hallitse ulkoisia tai paikallisia muistutuksia, käytä aikaan ja sijaintiin per
 
 ### Ajastimia tarpeen mukaan
 
-Käytä kertaluonteisia, toistuvia tai Pomodoro-ajastimia rinnakkain widgettien, liveaktiviteettien ja omien hälytysäänien kanssa.
+Käytä useita yksittäisiä ajastimia yhtä aikaa maksutta. DayCalc Pro sisältää myös toistuvat ajastimet, Pomodoro-ajastimet ja omat hälytysäänet.
 
 ### Maailmankello ja sää
 

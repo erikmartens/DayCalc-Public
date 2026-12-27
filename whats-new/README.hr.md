@@ -31,7 +31,7 @@ Upravljajte vanjskim ili lokalnim podsjetnicima s upozorenjima prema vremenu i l
 
 ### Brojači vremena po želji
 
-Istodobno pokrenite jednokratne, ponavljajuće ili Pomodoro brojače vremena uz widgete, aktivnosti uživo i prilagođene zvukove alarma.
+Besplatno pokrenite više pojedinačnih odbrojavanja istodobno. DayCalc Pro dodaje ponavljajuće i Pomodoro mjerače vremena te prilagođene zvukove alarma.
 
 ### Svjetski sat s vremenskom prognozom
 

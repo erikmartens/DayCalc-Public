@@ -31,7 +31,7 @@ Urus peringatan luaran atau setempat dengan isyarat berdasarkan masa dan lokasi 
 
 ### Pemasa seberapa banyak yang anda mahu
 
-Jalankan pemasa sekali sahaja, berulang atau Pomodoro secara serentak dengan widget, Aktiviti Langsung dan nada penggera tersuai.
+Jalankan beberapa pemasa tunggal serentak secara percuma. DayCalc Pro menambah pemasa berulang, pemasa Pomodoro dan bunyi penggera tersuai.
 
 ### Jam dunia dengan cuaca
 

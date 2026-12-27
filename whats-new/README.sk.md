@@ -31,7 +31,7 @@ Spravujte externé alebo miestne pripomienky s upozorneniami podľa času a polo
 
 ### Časovače podľa ľubovôle
 
-Spúšťajte súbežne jednorazové, opakované alebo Pomodoro časovače s widgetmi, aktivitami naživo a vlastnými tónmi upozornení.
+Spustite zadarmo viacero jednoduchých časovačov naraz. DayCalc Pro pridáva opakované časovače, časovače Pomodoro a vlastné zvuky budíka.
 
 ### Svetový čas s počasím
 

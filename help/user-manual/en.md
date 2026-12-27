@@ -7,7 +7,7 @@
 
 ---
 
-26 December 2026
+27 December 2026
 
 ## Invitations inbox
 
@@ -108,6 +108,10 @@ A location symbol represents a location alert. A due date and an alert serve dif
 In list view, swipe left to reveal Details, Edit and Delete. A full swipe opens the same delete confirmation; canceling keeps the reminder. Swipe right to mark a reminder complete or incomplete. The symbol shows the action you can take. Read-only reminders offer Details only. Swipe actions are hidden in grid view and during selection.
 
 In either view, touch and hold a reminder for Mark Completed or Mark Not Completed, Show Details, Edit, More and Delete. More contains the selection actions for only the pressed reminder; it does not enter selection mode. Edit opens the reminder’s details and then its editor; closing the editor returns to the details. Menus are unavailable during selection. Read-only reminders offer Show Details and copying of their readable content.
+
+Touch and hold a local reminder notification and choose Mark Completed to stop time and location alerts for that occurrence. Marking the reminder incomplete in DayCalc restores its location alert and any future time alerts. You may need to unlock your iPhone. Tap the notification itself to open the reminder.
+
+Only time alerts offer Postpone 1 Hour and Postpone 24 Hours. The delay starts at the due time or now, whichever is later. DayCalc sets an alert at the new due time and keeps your other alerts. For a repeating reminder, the change applies to the remaining schedule too. If the reminder has changed since the notification arrived, check it in DayCalc.
 
 DayCalc sends time alerts for local reminders independently of access to system Reminders. A repeating local reminder has one outstanding occurrence: completing it advances the reminder and updates its alert. DayCalc does not schedule a backlog of later reminder occurrences. For local arrival and departure alerts, allow notifications and precise location for DayCalc on each device. With While Using the App, iOS checks active areas even while DayCalc is closed. See the next section if you have more than 20 location alerts. If you enable iCloud sync, the chosen place and alert settings sync with the reminder.
 
@@ -250,15 +254,17 @@ Leave Places empty in Edit Widget to page through all your World Clock cities in
 
 ## Timers: Single, Repeating and Pomodoro
 
-Open Calculations → Timer to see your active timers. Tap + or New Timer to add another. Choose Single for one countdown, Repeating for a fixed number of equal intervals, or Pomodoro for alternating Focus and Break periods. Set both durations and the number of complete sets for Pomodoro. The repeat count includes the first run.
+Open Timers to see your active timers. In the default tab layout, you’ll find it under More. Tap + or New Timer to add another. Choose Single for one countdown, Repeating for a fixed number of equal intervals, or Pomodoro for alternating Focus and Break periods. Set both durations and the number of complete sets for Pomodoro. The repeat count includes the first run.
 
-Running Pomodoro timers show Focus or Break and the current set in both the list and the detail screen. The countdown shows the time left in that period. Single timers can pause and resume. Repeating and Pomodoro timers can only stop, ending the entire chain. Finished and stopped timers appear in Recent Timers; Restart opens their configuration for a new run.
+You can run multiple Single timers at once for free. Starting, editing or restarting a Repeating or Pomodoro timer requires DayCalc Pro. If Pro access ends, active timers can finish and you can still view and delete recent timers. Tap a locked mode to see why it’s unavailable. If DayCalc is still checking your purchases or couldn’t verify them, try again later. When Learn More appears, tap it to see purchase options or restore a purchase. Close keeps your current setup.
+
+Running Pomodoro timers show Focus or Break and the current set in both the list and the detail screen. The countdown shows the time left in that period. Single timers can pause and resume. Repeating and Pomodoro timers can only stop, ending the entire chain. Finished and stopped timers appear in Recent Timers. Tap Edit to change the settings before starting a new timer. Tap Restart to run it again immediately with the same settings, or swipe right on a recent timer and choose Restart.
 
 Choose a notification, an alarm on supported devices with iOS 26 or later, or no alert. Notification mode saves every run or period in the rolling queue. It shares 64 scheduled notification slots with local event and reminder alerts. Up to 20 location alerts take priority. The earliest time alerts fill the remaining slots. Reopen DayCalc regularly to refill the schedule, especially when many alerts are close together. Already scheduled notifications can arrive while the app is closed. Alarm mode schedules the complete finite chain when the timer starts. Notifications respect your notification and Focus settings; alarms can sound through Focus and silent mode. Permission is requested when you first start a timer using that alert type.
 
 Stop cancels pending notifications and alarms for the timer. Pausing a Single timer cancels its pending alert; resuming schedules it for the new end time. Dismissing an individual alarm in a repeating or Pomodoro session does not stop the remaining chain; use Stop in DayCalc to end it.
 
-Choose the sound for newly started alarms in Settings → Notifications → Alarm Sounds. System Default uses the system's alarm sound. Tap Soft Chime, Double Pulse, School Bell, Airport Gong, Call Me or Happy Trail to preview that bundled original tone. System Default cannot be previewed here. Running timers keep the sound captured when they started; restarting a timer uses your current choice.
+In Settings → Notifications → Alarm Sounds, tap the play button next to any of the six custom sounds to preview it for free. Tap the sound’s name to select it with DayCalc Pro. If you unlock Pro, tap the name again to select it. System Default is free and can’t be previewed here. While Pro access is unavailable, new and restarted timers use System Default. Your saved sound returns with Pro unless you select System Default yourself. Running timers keep their original sound.
 
 ## Running timer mini-player and paged details
 
@@ -280,7 +286,7 @@ Add timer widgets to your Home Screen or a Smart Stack to follow any alert mode 
 
 ## Moving older DayCalc deadlines
 
-DayCalc automatically converts deadlines from App Store version 2.3.6 into reminders in a list called Deadlines under On My iPhone. No Apple Reminders account or permission is needed. You can then edit, move, complete or delete them like other local reminders. Their supported alert choices are retained and scheduled by DayCalc when notifications are allowed.
+DayCalc automatically converts deadlines from App Store version 2.3.7 into reminders in a list called Deadlines under On My iPhone. No Apple Reminders account or permission is needed. You can then edit, move, complete or delete them like other local reminders. Their supported alert choices are retained and scheduled by DayCalc when notifications are allowed.
 
 The original archive is retired only after conversion and verification succeed. A saved completion marker prevents duplicate imports on later launches. If records need review, open Recover Previous Data in Settings or Reminders. You can export readable fields, recover what can be reconstructed or delete the original archive. Closing the hint in Reminders leaves an amber triangle that reopens its explanation. Settings keeps the review entry until migration is complete.
 

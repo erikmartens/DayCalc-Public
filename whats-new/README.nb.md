@@ -31,7 +31,7 @@ Administrer eksterne eller lokale påminnelser med varsler basert på tid og ste
 
 ### Nedtellinger etter behov
 
-Kjør enkeltstående, gjentakende eller Pomodoro-nedtellinger samtidig, med widgeter, oppdateringer i sanntid og egne alarmtoner.
+Bruk flere enkle tidtakere samtidig gratis. DayCalc Pro gir også tilgang til gjentakende tidtakere, Pomodoro-tidtakere og egendefinerte alarmlyder.
 
 ### Verdensklokke med vær
 

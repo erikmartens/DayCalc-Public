@@ -31,7 +31,7 @@ Gérez vos rappels externes ou locaux avec des alertes liées à l’heure ou au
 
 ### Des minuteurs à volonté
 
-Utilisez en parallèle des minuteurs ponctuels, récurrents ou Pomodoro, avec des widgets, des activités en direct et des sonneries d’alarme personnalisées.
+Lancez gratuitement plusieurs minuteurs simples en parallèle. DayCalc Pro ajoute les minuteurs à répétition et Pomodoro ainsi que des sons d’alarme personnalisés.
 
 ### Horloge mondiale et météo
 

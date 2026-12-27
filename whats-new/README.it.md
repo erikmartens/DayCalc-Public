@@ -31,7 +31,7 @@ Gestisci promemoria esterni o locali con avvisi basati sull’ora e sulla posizi
 
 ### Timer a volontà
 
-Avvia in parallelo timer singoli, ricorrenti o Pomodoro, con widget, attività in tempo reale e suoni di allarme personalizzati.
+Avvia gratis più timer singoli contemporaneamente. DayCalc Pro aggiunge timer a ripetizione e Pomodoro, oltre ai suoni personalizzati per la sveglia.
 
 ### Orologio mondiale con meteo
 

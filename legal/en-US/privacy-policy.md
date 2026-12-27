@@ -42,7 +42,7 @@ DayCalc keeps the current access status in memory while the App runs. DayCalc do
 DayCalc may store the following information locally on your device:
 
 - local calendars, reminder lists, events and reminders, including names, colors, titles, notes, dates, time zones, URLs, locations, recurrence, alert choices, completion history and competing versions
-- supported Deadline archives from version 2.3.6 until their automatic conversion to local reminders is verified, plus migration completion and recovery records
+- supported Deadline archives from version 2.3.7 until their automatic conversion to local reminders is verified, plus migration completion and recovery records
 - transfer progress and verification evidence, including source/destination identities, revisions and keyed content fingerprints
 - recent date-calculation results
 - calendar visibility, appearance, language, and other app preferences

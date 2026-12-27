@@ -31,7 +31,7 @@ Kezeld külső vagy helyi emlékeztetőidet időponthoz és helyhez kötött jel
 
 ### Annyi időzítő, amennyit szeretnél
 
-Futtass párhuzamosan egyszeri, ismétlődő vagy Pomodoro-időzítőket widgetekkel, Élő tevékenységekkel és egyéni jelzőhangokkal.
+Több egyszeri időzítőt is futtathatsz egyszerre ingyen. A DayCalc Pro ismétlődő és Pomodoro-időzítőket, valamint egyéni ébresztőhangokat is kínál.
 
 ### Világóra időjárással
 

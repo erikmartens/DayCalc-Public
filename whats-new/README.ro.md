@@ -31,7 +31,7 @@ Gestionează mementouri externe sau locale cu alerte în funcție de oră și lo
 
 ### Câte temporizatoare dorești
 
-Rulează în paralel temporizatoare unice, repetitive sau Pomodoro, cu widgeturi, activități live și sunete de alarmă personalizate.
+Folosește gratuit mai multe temporizatoare simple simultan. DayCalc Pro adaugă temporizatoare repetitive și Pomodoro, precum și sunete de alarmă personalizate.
 
 ### Ceas mondial cu informații meteo
 

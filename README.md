@@ -11,7 +11,7 @@
 
 _**Rebuilt from the ground up, DayCalc brings your time, tasks, timers, and global schedule together in one fast, customizable app.**_
 
-Whether you connect external accounts by enabling calendar and reminder access or keep everything strictly local within the app, DayCalc gives you full control over how you plan your day. The app has full local support for events and reminders, delivering the functionality you expect from native apps without ever requiring account permissions — with optional iCloud sync for local calendars and reminders. You can transfer events and reminders to and from external accounts.
+Plan your day with events and reminders stored in DayCalc, with optional iCloud sync. No calendar or reminder permissions are needed for local entries. Connect external accounts to see their entries alongside yours and transfer events and reminders between accounts.
 
 ---
 
@@ -35,11 +35,11 @@ Select multiple reminders and run bulk actions directly from the menu — includ
 
 ### Timers & Live Activities
 
-Run single timers, repeating timers, and Pomodoro sessions in parallel. Track progress via the in-app time bar, widgets, and Live Activities, with notifications or alarms using custom tones.
+Run multiple Single timers for free. With DayCalc Pro, repeat timers, alternate focus and breaks with Pomodoro or choose custom alarm sounds. Track progress via the time bar, widgets and Live Activities. Choose notifications or alarms.
 
 ### World Clock with Weather
 
-Check local times, time offsets, weather conditions, temperatures, and sun cycles across cities worldwide — Home Screen widgets coexist with the matching rich detail cards inside the app. Sync your cities and their order with iCloud. Each device loads its own weather.
+Compare local times, time differences, weather, temperatures, sunrise and sunset in the app and Home Screen widgets. Sync your cities and their order with iCloud. Each device loads its own weather.
 
 ### Date Calculator Modules
 
@@ -54,6 +54,14 @@ Keep organized even when the app is not open. Widgets are fully interactive. Enj
 ### Deep Customization
 
 Personalize DayCalc with a rich dark mode, a full spectrum of accent colors, custom fonts including serif fonts, independent in-app text sizing, and hand-drawn app icons.
+
+### DayCalc Pro
+
+These features require a monthly or yearly subscription or a lifetime purchase.
+
+- Repeating and Pomodoro timers
+- Custom alarm sounds
+- Additional app icons in The Clock Collection, The Calendar Collection, and Cut Content
 
 ---
 

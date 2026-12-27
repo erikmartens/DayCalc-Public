@@ -7,7 +7,7 @@
 
 ---
 
-26. Dezember 2026
+27. Dezember 2026
 
 ## Wie lösche ich ein Ereignis?
 
@@ -32,6 +32,10 @@ Lokale Ereignis- und Erinnerungshinweise sowie Timer im Mitteilungsmodus teilen 
 Benachrichtigungen zu Erinnerungen in verbundenen Systemaccounts kommen von der systemeigenen App Erinnerungen. Das gilt auch für Hinweise bei Ankunft oder Verlassen, die du in DayCalc einstellst. DayCalc speichert diese Einstellungen an der Erinnerung. Prüfe bei Problemen mit Ortshinweisen die Mitteilungs- und Standortberechtigungen für Erinnerungen.
 
 Apple beschreibt beide Zuständigkeiten unter [Setting an alarm](https://developer.apple.com/documentation/eventkit/setting-an-alarm).
+
+Halte eine Mitteilung zu einer lokalen Erinnerung gedrückt und wähle „Als erledigt markieren“. Damit enden Zeit- und Ortshinweise für dieses Vorkommen. Wenn du die Erinnerung in DayCalc wieder als nicht erledigt markierst, werden der Ortshinweis und künftige Zeithinweise erneut aktiviert. Eventuell musst du dein iPhone entsperren. Tippe auf die Mitteilung selbst, um die Erinnerung zu öffnen.
+
+Nur bei Zeithinweisen kannst du „Um 1 Stunde verschieben“ oder „Um 24 Stunden verschieben“ wählen. Die Frist beginnt zur Fälligkeit oder, falls diese schon vorbei ist, jetzt. DayCalc fügt zur neuen Fälligkeit einen Hinweis hinzu und behält die übrigen Hinweise bei. Bei wiederholten Erinnerungen verschieben sich auch die folgenden Wiederholungen. Wenn sich die Erinnerung seit der Mitteilung geändert hat, prüfe sie in DayCalc.
 
 DayCalc sendet Zeithinweise für lokale Erinnerungen unabhängig vom Zugriff auf die systemeigene App Erinnerungen. Eine wiederholende lokale Erinnerung hat ein ausstehendes Vorkommen: Durch Erledigen wird sie fortgeschrieben und ihr Hinweis aktualisiert. DayCalc plant keine Abfolge späterer Erinnerungsvorkommen vorab. Erlaube DayCalc auf jedem Gerät Mitteilungen und den genauen Standort für lokale Ortshinweise. Mit „Beim Verwenden der App“ prüft iOS aktive Bereiche auch bei geschlossener App. Bei mehr als 20 Ortshinweisen hilft der nächste Abschnitt. Bei aktivierter iCloud-Synchronisierung werden Ort und Hinweis mit der Erinnerung synchronisiert.
 
@@ -80,6 +84,12 @@ Beim Kopieren aller zukünftigen Vorkommen aus einem verbundenen Konto importier
 Dies ist eine Einschränkung der Systemkalenderschnittstelle: DayCalc kann keine vollständige Liste der Ausnahmen einer nativen Ereignisreihe lesen. Es bedeutet nicht, dass die Kopie fehlgeschlagen ist. Wenn der ursprüngliche Plan selbst nicht gelesen werden kann, kann DayCalc die Reihe nicht kopieren. Kopiere dann ein einzelnes Vorkommen oder versuche es mit einem unveränderten Vorkommen.
 
 Beim Kopieren zwischen lokalen DayCalc-Kalendern bleiben die bekannten einzelnen Änderungen für den gewählten Umfang erhalten.
+
+## Welche Timer sind kostenlos?
+
+Du kannst mehrere einfache Timer gleichzeitig kostenlos nutzen. Um wiederholende Timer oder Pomodoro-Timer zu starten, zu bearbeiten oder neu zu starten, brauchst du DayCalc Pro. Endet dein Pro-Zugang, laufen aktive Timer weiter. Du kannst deine letzten Timer weiterhin ansehen und löschen.
+
+Der Systemstandard ist kostenlos. Über die Wiedergabetaste kannst du eigene Weckertöne kostenlos vorhören. Für die Auswahl brauchst du DayCalc Pro. Ohne Pro verwenden neue Wecker den Systemstandard. Laufende Wecker behalten ihren Ton.
 
 ## Warum sehe ich den Timer-Mini-Player nicht?
 

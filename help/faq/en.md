@@ -7,7 +7,7 @@
 
 ---
 
-26 December 2026
+27 December 2026
 
 ## How do I delete an event?
 
@@ -32,6 +32,10 @@ Local event alerts, reminder alerts and Notification-mode timers share up to 64 
 For reminders in connected system accounts, the system Reminders app sends notifications, including arrival and departure alerts set in DayCalc. DayCalc saves these settings with the reminder. Check Reminders’ notification and location permissions when troubleshooting a location alert.
 
 Apple documents both notification owners in [Setting an alarm](https://developer.apple.com/documentation/eventkit/setting-an-alarm).
+
+Touch and hold a local reminder notification and choose Mark Completed to stop time and location alerts for that occurrence. Marking the reminder incomplete in DayCalc restores its location alert and any future time alerts. You may need to unlock your iPhone. Tap the notification itself to open the reminder.
+
+Only time alerts offer Postpone 1 Hour and Postpone 24 Hours. The delay starts at the due time or now, whichever is later. DayCalc sets an alert at the new due time and keeps your other alerts. For a repeating reminder, the change applies to the remaining schedule too. If the reminder has changed since the notification arrived, check it in DayCalc.
 
 DayCalc sends time alerts for local reminders independently of access to system Reminders. A repeating local reminder has one outstanding occurrence: completing it advances the reminder and updates its alert. DayCalc does not schedule a backlog of later reminder occurrences. For local arrival and departure alerts, allow notifications and precise location for DayCalc on each device. With While Using the App, iOS checks active areas even while DayCalc is closed. See the next section if you have more than 20 location alerts. If you enable iCloud sync, the chosen place and alert settings sync with the reminder.
 
@@ -80,6 +84,12 @@ When copying All Future Events from a connected account, DayCalc imports the ori
 This is a limitation of the system calendar interface: DayCalc cannot read a complete list of a native series’ exceptions. It does not mean that the copy failed. If the original schedule itself cannot be read, DayCalc cannot make the series copy. Use This Event or try an unchanged occurrence.
 
 Copies between DayCalc’s local calendars preserve the known individual changes for the chosen scope.
+
+## Which timers are free?
+
+You can run multiple Single timers at once for free. Starting, editing or restarting a Repeating or Pomodoro timer requires DayCalc Pro. If Pro access ends, active timers can finish and you can still view and delete recent timers.
+
+System Default is free. Tap the play button to preview any custom alarm sound for free. Selecting one requires DayCalc Pro. Without Pro, new alarms use System Default and running alarms keep their sound.
 
 ## Why can’t I see the timer mini-player?
 

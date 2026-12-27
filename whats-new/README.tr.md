@@ -31,7 +31,7 @@ Harici veya yerel anımsatıcıları zamana ve konuma dayalı uyarılarla yönet
 
 ### Dilediğiniz kadar sayaç
 
-Tek seferlik, tekrarlanan veya Pomodoro sayaçlarını araç takımları, Canlı Etkinlikler ve özel alarm sesleriyle aynı anda çalıştırın.
+Birden fazla tek seferlik zamanlayıcıyı aynı anda ücretsiz çalıştırın. DayCalc Pro ile tekrarlanan zamanlayıcıları, Pomodoro’yu ve özel alarm seslerini de kullanın.
 
 ### Hava durumuyla dünya saati
 

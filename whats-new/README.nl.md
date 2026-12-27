@@ -31,7 +31,7 @@ Beheer externe of lokale herinneringen met meldingen op basis van tijd of locati
 
 ### Zoveel timers als je wilt
 
-Laat eenmalige, herhalende of pomodorotimers tegelijk lopen, met widgets, live activiteiten en eigen alarmsignalen.
+Gebruik gratis meerdere losse timers tegelijk. DayCalc Pro voegt herhalende timers, Pomodoro-timers en aangepaste alarmgeluiden toe.
 
 ### Wereldklok met weer
 

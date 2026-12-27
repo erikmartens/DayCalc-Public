@@ -31,7 +31,7 @@ Gestiona recordatoris externs o locals amb avisos per hora o ubicació i accions
 
 ### Tants temporitzadors com vulguis
 
-Fes servir en paral·lel temporitzadors d’un sol ús, recurrents o Pomodoro, amb ginys, activitats en directe i tons d’alarma personalitzats.
+Fes servir diversos temporitzadors simples alhora de franc. DayCalc Pro hi afegeix temporitzadors repetitius i Pomodoro, a més de sons d’alarma personalitzats.
 
 ### Rellotge mundial amb el temps
 

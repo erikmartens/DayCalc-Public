@@ -31,7 +31,7 @@ Hantera externa eller lokala påminnelser med tids- och platsbaserade notiser oc
 
 ### Så många timers du vill
 
-Kör enstaka, återkommande eller Pomodoro-timers parallellt med widgetar, liveaktiviteter och egna larmsignaler.
+Kör flera enkla timers samtidigt utan kostnad. DayCalc Pro ger dig även upprepade timers, Pomodoro-timers och anpassade alarmljud.
 
 ### Världsklocka med väder
 

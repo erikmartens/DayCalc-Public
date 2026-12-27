@@ -31,7 +31,7 @@ Manage external or local reminders with time and location alerts, plus bulk acti
 
 ### Timers to your heart's content
 
-Run single, repeating, or Pomodoro timers in parallel with widgets, Live Activities, and custom alarm tones.
+Run multiple Single timers in parallel for free. DayCalc Pro adds custom alarm sounds, Repeating timers and Pomodoro timers.
 
 ### World Clock with Weather
 

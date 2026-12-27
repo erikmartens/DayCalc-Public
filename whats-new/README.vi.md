@@ -31,7 +31,7 @@ Quản lý lời nhắc cục bộ hoặc từ bên ngoài với thông báo the
 
 ### Hẹn giờ thỏa thích
 
-Chạy đồng thời các bộ hẹn giờ một lần, lặp lại hoặc Pomodoro với tiện ích, Hoạt động trực tiếp và âm báo tùy chỉnh.
+Dùng miễn phí nhiều bộ hẹn giờ đơn cùng lúc. DayCalc Pro bổ sung bộ hẹn giờ lặp lại, bộ hẹn giờ Pomodoro và âm báo thức tùy chỉnh.
 
 ### Đồng hồ thế giới kèm thời tiết
 
