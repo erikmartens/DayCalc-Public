@@ -31,11 +31,11 @@ Spravujte externí i místní připomínky s upozorněním podle času a polohy 
 
 ### Časovače podle libosti
 
-Spouštějte souběžně jednorázové a opakované časovače i časovače Pomodoro s widgety, živými aktivitami a vlastními tóny upozornění.
+Spusťte zdarma více jednoduchých časovačů najednou. DayCalc Pro přidává opakované časovače, časovače Pomodoro a vlastní zvuky budíku.
 
 ### Světový čas s počasím
 
-Mějte čas a počasí ve světě na očích v aplikaci nebo ve widgetech na ploše.
+Sledujte čas a počasí v aplikaci i ve widgetech. Přes iCloud můžete synchronizovat města a jejich pořadí. Každé zařízení načítá počasí samostatně.
 
 ### Nové moduly pro výpočty s daty
 

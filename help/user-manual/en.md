@@ -7,7 +7,7 @@
 
 ---
 
-26 December 2026
+27 December 2026
 
 ## Invitations inbox
 
@@ -79,7 +79,7 @@ Apple does not expose its Siri Suggestions calendar to third-party apps through 
 
 ## Finding a free time
 
-Open Find Availability from Calculations or the Calendar menu. Choose local calendars and connected native calendars independently. Native Calendar permission is needed only for selected native calendars. A failed or missing selected calendar must be restored or deselected before calculating; its selection stays saved. Local loading and recovery remain visible beside native access status. The top panel contains the start and end dates, followed by Time Zone. Tap either date to expand the inline calendar. Moving the start date preserves the search length; changing the inclusive end date adjusts it. Tap Limit to a Time Range to enable or disable a daily window on a separate page. Tap a start/end row or its time button to open the inline time wheel. The time range must span at least one hour. An earlier end returns to one hour after the start; moving the start forward also moves the end when needed. The latest start is 23:00, ending at midnight. Shortening or enabling the daily window also reduces a longer minimum duration to fit; widening the window does not restore the old duration. Buffer values remain unchanged. When enabled, the range appears on the main row. The next panel groups Active Days and Limit to a Time Range. Included Calendars has its own panel below. The weekday and calendar rows open separate selection pages. Use Select All or Deselect All at the bottom to change the entire selection, including calendars in collapsed accounts. Calendars are grouped by account with collapsible headers and colored dots. The summaries show a calendar name and the remaining count, abbreviated day names, or Weekdays/Weekend for those complete groups. In the lower panel, tap a duration or its pill button to open the hour/minute wheel: 00:01 means one minute and 03:00 means three hours. A 00:00 buffer adds no time. Tap Time Zone to choose where the entered dates and daily hours apply. Changing it keeps those local dates and hours while shifting the actual search interval; event times remain absolute. That zone stays with the search, results and blocking events.
+With DayCalc Pro, open Find Availability in Calculations. In Calendar, tap Calendar Actions (the three dots at the top right) or press and hold +, then choose Find Availability. Choose local calendars and connected native calendars independently. Native Calendar permission is needed only for selected native calendars. A failed or missing selected calendar must be restored or deselected before calculating; its selection stays saved. Local loading and recovery remain visible beside native access status. The top panel contains the start and end dates, followed by Time Zone. Tap either date to expand the inline calendar. Moving the start date preserves the search length; changing the inclusive end date adjusts it. Tap Limit to a Time Range to enable or disable a daily window on a separate page. Tap a start/end row or its time button to open the inline time wheel. The time range must span at least one hour. An earlier end returns to one hour after the start; moving the start forward also moves the end when needed. The latest start is 23:00, ending at midnight. Shortening or enabling the daily window also reduces a longer minimum duration to fit; widening the window does not restore the old duration. Buffer values remain unchanged. When enabled, the range appears on the main row. The next panel groups Active Days and Limit to a Time Range. Included Calendars has its own panel below. The weekday and calendar rows open separate selection pages. Use Select All or Deselect All at the bottom to change the entire selection, including calendars in collapsed accounts. Calendars are grouped by account with collapsible headers and colored dots. The summaries show a calendar name and the remaining count, abbreviated day names, or Weekdays/Weekend for those complete groups. In the lower panel, tap a duration or its pill button to open the hour/minute wheel: 00:01 means one minute and 03:00 means three hours. A 00:00 buffer adds no time. Tap Time Zone to choose where the entered dates and daily hours apply. Changing it keeps those local dates and hours while shifting the actual search interval; event times remain absolute. That zone stays with the search, results and blocking events.
 
 Tap Calculate at the bottom to search. If no opening meets the rules, an alert asks you to adjust the daily hours or minimum duration; tap OK to remain on setup. This also happens when the minimum duration and both buffers together exceed the daily window. Your buffers remain unchanged. When openings exist, a two-day timeline opens. Swipe sideways to move by one day, or tap a date in the week band. The circle marks the leading day; the pill spans the visible days. The timeline shows the full day, with times outside your search shaded grey. It initially scrolls to 30 minutes before the search starts. Green cells are openings; grey cells are uncertain because an included all-day item may affect them. Timed events and your buffers leave empty, blocked areas. An inactive day has no openings and its column and week-band date are grey. You can still browse it within the search range; dates outside that range are disabled. Above the week band, the heading shows the month and year of the first visible day.
 
@@ -108,6 +108,10 @@ A location symbol represents a location alert. A due date and an alert serve dif
 In list view, swipe left to reveal Details, Edit and Delete. A full swipe opens the same delete confirmation; canceling keeps the reminder. Swipe right to mark a reminder complete or incomplete. The symbol shows the action you can take. Read-only reminders offer Details only. Swipe actions are hidden in grid view and during selection.
 
 In either view, touch and hold a reminder for Mark Completed or Mark Not Completed, Show Details, Edit, More and Delete. More contains the selection actions for only the pressed reminder; it does not enter selection mode. Edit opens the reminder’s details and then its editor; closing the editor returns to the details. Menus are unavailable during selection. Read-only reminders offer Show Details and copying of their readable content.
+
+Touch and hold a local reminder notification and choose Mark Completed to stop time and location alerts for that occurrence. Marking the reminder incomplete in DayCalc restores its location alert and any future time alerts. You may need to unlock your iPhone. Tap the notification itself to open the reminder.
+
+Only time alerts offer Postpone 1 Hour and Postpone 24 Hours. The delay starts at the due time or now, whichever is later. DayCalc sets an alert at the new due time and keeps your other alerts. For a repeating reminder, the change applies to the remaining schedule too. If the reminder has changed since the notification arrived, check it in DayCalc.
 
 DayCalc sends time alerts for local reminders independently of access to system Reminders. A repeating local reminder has one outstanding occurrence: completing it advances the reminder and updates its alert. DayCalc does not schedule a backlog of later reminder occurrences. For local arrival and departure alerts, allow notifications and precise location for DayCalc on each device. With While Using the App, iOS checks active areas even while DayCalc is closed. See the next section if you have more than 20 location alerts. If you enable iCloud sync, the chosen place and alert settings sync with the reminder.
 
@@ -212,6 +216,12 @@ New timed events and reminders use the device time zone. To make one floating, t
 
 For a timed event in a connected calendar that ends after a number of repeats or on a date, choose a named time zone so the final occurrence is included.
 
+## Calculations and Calendar Organizer
+
+Date Calculations is free. DayCalc Pro unlocks the four tools in Calendar Organizer — Leave Budget, Leave Opportunity, Dwell Time and Find Availability. The same access applies to Find Availability in Calendar. Creating an event or calendar is free.
+
+Tap a locked tool for details or tap Premium to see plans and restore purchases. After unlocking, tap the tool again to open it. If access ends, an open calculation can continue. Saved settings and history are kept.
+
 ## Distance between dates and date addition
 
 Distance Between Dates counts the interval between two dates. Choose whether the start and end dates count. The results distinguish total days, working days and weekends. Working days here mean Monday through Friday; public holidays are not removed.
@@ -242,19 +252,25 @@ With no calendars selected, the search needs no calendar access. Local-only sear
 
 World Clock lets you add cities or time zones and compare their local time with yours. Where available, weather and sunrise or sunset information add context; weather can be unavailable or marked as cached.
 
+With iCloud Synchronization enabled, your cities and their order sync across devices. Each device loads its own weather. If you rearrange the list on two devices while offline, DayCalc picks one order automatically. You can drag the cities into a new order at any time.
+
+If one device adds a city while another removes it, open Data Alerts in World Clock and choose Keep City or Remove City. Your choice applies to all synced devices.
+
 Leave Places empty in Edit Widget to page through all your World Clock cities in app order. Tap a dot to show its city. Widgets that follow the app list share the same page. To keep a different city or set of cities on one widget, add places in its editor. That widget remembers its own page. Remove its last place to follow the app list again.
 
 ## Timers: Single, Repeating and Pomodoro
 
-Open Calculations → Timer to see your active timers. Tap + or New Timer to add another. Choose Single for one countdown, Repeating for a fixed number of equal intervals, or Pomodoro for alternating Focus and Break periods. Set both durations and the number of complete sets for Pomodoro. The repeat count includes the first run.
+Open Timers to see your active timers. In the default tab layout, you’ll find it under More. Tap + or New Timer to add another. Choose Single for one countdown, Repeating for a fixed number of equal intervals, or Pomodoro for alternating Focus and Break periods. Set both durations and the number of complete sets for Pomodoro. The repeat count includes the first run.
 
-Running Pomodoro timers show Focus or Break and the current set in both the list and the detail screen. The countdown shows the time left in that period. Single timers can pause and resume. Repeating and Pomodoro timers can only stop, ending the entire chain. Finished and stopped timers appear in Recent Timers; Restart opens their configuration for a new run.
+You can run multiple Single timers at once for free. Starting, editing or restarting a Repeating or Pomodoro timer requires DayCalc Pro. If Pro access ends, active timers can finish and you can still view and delete recent timers. Tap a locked mode to see why it’s unavailable. If DayCalc is still checking your purchases or couldn’t verify them, try again later. When Learn More appears, tap it to see purchase options or restore a purchase. Close keeps your current setup.
+
+Running Pomodoro timers show Focus or Break and the current set in both the list and the detail screen. The countdown shows the time left in that period. Single timers can pause and resume. Repeating and Pomodoro timers can only stop, ending the entire chain. Finished and stopped timers appear in Recent Timers. Tap Edit to change the settings before starting a new timer. Tap Restart to run it again immediately with the same settings, or swipe right on a recent timer and choose Restart.
 
 Choose a notification, an alarm on supported devices with iOS 26 or later, or no alert. Notification mode saves every run or period in the rolling queue. It shares 64 scheduled notification slots with local event and reminder alerts. Up to 20 location alerts take priority. The earliest time alerts fill the remaining slots. Reopen DayCalc regularly to refill the schedule, especially when many alerts are close together. Already scheduled notifications can arrive while the app is closed. Alarm mode schedules the complete finite chain when the timer starts. Notifications respect your notification and Focus settings; alarms can sound through Focus and silent mode. Permission is requested when you first start a timer using that alert type.
 
 Stop cancels pending notifications and alarms for the timer. Pausing a Single timer cancels its pending alert; resuming schedules it for the new end time. Dismissing an individual alarm in a repeating or Pomodoro session does not stop the remaining chain; use Stop in DayCalc to end it.
 
-Choose the sound for newly started alarms in Settings → Notifications → Alarm Sounds. System Default uses the system's alarm sound. Tap Soft Chime, Double Pulse, School Bell, Airport Gong, Call Me or Happy Trail to preview that bundled original tone. System Default cannot be previewed here. Running timers keep the sound captured when they started; restarting a timer uses your current choice.
+In Settings → Notifications → Alarm Sounds, tap the play button next to any of the six custom sounds to preview it for free. Tap the sound’s name to select it with DayCalc Pro. If you unlock Pro, tap the name again to select it. System Default is free and can’t be previewed here. While Pro access is unavailable, new and restarted timers use System Default. Your saved sound returns with Pro unless you select System Default yourself. Running timers keep their original sound.
 
 ## Running timer mini-player and paged details
 
@@ -328,12 +344,12 @@ Done returns recurrence changes to the form; Cancel discards those changes. Aler
 
 ## iCloud synchronization for local data
 
-Open Settings → Preferences → iCloud Synchronization to sync DayCalc’s local calendars and reminders with your iCloud account. Synchronization starts only when you turn it on for this device. It does not turn local entries into Apple Calendar or Apple Reminders entries, and it does not sync unrelated DayCalc preferences.
+Open Settings → Preferences → iCloud Synchronization to sync DayCalc’s local calendars, reminders and World Clock cities in your chosen order with your iCloud account. Synchronization starts only when you turn it on for this device. It does not turn local entries into Apple Calendar or Apple Reminders entries, and it does not sync unrelated DayCalc preferences.
 
-Syncs local calendars and reminders with iCloud. Turning this off stops synchronization on this device without deleting data from this device or iCloud. Other devices with synchronization enabled can continue syncing with iCloud. You can keep editing locally while synchronization is off or the device is offline. Enabling it again reconciles local and cloud changes; changes do not reach other devices immediately, and conflicting versions may require your choice.
+Each device loads its own weather. Turning this off stops synchronization on this device without deleting data from this device or iCloud. Other devices with synchronization enabled can continue syncing with iCloud. You can keep editing locally while synchronization is off or the device is offline. Enabling it again reconciles local and cloud changes; changes do not reach other devices immediately, and conflicting versions may require your choice.
 
 If account verification or synchronization fails, Preferences shows the available retry action. A temporary account failure keeps your existing choice, and you can still turn synchronization off. Signing out or switching iCloud accounts requires you to turn it on again for the current account.
 
-Manage deletion of DayCalc’s iCloud data separately in the device’s iCloud settings. Removing cloud data does not delete DayCalc’s local calendars or reminders. DayCalc requires fresh consent before uploading them again after it detects the removal.
+Manage deletion of DayCalc’s iCloud data separately in the device’s iCloud settings. Removing cloud data keeps DayCalc’s calendars, reminders and World Clock cities on this device. DayCalc requires fresh consent before uploading them again after it detects the removal.
 
 Deleting DayCalc does not delete its existing iCloud content. After reinstalling, synchronization starts off; enable it explicitly to reconcile with retained cloud data.

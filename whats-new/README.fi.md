@@ -31,11 +31,11 @@ Hallitse ulkoisia tai paikallisia muistutuksia, käytä aikaan ja sijaintiin per
 
 ### Ajastimia tarpeen mukaan
 
-Käytä kertaluonteisia, toistuvia tai Pomodoro-ajastimia rinnakkain widgettien, liveaktiviteettien ja omien hälytysäänien kanssa.
+Käytä useita yksittäisiä ajastimia yhtä aikaa maksutta. DayCalc Pro sisältää myös toistuvat ajastimet, Pomodoro-ajastimet ja omat hälytysäänet.
 
 ### Maailmankello ja sää
 
-Näe kellonaika ja sää eri puolilla maailmaa yhdellä silmäyksellä sovelluksessa tai Koti-valikon widgeteissä.
+Katso aika ja sää apissa ja widgeteissä. Synkronoi kaupungit ja niiden järjestys iCloudin avulla. Jokainen laite hakee säätiedot erikseen.
 
 ### Uusia toimintoja päivämäärälaskuriin
 

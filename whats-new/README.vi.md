@@ -31,11 +31,11 @@ Quản lý lời nhắc cục bộ hoặc từ bên ngoài với thông báo the
 
 ### Hẹn giờ thỏa thích
 
-Chạy đồng thời các bộ hẹn giờ một lần, lặp lại hoặc Pomodoro với tiện ích, Hoạt động trực tiếp và âm báo tùy chỉnh.
+Dùng miễn phí nhiều bộ hẹn giờ đơn cùng lúc. DayCalc Pro bổ sung bộ hẹn giờ lặp lại, bộ hẹn giờ Pomodoro và âm báo thức tùy chỉnh.
 
 ### Đồng hồ thế giới kèm thời tiết
 
-Xem nhanh giờ và thời tiết trên khắp thế giới trong ứng dụng hoặc qua tiện ích trên Màn hình chính.
+Xem giờ và thời tiết trong ứng dụng và tiện ích. Đồng bộ hóa các thành phố và thứ tự hiển thị qua iCloud. Mỗi thiết bị tự tải dữ liệu thời tiết.
 
 ### Các mô-đun tính ngày mới
 

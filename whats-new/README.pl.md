@@ -31,11 +31,11 @@ Zarządzaj zewnętrznymi lub lokalnymi przypomnieniami z alertami zależnymi od 
 
 ### Minutniki do woli
 
-Uruchamiaj równolegle minutniki jednorazowe, cykliczne lub Pomodoro. Korzystaj z widżetów, aktywności na żywo i własnych dźwięków alarmu.
+Korzystaj bezpłatnie z wielu pojedynczych minutników naraz. DayCalc Pro dodaje minutniki cykliczne i Pomodoro oraz własne dźwięki alarmu.
 
 ### Zegar światowy z pogodą
 
-Sprawdzaj czas i pogodę na całym świecie jednym spojrzeniem, w aplikacji lub za pomocą widżetów na ekranie początkowym.
+Sprawdzaj czas i pogodę w aplikacji i widżetach. Synchronizuj miasta i ich kolejność przez iCloud. Każde urządzenie osobno pobiera dane pogodowe.
 
 ### Nowe moduły kalkulatora dat
 

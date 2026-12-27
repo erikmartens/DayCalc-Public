@@ -31,11 +31,11 @@ Gestiona recordatoris externs o locals amb avisos per hora o ubicació i accions
 
 ### Tants temporitzadors com vulguis
 
-Fes servir en paral·lel temporitzadors d’un sol ús, recurrents o Pomodoro, amb ginys, activitats en directe i tons d’alarma personalitzats.
+Fes servir diversos temporitzadors simples alhora de franc. DayCalc Pro hi afegeix temporitzadors repetitius i Pomodoro, a més de sons d’alarma personalitzats.
 
 ### Rellotge mundial amb el temps
 
-Consulta d’un cop d’ull l’hora i el temps arreu del món des de l’app o amb els ginys de la pantalla d’inici.
+Consulta l’hora i el temps a l’app i als ginys. Sincronitza les ciutats i l’ordre amb l’iCloud. Cada dispositiu carrega les seves dades meteorològiques.
 
 ### Nous mòduls de càlcul de dates
 

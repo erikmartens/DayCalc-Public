@@ -7,7 +7,7 @@
 
 ---
 
-26. Dezember 2026
+27. Dezember 2026
 
 ## Wie lösche ich ein Ereignis?
 
@@ -32,6 +32,10 @@ Lokale Ereignis- und Erinnerungshinweise sowie Timer im Mitteilungsmodus teilen 
 Benachrichtigungen zu Erinnerungen in verbundenen Systemaccounts kommen von der systemeigenen App Erinnerungen. Das gilt auch für Hinweise bei Ankunft oder Verlassen, die du in DayCalc einstellst. DayCalc speichert diese Einstellungen an der Erinnerung. Prüfe bei Problemen mit Ortshinweisen die Mitteilungs- und Standortberechtigungen für Erinnerungen.
 
 Apple beschreibt beide Zuständigkeiten unter [Setting an alarm](https://developer.apple.com/documentation/eventkit/setting-an-alarm).
+
+Halte eine Mitteilung zu einer lokalen Erinnerung gedrückt und wähle „Als erledigt markieren“. Damit enden Zeit- und Ortshinweise für dieses Vorkommen. Wenn du die Erinnerung in DayCalc wieder als nicht erledigt markierst, werden der Ortshinweis und künftige Zeithinweise erneut aktiviert. Eventuell musst du dein iPhone entsperren. Tippe auf die Mitteilung selbst, um die Erinnerung zu öffnen.
+
+Nur bei Zeithinweisen kannst du „Um 1 Stunde verschieben“ oder „Um 24 Stunden verschieben“ wählen. Die Frist beginnt zur Fälligkeit oder, falls diese schon vorbei ist, jetzt. DayCalc fügt zur neuen Fälligkeit einen Hinweis hinzu und behält die übrigen Hinweise bei. Bei wiederholten Erinnerungen verschieben sich auch die folgenden Wiederholungen. Wenn sich die Erinnerung seit der Mitteilung geändert hat, prüfe sie in DayCalc.
 
 DayCalc sendet Zeithinweise für lokale Erinnerungen unabhängig vom Zugriff auf die systemeigene App Erinnerungen. Eine wiederholende lokale Erinnerung hat ein ausstehendes Vorkommen: Durch Erledigen wird sie fortgeschrieben und ihr Hinweis aktualisiert. DayCalc plant keine Abfolge späterer Erinnerungsvorkommen vorab. Erlaube DayCalc auf jedem Gerät Mitteilungen und den genauen Standort für lokale Ortshinweise. Mit „Beim Verwenden der App“ prüft iOS aktive Bereiche auch bei geschlossener App. Bei mehr als 20 Ortshinweisen hilft der nächste Abschnitt. Bei aktivierter iCloud-Synchronisierung werden Ort und Hinweis mit der Erinnerung synchronisiert.
 
@@ -80,6 +84,12 @@ Beim Kopieren aller zukünftigen Vorkommen aus einem verbundenen Konto importier
 Dies ist eine Einschränkung der Systemkalenderschnittstelle: DayCalc kann keine vollständige Liste der Ausnahmen einer nativen Ereignisreihe lesen. Es bedeutet nicht, dass die Kopie fehlgeschlagen ist. Wenn der ursprüngliche Plan selbst nicht gelesen werden kann, kann DayCalc die Reihe nicht kopieren. Kopiere dann ein einzelnes Vorkommen oder versuche es mit einem unveränderten Vorkommen.
 
 Beim Kopieren zwischen lokalen DayCalc-Kalendern bleiben die bekannten einzelnen Änderungen für den gewählten Umfang erhalten.
+
+## Welche Timer sind kostenlos?
+
+Du kannst mehrere einfache Timer gleichzeitig kostenlos nutzen. Um wiederholende Timer oder Pomodoro-Timer zu starten, zu bearbeiten oder neu zu starten, brauchst du DayCalc Pro. Endet dein Pro-Zugang, laufen aktive Timer weiter. Du kannst deine letzten Timer weiterhin ansehen und löschen.
+
+Der Systemstandard ist kostenlos. Über die Wiedergabetaste kannst du eigene Weckertöne kostenlos vorhören. Für die Auswahl brauchst du DayCalc Pro. Ohne Pro verwenden neue Wecker den Systemstandard. Laufende Wecker behalten ihren Ton.
 
 ## Warum sehe ich den Timer-Mini-Player nicht?
 
@@ -155,13 +165,19 @@ Unter Einstellungen → Kalender oder Einstellungen → Erinnerungen kannst du e
 
 Bei verbundenen Systemaccounts arbeitet DayCalc mit den Kalender- und Erinnerungsdaten auf deinem Gerät. Eine erfolgreich gespeicherte Änderung betrifft das zugrunde liegende Ereignis oder die Erinnerung und keine separate DayCalc-Kopie. Für die Synchronisierung sind das System und der Account-Anbieter zuständig. Geschwindigkeit und unterstützte Funktionen können unterschiedlich sein.
 
-DayCalcs lokale Kalender und Erinnerungen können über Einstellungen → Präferenzen → iCloud Synchronisierung zwischen Geräten synchronisiert werden. Aktiviere die Funktion auf jedem Gerät mit demselben iCloud-Account. Die Einträge erscheinen dadurch nicht in Apple Kalender oder Apple Erinnerungen. Beim Ausschalten endet die Synchronisierung auf diesem Gerät, ohne lokale Daten oder Cloud-Daten zu löschen. Andere Geräte mit aktivierter Synchronisierung können weiterhin synchronisieren.
+DayCalcs lokale Kalender, Erinnerungen und Weltuhr-Städte können über Einstellungen → Präferenzen → iCloud Synchronisierung zwischen Geräten synchronisiert werden. Aktiviere die Funktion auf jedem Gerät mit demselben iCloud-Account. Die Einträge erscheinen dadurch nicht in Apple Kalender oder Apple Erinnerungen. In der Weltuhr wird auch die Reihenfolge der Städte synchronisiert. Die Wetterdaten können voneinander abweichen, da jedes Gerät sie selbst lädt. Bei gleichzeitigen Änderungen der Reihenfolge wählt DayCalc automatisch eine aus. Wird dieselbe Stadt auf einem Gerät hinzugefügt und auf einem anderen entfernt, entscheidest du in den Datenhinweisen der Weltuhr, ob du sie behalten möchtest.
+
+Beim Ausschalten endet die Synchronisierung auf diesem Gerät, ohne lokale Daten oder Cloud-Daten zu löschen. Andere Geräte mit aktivierter Synchronisierung können weiterhin synchronisieren.
 
 ## Löscht das Einklappen oder Filtern Einträge?
 
 Nein. Das Einklappen von Abschnitten, Gruppieren, Sortieren, Auswählen sichtbarer Kalender oder Listen und Ausblenden erledigter Erinnerungen verändert nur die Ansicht. Erledigen, Löschen und Verschieben sind eigene Aktionen und können den zugrunde liegenden Account verändern. Prüfe deine Auswahl, bevor du eine Aktion auf mehrere Einträge anwendest.
 
 Wenn du ein wiederkehrendes Ereignis in einen anderen Kalender verschiebst, wählst du dieses Vorkommen oder dieses und alle zukünftigen Vorkommen. Kalender und Suche fragen vor der Vorschau nach diesem Umfang. Frühere Vorkommen bleiben im ursprünglichen Kalender. Wenn du die Auswahl abbrichst oder die Vorschau schließt, ändert sich nichts und deine Auswahl bleibt erhalten.
+
+## Für welche Berechnungen brauche ich DayCalc Pro?
+
+Der Datumsrechner ist kostenlos. DayCalc Pro schaltet die vier Werkzeuge im Kalenderplaner frei — Urlaubsbudget, Urlaubsgelegenheit, Verweildauer und „Verfügbarkeit finden“. Das gilt auch für „Verfügbarkeit finden“ im Kalender. Das Erstellen von Ereignissen und Kalendern ist kostenlos.
 
 ## Warum entspricht die Tageszahl nicht meiner Erwartung?
 

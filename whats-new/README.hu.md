@@ -31,11 +31,11 @@ Kezeld külső vagy helyi emlékeztetőidet időponthoz és helyhez kötött jel
 
 ### Annyi időzítő, amennyit szeretnél
 
-Futtass párhuzamosan egyszeri, ismétlődő vagy Pomodoro-időzítőket widgetekkel, Élő tevékenységekkel és egyéni jelzőhangokkal.
+Több egyszeri időzítőt is futtathatsz egyszerre ingyen. A DayCalc Pro ismétlődő és Pomodoro-időzítőket, valamint egyéni ébresztőhangokat is kínál.
 
 ### Világóra időjárással
 
-Egy pillantással áttekintheted a világ különböző pontjain a helyi időt és az időjárást az alkalmazásban vagy a Főképernyő widgetjein.
+Nézd meg a helyi időt és az időjárást az appban és a widgeteken. Az iClouddal szinkronizálhatod a városokat és a sorrendjüket. Az időjárási adatokat minden eszköz külön tölti le.
 
 ### Új dátumszámítási modulok
 

@@ -31,11 +31,11 @@ Administrer eksterne eller lokale påminnelser med varsler basert på tid og ste
 
 ### Nedtellinger etter behov
 
-Kjør enkeltstående, gjentakende eller Pomodoro-nedtellinger samtidig, med widgeter, oppdateringer i sanntid og egne alarmtoner.
+Bruk flere enkle tidtakere samtidig gratis. DayCalc Pro gir også tilgang til gjentakende tidtakere, Pomodoro-tidtakere og egendefinerte alarmlyder.
 
 ### Verdensklokke med vær
 
-Se klokkeslett og vær rundt om i verden med et raskt blikk i appen eller på widgetene på Hjem-skjermen.
+Se klokkeslett og vær i appen og i widgeter. Synkroniser byene og rekkefølgen deres med iCloud. Hver enhet henter værdata selv.
 
 ### Nye moduler for datoberegning
 

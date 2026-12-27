@@ -31,11 +31,11 @@ Harici veya yerel anımsatıcıları zamana ve konuma dayalı uyarılarla yönet
 
 ### Dilediğiniz kadar sayaç
 
-Tek seferlik, tekrarlanan veya Pomodoro sayaçlarını araç takımları, Canlı Etkinlikler ve özel alarm sesleriyle aynı anda çalıştırın.
+Birden fazla tek seferlik zamanlayıcıyı aynı anda ücretsiz çalıştırın. DayCalc Pro ile tekrarlanan zamanlayıcıları, Pomodoro’yu ve özel alarm seslerini de kullanın.
 
 ### Hava durumuyla dünya saati
 
-Dünyanın farklı yerlerindeki saati ve hava durumunu uygulamada veya Ana Ekran araç takımlarında bir bakışta görün.
+Uygulamada ve araç takımlarında saati ve hava durumunu görün. Şehirleri ve sıralarını iCloud ile eşzamanlayın. Her aygıt hava durumu verilerini ayrı ayrı alır.
 
 ### Yeni tarih hesaplama modülleri
 

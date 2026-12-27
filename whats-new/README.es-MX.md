@@ -31,11 +31,11 @@ Administra recordatorios externos o locales con alertas por hora y ubicación, a
 
 ### Todos los temporizadores que quieras
 
-Usa al mismo tiempo temporizadores de una sola vez, repetitivos o Pomodoro, con widgets, Actividades en vivo y tonos de alarma personalizados.
+Usa gratis varios temporizadores simples a la vez. DayCalc Pro añade temporizadores de repetición y Pomodoro, además de sonidos de alarma personalizados.
 
 ### Reloj mundial con el clima
 
-Consulta de un vistazo la hora y el clima en todo el mundo desde la app o con los widgets de la pantalla de inicio.
+Consulta la hora y el clima en la app y los widgets. Sincroniza las ciudades y su orden con iCloud. Cada dispositivo obtiene sus propios datos del clima.
 
 ### Nuevos módulos de cálculo de fechas
 

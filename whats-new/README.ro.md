@@ -31,11 +31,11 @@ Gestionează mementouri externe sau locale cu alerte în funcție de oră și lo
 
 ### Câte temporizatoare dorești
 
-Rulează în paralel temporizatoare unice, repetitive sau Pomodoro, cu widgeturi, activități live și sunete de alarmă personalizate.
+Folosește gratuit mai multe temporizatoare simple simultan. DayCalc Pro adaugă temporizatoare repetitive și Pomodoro, precum și sunete de alarmă personalizate.
 
 ### Ceas mondial cu informații meteo
 
-Verifică dintr-o privire ora și vremea în întreaga lume, în aplicație sau cu ajutorul widgeturilor de pe ecranul principal.
+Vezi ora și vremea în aplicație și în widgeturi. Sincronizează orașele și ordinea lor prin iCloud. Fiecare dispozitiv încarcă separat datele meteo.
 
 ### Module noi pentru calculul datelor
 

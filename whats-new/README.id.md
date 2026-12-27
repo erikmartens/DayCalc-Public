@@ -31,11 +31,11 @@ Kelola pengingat eksternal atau lokal dengan pemberitahuan berdasarkan waktu dan
 
 ### Timer sesuka hati
 
-Jalankan timer sekali pakai, berulang, atau Pomodoro secara bersamaan dengan widget, Aktivitas Langsung, dan nada alarm khusus.
+Jalankan beberapa pewaktu tunggal sekaligus secara gratis. DayCalc Pro menambahkan pewaktu berulang, pewaktu Pomodoro, dan bunyi alarm khusus.
 
 ### Jam dunia dengan cuaca
 
-Lihat waktu dan cuaca di berbagai belahan dunia sekilas melalui aplikasi atau widget di Layar Utama.
+Lihat waktu dan cuaca di app dan widget. Sinkronkan kota dan urutannya melalui iCloud. Setiap perangkat memuat data cuaca secara terpisah.
 
 ### Modul penghitungan tanggal baru
 

@@ -31,11 +31,11 @@ Urus peringatan luaran atau setempat dengan isyarat berdasarkan masa dan lokasi 
 
 ### Pemasa seberapa banyak yang anda mahu
 
-Jalankan pemasa sekali sahaja, berulang atau Pomodoro secara serentak dengan widget, Aktiviti Langsung dan nada penggera tersuai.
+Jalankan beberapa pemasa tunggal serentak secara percuma. DayCalc Pro menambah pemasa berulang, pemasa Pomodoro dan bunyi penggera tersuai.
 
 ### Jam dunia dengan cuaca
 
-Lihat waktu dan cuaca di seluruh dunia sepintas lalu dalam app atau melalui widget pada Skrin Utama.
+Lihat waktu dan cuaca dalam app dan widget. Segerakkan bandar dan susunannya melalui iCloud. Setiap peranti memuatkan data cuaca secara berasingan.
 
 ### Modul pengiraan tarikh baharu
 

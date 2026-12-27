@@ -7,7 +7,7 @@
 
 ---
 
-26 December 2026
+27 December 2026
 
 ## How do I delete an event?
 
@@ -32,6 +32,10 @@ Local event alerts, reminder alerts and Notification-mode timers share up to 64 
 For reminders in connected system accounts, the system Reminders app sends notifications, including arrival and departure alerts set in DayCalc. DayCalc saves these settings with the reminder. Check Reminders’ notification and location permissions when troubleshooting a location alert.
 
 Apple documents both notification owners in [Setting an alarm](https://developer.apple.com/documentation/eventkit/setting-an-alarm).
+
+Touch and hold a local reminder notification and choose Mark Completed to stop time and location alerts for that occurrence. Marking the reminder incomplete in DayCalc restores its location alert and any future time alerts. You may need to unlock your iPhone. Tap the notification itself to open the reminder.
+
+Only time alerts offer Postpone 1 Hour and Postpone 24 Hours. The delay starts at the due time or now, whichever is later. DayCalc sets an alert at the new due time and keeps your other alerts. For a repeating reminder, the change applies to the remaining schedule too. If the reminder has changed since the notification arrived, check it in DayCalc.
 
 DayCalc sends time alerts for local reminders independently of access to system Reminders. A repeating local reminder has one outstanding occurrence: completing it advances the reminder and updates its alert. DayCalc does not schedule a backlog of later reminder occurrences. For local arrival and departure alerts, allow notifications and precise location for DayCalc on each device. With While Using the App, iOS checks active areas even while DayCalc is closed. See the next section if you have more than 20 location alerts. If you enable iCloud sync, the chosen place and alert settings sync with the reminder.
 
@@ -80,6 +84,12 @@ When copying All Future Events from a connected account, DayCalc imports the ori
 This is a limitation of the system calendar interface: DayCalc cannot read a complete list of a native series’ exceptions. It does not mean that the copy failed. If the original schedule itself cannot be read, DayCalc cannot make the series copy. Use This Event or try an unchanged occurrence.
 
 Copies between DayCalc’s local calendars preserve the known individual changes for the chosen scope.
+
+## Which timers are free?
+
+You can run multiple Single timers at once for free. Starting, editing or restarting a Repeating or Pomodoro timer requires DayCalc Pro. If Pro access ends, active timers can finish and you can still view and delete recent timers.
+
+System Default is free. Tap the play button to preview any custom alarm sound for free. Selecting one requires DayCalc Pro. Without Pro, new alarms use System Default and running alarms keep their sound.
 
 ## Why can’t I see the timer mini-player?
 
@@ -155,13 +165,21 @@ Review Settings → Calendar or Settings → Reminders if you want to choose a d
 
 For connected system accounts, DayCalc works with the calendar and reminder stores on your device. An accepted edit affects the underlying event or reminder, rather than a separate DayCalc copy. Account synchronization is handled by the system and the account provider; its timing and supported features can vary.
 
-DayCalc’s local calendars and reminders can sync between devices through Settings → Preferences → iCloud Synchronization. Enable it on each device using the same iCloud account. This does not make those entries appear in Apple Calendar or Apple Reminders. Turning it off stops synchronization on that device without deleting local or cloud data; other enabled devices can continue syncing.
+DayCalc’s local calendars, reminders and World Clock cities can sync between devices through Settings → Preferences → iCloud Synchronization. Enable it on each device using the same iCloud account. Local events and reminders stay in DayCalc. They do not appear in Apple Calendar or Apple Reminders.
+
+World Clock syncs the list of cities and their order. Each device loads weather separately, so readings may differ. If two devices change the order at once, DayCalc automatically chooses one order. For a city added on one device and removed on another, use Data Alerts in World Clock to choose whether to keep it.
+
+Turning it off stops synchronization on that device without deleting local or cloud data; other enabled devices can continue syncing.
 
 ## Does collapsing or filtering delete anything?
 
 No. Collapsing a section, changing the grouping or sort order, filtering visible calendars or lists, and hiding completed reminders change the view. Completing, deleting or moving an item is a separate action and may affect the underlying account. Check your selection before applying an action to several items.
 
 When moving a recurring event to another calendar, choose whether the change applies to this occurrence or this and all future occurrences. Calendar and Search ask for this choice before showing the review. Earlier occurrences stay in their original calendar. Cancelling the choice or closing the review changes nothing and keeps your selection.
+
+## Which calculations require DayCalc Pro?
+
+Date Calculations is free. DayCalc Pro unlocks the four tools in Calendar Organizer — Leave Budget, Leave Opportunity, Dwell Time and Find Availability. The same access applies to Find Availability in Calendar. Creating an event or calendar is free.
 
 ## Why do day counts differ from what I expected?
 

@@ -1,8 +1,8 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.6
-Last updated: 2026-12-25
+Version: 1.9
+Last updated: 2026-12-27
 -->
 
 # Terms of Use
@@ -17,9 +17,9 @@ Last updated: 2026-12-25
 
 
 
-**Version:** 1.6
+**Version:** 1.9
 
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-27
 
 ## 1. Overview
 
@@ -32,6 +32,12 @@ Your use of the App is also subject to the DayCalc Privacy Policy, which describ
 Technical diagnostics help investigate faults; they do not guarantee detection, recovery, or a support response. Local log retention is limited, and system crash-report delivery can be delayed or unavailable. You control automatic reporting in the App and choose whether to attach logs to a support email. Review attachments before sending; their processing, retention and Firebase identifiers are described in the Privacy Policy.
 
 ## 2a. DayCalc Pro and App Store billing
+
+Date Calculations is free. Opening Leave Budget, Leave Opportunity, Dwell Time or Find Availability requires DayCalc Pro, including when you open Find Availability from Calendar. If access ends, an open calculation can continue. Saved settings and history are retained.
+
+You can run multiple Single timers at the same time free of charge. Starting, editing or restarting Repeating or Pomodoro timers requires DayCalc Pro. If Pro access ends, timers already running can finish. You can still view and delete timer history.
+
+System Default and previews of custom alarm sounds are free. Selecting a custom alarm sound requires DayCalc Pro. Without Pro, new alarms use System Default. Existing alarms keep their sound.
 
 Where available, you can choose a monthly or yearly subscription to DayCalc Pro or buy lifetime access for a one-time payment. The App Store shows the applicable price, billing period and purchase terms before you confirm. Apple charges your selected payment method through your Apple Account.
 

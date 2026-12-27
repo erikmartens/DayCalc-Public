@@ -11,7 +11,7 @@
 
 _**Von Grund auf erneuert – DayCalc vereint Termine, Aufgaben, Timer und Weltzeiten in einer intuitiven, vielseitig anpassbaren App.**_
 
-Verbinde externe Konten mithilfe von Kalender- und Erinnerungszugriff oder arbeite komplett lokal: DayCalc bietet volle Unterstützung für Termine und Erinnerungen direkt in der App – mit dem gewohnten Funktionsumfang nativer Apps, ganz ohne Zugriffsberechtigungen für externe Konten. Lokale Daten lassen sich per iCloud synchronisieren und jederzeit frei zwischen dem lokalen Speicher und externen Accounts übertragen.
+Plane deinen Tag mit lokalen Terminen und Erinnerungen in DayCalc. Dafür brauchst du keine Kalender- oder Erinnerungsberechtigungen. Auf Wunsch synchronisierst du deine Einträge über iCloud. Du kannst auch externe Accounts verbinden und Termine und Erinnerungen zwischen den Accounts übertragen.
 
 ---
 
@@ -35,15 +35,15 @@ Behalte die Übersicht über deine Erinnerungen mithilfe von reichhaltigen Liste
 
 ### Timer & Live-Aktivitäten
 
-Starte einzelne Timer, sich wiederholende Timer oder Pomodoro-Sitzungen parallel. Du behältst sie über die Zeitleiste in der App, Homescreen-Widgets und Live-Aktivitäten jederzeit im Blick, auf Wunsch mit Benachrichtigungen oder Weckern mit einzigartigen Tönen.
+Nutze mehrere einfache Timer kostenlos parallel. Mit DayCalc Pro wiederholst du Timer automatisch, wechselst mit Pomodoro zwischen Fokus und Pause oder wählst eigene Weckertöne. Die Zeitleiste, Widgets und Live-Aktivitäten zeigen dir den Fortschritt. Wähle zwischen Mitteilungen und Weckern.
 
 ### Weltuhr mit Wetter
 
-Behalte Weltzeiten, Zeitverschiebungen, Wetterlagen, Temperaturen und Sonnenauf- und -untergang im Blick – in der App und genauso detailreich per Widget auf dem Homescreen.
+Vergleiche Ortszeiten, Zeitverschiebungen, Wetter, Temperaturen, Sonnenaufgang und Sonnenuntergang in der App und in Widgets. Synchronisiere deine Städte und ihre Reihenfolge mit iCloud. Jedes Gerät lädt die Wetterdaten selbst.
 
 ### Datumsberechnungen
 
-Finde freie Zeitfenster für Meetings, berechne benötigte Urlaubstage mit Abzug von Feiertagen, um deine nächste Reise zu planen, und erhalte deine Verweildauer durch das Summieren von Kalender-Einträgen, ohne Überschneidungen doppelt zu zählen.
+Berechne kostenlos Datumsabstände, Wochentage und Kalenderwochen oder addiere Zeit zu einem Datum. Mit DayCalc Pro findest du freie Termine, planst Urlaub rund um Feiertage und summierst Ereigniszeiten ohne doppelte Überschneidungen.
 
 ### Widgets & Deep Routing
 
@@ -52,6 +52,15 @@ Behalte auch außerhalb der App die volle Kontrolle. Homescreen-Widgets sind int
 ### Umfangreiche Anpassung
 
 DayCalc bietet einen einzigartigen Dunkelmodus, eine breite Akzentfarbpalette, wählbare Schriftformen einschließlich einer Serifenschrift, die Möglichkeit, die Textgröße unabhängig vom System einzustellen, sowie eine ausladende Auswahl an handgefertigten App-Icons.
+
+### DayCalc Pro
+
+Ein Monatsabo, ein Jahresabo oder ein einmaliger Kauf für lebenslangen Zugang schaltet diese Funktionen frei.
+
+- Wiederholende Timer und Pomodoro-Timer
+- Eigene Weckertöne
+- Urlaubsbudget, Urlaubsgelegenheit, Verweildauer und „Verfügbarkeit finden“
+- Weitere App-Symbole aus der Uhren-Kollektion, der Kalender-Kollektion und „Unveröffentlichte Inhalte“
 
 ---
 

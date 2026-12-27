@@ -31,11 +31,11 @@ Lokale Aufgaben anlegen oder externe Konten verbinden, mit Zeit- und Ortsalarmen
 
 ### Timer für jede Gelegenheit
 
-Einfache, sich wiederholende oder Pomodoro-Timer parallel nutzen – in der App oder mit Widgets, Live-Aktivitäten und eigenen Weckertönen.
+Mehrere einfache Timer kostenlos parallel nutzen. Mit DayCalc Pro kannst du wiederholende Timer, Pomodoro-Timer und eigene Weckertöne nutzen.
 
 ### Weltuhr mit Wetter
 
-Uhrzeiten und Wetter für Orte rund um die Welt live verfolgen und direkt auf dem Homescreen anpinnen.
+Sieh Uhrzeit und Wetter in der App und in Widgets. Synchronisiere Städte und Reihenfolge mit iCloud. Jedes Gerät lädt das Wetter selbst.
 
 ### Neue Datumsberechnungen
 
