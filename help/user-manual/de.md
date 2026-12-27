@@ -276,7 +276,7 @@ Füge Timer-Widgets zum Home-Bildschirm oder zu einem Smart-Stapel hinzu, um Tim
 
 ## Bisherige DayCalc-Deadlines übernehmen
 
-DayCalc übernimmt Deadlines aus der App-Store-Version 2.3.6 automatisch als Erinnerungen in die Liste „Fristen“ unter „Auf meinem iPhone“. Ein Account oder eine Berechtigung für Apple Erinnerungen ist nicht erforderlich. Anschließend kannst du sie wie andere lokale Erinnerungen bearbeiten, verschieben, erledigen oder löschen. Unterstützte Hinweise bleiben erhalten und werden von DayCalc geplant, wenn Mitteilungen erlaubt sind.
+DayCalc übernimmt Deadlines aus der App-Store-Version 2.3.7 automatisch als Erinnerungen in die Liste „Fristen“ unter „Auf meinem iPhone“. Ein Account oder eine Berechtigung für Apple Erinnerungen ist nicht erforderlich. Anschließend kannst du sie wie andere lokale Erinnerungen bearbeiten, verschieben, erledigen oder löschen. Unterstützte Hinweise bleiben erhalten und werden von DayCalc geplant, wenn Mitteilungen erlaubt sind.
 
 Das ursprüngliche Archiv wird erst nach erfolgreicher Übernahme und Prüfung entfernt. Ein gespeicherter Abschlussvermerk verhindert doppelte Importe bei späteren Starts. Wenn Einträge geprüft werden müssen, öffne die Datenmigration in den Einstellungen oder unter Erinnerungen. Du kannst lesbare Felder exportieren, rekonstruierbare Daten wiederherstellen oder das ursprüngliche Archiv löschen. Schließt du den Hinweis unter Erinnerungen, kannst du die Erklärung über das gelbe Warndreieck erneut öffnen. In den Einstellungen bleibt der Eintrag bis zum Abschluss der Migration verfügbar.
 
