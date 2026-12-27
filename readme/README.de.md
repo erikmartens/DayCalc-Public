@@ -43,7 +43,7 @@ Vergleiche Ortszeiten, Zeitverschiebungen, Wetter, Temperaturen, Sonnenaufgang u
 
 ### Datumsberechnungen
 
-Finde freie Zeitfenster für Meetings, berechne benötigte Urlaubstage mit Abzug von Feiertagen, um deine nächste Reise zu planen, und erhalte deine Verweildauer durch das Summieren von Kalender-Einträgen, ohne Überschneidungen doppelt zu zählen.
+Berechne kostenlos Datumsabstände, Wochentage und Kalenderwochen oder addiere Zeit zu einem Datum. Mit DayCalc Pro findest du freie Termine, planst Urlaub rund um Feiertage und summierst Ereigniszeiten ohne doppelte Überschneidungen.
 
 ### Widgets & Deep Routing
 
@@ -59,6 +59,7 @@ Ein Monatsabo, ein Jahresabo oder ein einmaliger Kauf für lebenslangen Zugang s
 
 - Wiederholende Timer und Pomodoro-Timer
 - Eigene Weckertöne
+- Urlaubsbudget, Urlaubsgelegenheit, Verweildauer und „Verfügbarkeit finden“
 - Weitere App-Symbole aus der Uhren-Kollektion, der Kalender-Kollektion und „Unveröffentlichte Inhalte“
 
 ---

@@ -1,7 +1,7 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.8
+Version: 1.9
 Last updated: 2026-12-27
 -->
 
@@ -17,7 +17,7 @@ Last updated: 2026-12-27
 
 
 
-**Version:** 1.8
+**Version:** 1.9
 
 **Zuletzt aktualisiert:** 2026-12-27
 
@@ -32,6 +32,8 @@ Ihre Nutzung der App unterliegt ebenfalls der DayCalc-Datenschutzerklärung. Sie
 Technische Diagnosen helfen bei der Untersuchung von Fehlern; sie garantieren weder deren Erkennung oder Behebung noch eine Support-Antwort. Lokale Protokolle werden nur begrenzt aufbewahrt; systemseitige Absturzberichte können verspätet oder gar nicht verfügbar sein. Sie steuern die automatische Berichterstattung in der App und entscheiden, ob Sie Protokolle an eine Support-E-Mail anhängen. Prüfen Sie Anhänge vor dem Senden; Verarbeitung, Aufbewahrung und Firebase-Kennungen sind in der Datenschutzerklärung beschrieben.
 
 ## 2a. DayCalc Pro und Abrechnung über den App Store
+
+Der Datumsrechner ist kostenlos. Zum Öffnen von Urlaubsbudget, Urlaubsgelegenheit, Verweildauer oder „Verfügbarkeit finden“ benötigen Sie DayCalc Pro. Das gilt auch für „Verfügbarkeit finden“ im Kalender. Endet Ihr Zugang, können Sie eine geöffnete Berechnung fortsetzen. Gespeicherte Einstellungen und der Verlauf bleiben erhalten.
 
 Sie können mehrere einfache Timer gleichzeitig kostenlos nutzen. Zum Starten, Bearbeiten oder erneuten Starten von wiederholenden Timern oder Pomodoro-Timern benötigen Sie DayCalc Pro. Endet Ihr Pro-Zugang, können bereits laufende Timer zu Ende laufen. Sie können den Timerverlauf weiterhin einsehen und löschen.
 

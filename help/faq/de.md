@@ -175,6 +175,10 @@ Nein. Das Einklappen von Abschnitten, Gruppieren, Sortieren, Auswählen sichtbar
 
 Wenn du ein wiederkehrendes Ereignis in einen anderen Kalender verschiebst, wählst du dieses Vorkommen oder dieses und alle zukünftigen Vorkommen. Kalender und Suche fragen vor der Vorschau nach diesem Umfang. Frühere Vorkommen bleiben im ursprünglichen Kalender. Wenn du die Auswahl abbrichst oder die Vorschau schließt, ändert sich nichts und deine Auswahl bleibt erhalten.
 
+## Für welche Berechnungen brauche ich DayCalc Pro?
+
+Der Datumsrechner ist kostenlos. DayCalc Pro schaltet die vier Werkzeuge im Kalenderplaner frei — Urlaubsbudget, Urlaubsgelegenheit, Verweildauer und „Verfügbarkeit finden“. Das gilt auch für „Verfügbarkeit finden“ im Kalender. Das Erstellen von Ereignissen und Kalendern ist kostenlos.
+
 ## Warum entspricht die Tageszahl nicht meiner Erwartung?
 
 Prüfe, ob Anfangs- und Enddatum mitgezählt werden. Der Datumsabstand zählt Kalendertage und keine festen 24-Stunden-Blöcke. Montag bis Freitag gelten als Arbeitstage; Feiertage werden nicht abgezogen.

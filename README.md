@@ -43,9 +43,9 @@ Compare local times, time differences, weather, temperatures, sunrise and sunset
 
 ### Date Calculator Modules
 
-Find open slots for your next meeting, plan your next vacation by calculating the required leave from work (with DayCalc automatically subtracting bank holidays using subscribed calendars), and sum up dwelling times by adding event durations without double-counting overlapping time.
+Count the days between dates, add time to a date, look up weekdays and calendar weeks, or find the dates of a week for free.
 
-Additionally, there are quick actions, such as finding the number of days between two dates, including an informative breakdown (workdays, weekend days & public holidays), or finding week ranges by week number and vice versa.
+With DayCalc Pro, find meeting times, plan time off around weekends and holidays, and total event durations without counting overlaps twice.
 
 ### Expansive Widgets
 
@@ -61,6 +61,7 @@ These features require a monthly or yearly subscription or a lifetime purchase.
 
 - Repeating and Pomodoro timers
 - Custom alarm sounds
+- Leave Budget, Leave Opportunity, Dwell Time and Find Availability
 - Additional app icons in The Clock Collection, The Calendar Collection, and Cut Content
 
 ---

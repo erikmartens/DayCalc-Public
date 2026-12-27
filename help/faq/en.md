@@ -177,6 +177,10 @@ No. Collapsing a section, changing the grouping or sort order, filtering visible
 
 When moving a recurring event to another calendar, choose whether the change applies to this occurrence or this and all future occurrences. Calendar and Search ask for this choice before showing the review. Earlier occurrences stay in their original calendar. Cancelling the choice or closing the review changes nothing and keeps your selection.
 
+## Which calculations require DayCalc Pro?
+
+Date Calculations is free. DayCalc Pro unlocks the four tools in Calendar Organizer — Leave Budget, Leave Opportunity, Dwell Time and Find Availability. The same access applies to Find Availability in Calendar. Creating an event or calendar is free.
+
 ## Why do day counts differ from what I expected?
 
 Check whether the start and end dates are included. Distance Between Dates counts calendar days, not fixed blocks of 24 hours, and treats Monday through Friday as working days. It does not subtract public holidays.

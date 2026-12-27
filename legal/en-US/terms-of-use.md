@@ -1,7 +1,7 @@
 <!--
 Generated from DayCalc app legal JSON.
 Do not edit manually.
-Version: 1.8
+Version: 1.9
 Last updated: 2026-12-27
 -->
 
@@ -17,7 +17,7 @@ Last updated: 2026-12-27
 
 
 
-**Version:** 1.8
+**Version:** 1.9
 
 **Last updated:** 2026-12-27
 
@@ -32,6 +32,8 @@ Your use of the App is also subject to the DayCalc Privacy Policy, which describ
 Technical diagnostics help investigate faults; they do not guarantee detection, recovery, or a support response. Local log retention is limited, and system crash-report delivery can be delayed or unavailable. You control automatic reporting in the App and choose whether to attach logs to a support email. Review attachments before sending; their processing, retention and Firebase identifiers are described in the Privacy Policy.
 
 ## 2a. DayCalc Pro and App Store billing
+
+Date Calculations is free. Opening Leave Budget, Leave Opportunity, Dwell Time or Find Availability requires DayCalc Pro, including when you open Find Availability from Calendar. If access ends, an open calculation can continue. Saved settings and history are retained.
 
 You can run multiple Single timers at the same time free of charge. Starting, editing or restarting Repeating or Pomodoro timers requires DayCalc Pro. If Pro access ends, timers already running can finish. You can still view and delete timer history.
 
