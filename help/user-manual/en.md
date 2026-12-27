@@ -276,7 +276,7 @@ Add timer widgets to your Home Screen or a Smart Stack to follow any alert mode 
 
 ## Moving older DayCalc deadlines
 
-DayCalc automatically converts deadlines from App Store version 2.3.6 into reminders in a list called Deadlines under On My iPhone. No Apple Reminders account or permission is needed. You can then edit, move, complete or delete them like other local reminders. Their supported alert choices are retained and scheduled by DayCalc when notifications are allowed.
+DayCalc automatically converts deadlines from App Store version 2.3.7 into reminders in a list called Deadlines under On My iPhone. No Apple Reminders account or permission is needed. You can then edit, move, complete or delete them like other local reminders. Their supported alert choices are retained and scheduled by DayCalc when notifications are allowed.
 
 The original archive is retired only after conversion and verification succeed. A saved completion marker prevents duplicate imports on later launches. If records need review, open Recover Previous Data in Settings or Reminders. You can export readable fields, recover what can be reconstructed or delete the original archive. Closing the hint in Reminders leaves an amber triangle that reopens its explanation. Settings keeps the review entry until migration is complete.
 
